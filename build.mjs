@@ -93,7 +93,7 @@ for (const p of projeler) {
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: kisi.ad, item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: p.ad, item: url }] },
       veri, { '@type': 'Person', '@id': PID, name: kisi.ad, url: SITE + '/', sameAs: kisi.hesaplar }] }),
     `<main class="w"><article>
-<div class="top"><div><h1>${kac(p.ad)}</h1><p>${kac(p.giris)}</p><div class="ln">${p.linkler.map(([a, u]) => `<a href="${u}">${kac(a)}</a>`).join('')}</div></div>
+<div class="top"><div><h1>${kac(p.ad)}</h1><p>${kac(p.giris)}</p><div class="ln">${p.linkler.map(([a, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${kac(a)}</a>`).join('')}</div></div>
 <img src="/img/${p.slug}.webp" width="960" height="700" alt="${kac(p.alt)}" fetchpriority="high"></div>
 ${p.bolumler.map(([b, m]) => `<section><h2>${kac(b)}</h2><div>${m.map(x => `<p>${kac(x)}</p>`).join('')}</div></section>`).join('\n')}
 <section><h2>Kullanılan teknolojiler</h2><ul class="tek">${p.teknoloji.map(t => `<li>${kac(t)}</li>`).join('')}</ul></section>

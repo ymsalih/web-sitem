@@ -8,17 +8,20 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/wdth.css">
 <style>
 /* Tek madde: ham petrol incileri. Karanlık bir stüdyo, yansıtan bir zemin; yalnızca iletişim aydınlık. */
-:root{color-scheme:light;--bg:#2a1628;--ink:#f3e7e1}
+:root{color-scheme:light;--bg:#2a1628;--ink:#f3e7e1;--veil:64%;--lveil:72%}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg)}
+@media(min-width:900px) and (min-height:620px){html{scroll-snap-type:y mandatory}main>section{scroll-snap-align:start;scroll-snap-stop:always}}
 body{margin:0;color:var(--ink);font:400 17px/1.55 "Mona Sans Variable","Mona Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 h1,h2{font-stretch:125%;font-weight:560;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
 a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:2px}
 #gl,#bg{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}#bg{z-index:-1}
-main,header{transition:opacity .45s}
-.jmp main{opacity:0;transition:opacity .16s}section:focus{outline:none}
+main,header{transition:opacity .36s cubic-bezier(.22,1,.36,1)}
+.jmp main{opacity:0;transition:opacity .18s ease-out}section:focus{outline:none}
+.panel{position:relative;padding:clamp(20px,2.5vw,36px) clamp(20px,2.9vw,40px);border-radius:clamp(20px,1.9vw,28px);background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,0) 48%),color-mix(in srgb,var(--bg) var(--veil),transparent);border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 26px 64px -26px rgba(6,3,10,.46);backdrop-filter:blur(20px) saturate(1.18);-webkit-backdrop-filter:blur(20px) saturate(1.18);text-shadow:0 1px 14px color-mix(in srgb,var(--bg) 52%,transparent)}
+#iletisim .panel{background:linear-gradient(155deg,rgba(255,255,255,.38),rgba(255,255,255,0) 52%),color-mix(in srgb,var(--bg) var(--lveil),transparent);border-color:color-mix(in srgb,var(--ink) 13%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 24px 60px -24px rgba(31,19,34,.16);text-shadow:none}
 #lb{position:fixed;z-index:6;left:0;top:0;pointer-events:none;opacity:0;padding:5px 14px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:560;white-space:nowrap}
 .hint{opacity:.86}.hint .t{display:none}@media(hover:none){.hint .t{display:inline}.hint .m{display:none}}
 .open main,.open header{opacity:0;pointer-events:none}
@@ -37,22 +40,22 @@ main,header{transition:opacity .45s}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Tabler Icons, MIT --><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></symbol><symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077" /><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5l0 14" /><path d="M18 13l-6 6" /><path d="M6 13l6 6" /></symbol></svg>
 <style>
-header{position:fixed;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,3.4vw,56px);font-size:16px;font-weight:500}
-header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-header nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
+header{position:fixed;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(14px,3.4vw,56px);font-size:16px;font-weight:500;background:color-mix(in srgb,var(--bg) 56%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent);backdrop-filter:blur(16px) saturate(1.16);-webkit-backdrop-filter:blur(16px) saturate(1.16)}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+header nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,36px)}
 header .act{min-height:42px;padding:0 20px}header nav a:not(.act){background:linear-gradient(currentColor,currentColor) 0 calc(50% + 12px)/0 1px no-repeat;transition:background-size .4s cubic-bezier(.2,.8,.2,1)}
 header nav a:not(.act):hover,header nav a[aria-current]:not(.act){background-size:100% 1px}
-header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}
+header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}@media(max-width:420px){header{font-size:14px}header .act{min-height:38px;padding:0 14px}}
 </style>
 <header><a href="#giris" aria-label="Muhammed Salih Atiç, başa dön"><span class="lg">Muhammed Salih Atiç</span><span class="sm">M. Salih Atiç</span></a><nav aria-label="Bölümler"><a class="lg" href="#ne-yapiyorum">Ne yapıyorum</a><a href="#projeler">Projeler</a><a class="lg" href="#hakkimda">Hakkımda</a><a class="act" href="#iletisim"><span>İletişim</span></a></nav></header>
 <canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div>
 
 <main>
 <style>
-section{position:relative;height:170svh}
-.pin{position:sticky;top:0;height:100svh;padding:84px clamp(18px,3.4vw,56px) clamp(24px,4.5vh,52px)}
+section{position:relative;height:100svh}
+.pin{position:relative;height:100svh;padding:84px clamp(18px,3.4vw,56px) clamp(24px,4.5vh,52px);will-change:opacity}
 #giris .pin{display:flex;align-items:flex-end;z-index:2}
-.foot{width:100%}
+.foot{width:100%}.foot.panel{padding:clamp(18px,2vw,28px) clamp(20px,2.8vw,38px)}
 .say{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
 .say h2{font-size:clamp(28px,3.1vw,54px);line-height:1.08;max-width:22ch;letter-spacing:-.032em}
 .say p{margin-top:14px;font-size:clamp(16px,1.2vw,19px);line-height:1.5;max-width:68ch}
@@ -60,38 +63,38 @@ section{position:relative;height:170svh}
 .shop{display:flex;flex-wrap:wrap;gap:0 20px}.shop a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
 #giris .cta{max-width:440px}@media(max-width:1160px){#giris .cta{max-width:330px}}@media(max-width:899px){#giris .cta{max-width:none}}
 .nogl #giris h1{position:static;width:auto;height:auto;clip-path:none;white-space:normal;font-size:12vw}
-@media(max-width:899px){.say{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start;gap:8px 12px}.say h2{font-size:clamp(26px,6.7vw,40px)}}
-@media(max-width:899px){#giris{height:auto}#giris .pin{position:relative;height:auto;min-height:100svh;padding-top:calc(84px + min(39vw,330px))}}
+@media(max-width:899px){section{height:auto}.pin{position:relative;height:auto;min-height:100svh;will-change:auto}.say{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start;gap:8px 12px}.say h2{font-size:clamp(26px,6.7vw,40px)}#giris .pin{padding-top:calc(84px + min(39vw,330px))}}
+@media(max-width:480px){.panel,.foot.panel{padding:18px 16px;border-radius:18px}.act{min-height:44px;padding:0 18px;font-size:15.5px}}
 </style>
 <section id="giris"><div class="pin">
 <h1 class="vh">Muhammed Salih Atiç</h1>
-<div class="foot"><div class="say"><div><h2>Yapay zekâyı, insanların kullandığı ürünlere dönüştürüyorum</h2>
+<div class="foot panel"><div class="say"><div><h2>Yapay zekâyı, insanların kullandığı ürünlere dönüştürüyorum</h2>
 <p>Karmaşık problemleri analitik bir yaklaşımla parçalarına ayırıp sistematik şekilde çözmeyi seven bir Yazılım Mühendisliği son sınıf öğrencisiyim. Projelerimde asenkron veri akışları, hibrit arama mimarileri ve gerçek zamanlı veri altyapıları tasarlayıp hayata geçirdim. Yapay zekâyı hem ürünlerimin içine hem de geliştirme sürecime dahil ediyorum.</p></div>
 <div class="cta"><a class="act pri" href="#projeler"><span>Projeleri incele</span></a><a class="act" href="#iletisim"><span>Bana ulaş</span></a>
-<div class="shop"><a href="https://apps.apple.com/tr/app/id6806376062" aria-label="App Store, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" aria-label="Google Play, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
-<ul class="soc"><li><a href="https://github.com/ymsalih" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li><li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li><li><a href="https://www.instagram.com/salihatic/" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg></a></li></ul></div></div>
+<div class="shop"><a href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer" aria-label="App Store, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer" aria-label="Google Play, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
+<ul class="soc"><li><a href="https://github.com/ymsalih" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li><li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li><li><a href="https://www.instagram.com/salihatic/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg></a></li></ul></div></div>
 </div>
 </div></section>
 
 <style>
 .pro .pin{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;z-index:2}
-.txt{position:relative;width:min(100%,clamp(330px,39vw,620px))}
+.txt{position:relative;width:min(100%,clamp(340px,41vw,640px))}
 .right .txt{margin-left:auto}
-.txt h2{font-size:clamp(38px,5.5vw,96px);line-height:1.05}
-.txt p{margin-top:clamp(16px,2.4vh,28px);max-width:36ch;font-size:clamp(17px,1.35vw,21px);line-height:1.45}
+.txt h2{font-size:clamp(34px,4.6vw,82px);line-height:1.05}
+.txt p{margin-top:clamp(14px,2.2vh,26px);max-width:36ch;font-size:clamp(17px,1.3vw,20px);line-height:1.45}
 .txt small{display:block;margin-top:12px;font-size:15px}
-.go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:clamp(20px,3.4vh,38px)}.go a{gap:8px;display:inline-flex;align-items:center;min-height:44px;font-weight:500}
-@media(max-width:899px){.pro .pin{justify-content:flex-end}.txt{width:100%;max-width:560px}.right .txt{margin-left:0}}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:clamp(18px,3vh,34px)}.go a{gap:8px;display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+@media(max-width:899px){.pro .pin{justify-content:flex-end;padding-top:46svh}.txt,.what .txt{width:100%;max-width:640px;margin-inline:auto}.right .txt{margin-inline:auto}}
 </style>
 <style>
-.what li{padding:clamp(12px,2vh,20px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent)}
-.what ul{list-style:none;margin-top:clamp(18px,3.4vh,38px)}
-.what .txt{width:min(100%,clamp(330px,47vw,720px))}.what .txt h2{font-size:clamp(34px,4.4vw,76px)}
-.what h3{font-stretch:112%;font-weight:560;font-size:clamp(18px,1.6vw,25px);letter-spacing:-.015em}
+.what li{padding:clamp(12px,1.8vh,18px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent)}
+.what ul{list-style:none;margin-top:clamp(16px,2.8vh,30px)}
+.what .txt{width:min(100%,clamp(340px,48vw,740px))}.what .txt h2{font-size:clamp(30px,3.8vw,66px)}
+.what h3{font-stretch:112%;font-weight:560;font-size:clamp(18px,1.5vw,24px);letter-spacing:-.015em}
 .what .txt li p{margin-top:5px;max-width:56ch;font-size:clamp(15.5px,1.15vw,18px)}
-@media(max-width:899px){.what{height:auto}.what .pin{position:relative;height:auto;min-height:100svh;padding-top:51svh}}
+@media(max-width:899px){.what .pin{padding-top:48svh}.what .txt{width:100%;max-width:640px;margin-inline:auto}}
 </style>
-<section id="ne-yapiyorum" class="pro right what"><div class="pin"><div class="txt">
+<section id="ne-yapiyorum" class="pro right what"><div class="pin"><div class="txt panel">
 <h2>Fikri çalışan bir ürüne dönüştürüyorum</h2>
 <ul>
 <li><h3>Yapay zekâ entegrasyonu</h3><p>Kendi belgelerinden cevap veren asistanlar, akıllı arama ve sohbet özellikleri. <a href="#cevrimdisi-rag">RAG asistanı</a> ve <a href="#haber-chatbotu">haber chatbotu</a> örnekleri.</p></li>
@@ -101,72 +104,73 @@ section{position:relative;height:170svh}
 <small class="hint"><span class="m">İncilerin üzerine gel</span><span class="t">İncilere dokun</span>, kullandığım teknolojiler ortaya çıksın.</small>
 </div></div></section>
 
-<section id="projeler" class="pro"><div class="pin"><div class="txt">
+<section id="projeler" class="pro"><div class="pin"><div class="txt panel">
 <h2>Octopus English</h2>
 <p>İngilizceyi kural ezberleterek değil, konuşturup yazdırarak öğreten mobil uygulama.</p>
 <small>App Store ve Google Play'de yayında</small>
-<div class="go"><button class="act" type="button" data-open="0"><span>Nasıl yaptığımı gör</span></button><a href="https://apps.apple.com/tr/app/id6806376062"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
+<div class="go"><button class="act" type="button" data-open="0"><span>Nasıl yaptığımı gör</span></button><a href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
 </div></div></section>
 
-<section id="cevrimdisi-rag" class="pro right"><div class="pin"><div class="txt">
+<section id="cevrimdisi-rag" class="pro right"><div class="pin"><div class="txt panel">
 <h2>Çevrimdışı RAG Asistanı</h2>
 <p>Belgelerden soru yanıtlıyor, internete hiç çıkmıyor. Model de belgeler de cihazda kalıyor.</p>
 <small>Microsoft Türkiye stajı</small>
-<div class="go"><button class="act" type="button" data-open="1"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/foundry-local-rag"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+<div class="go"><button class="act" type="button" data-open="1"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/foundry-local-rag" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
 </div></div></section>
 
-<section id="haber-chatbotu" class="pro"><div class="pin"><div class="txt">
+<section id="haber-chatbotu" class="pro"><div class="pin"><div class="txt panel">
 <h2>Mynet Haber Chatbotu</h2>
 <p>Haberleri 25 dakikada bir kendisi topluyor, soruları kaynak linkleriyle yanıtlıyor.</p>
 <small>RAG, hibrit arama, FastAPI</small>
-<div class="go"><button class="act" type="button" data-open="2"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/Mynet_chatbot"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+<div class="go"><button class="act" type="button" data-open="2"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/Mynet_chatbot" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
 </div></div></section>
 
-<section id="raman-petrol" class="pro right"><div class="pin"><div class="txt">
+<section id="raman-petrol" class="pro right"><div class="pin"><div class="txt panel">
 <h2>Raman Petrol</h2>
 <p>Batman petrolünün kuyudan tankere yolculuğu. Kaydırdıkça ilerleyen 3D bir anlatı.</p>
 <small>AWS Student Builder Group hackathon'unda 31 ekip arasında 1.</small>
-<div class="go"><button class="act" type="button" data-open="3"><span>Nasıl yaptığımızı gör</span></button><a href="https://github.com/YerdemA/raman-petrol"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://raman-petrol.amplify.app">Canlı site</a></div>
+<div class="go"><button class="act" type="button" data-open="3"><span>Nasıl yaptığımızı gör</span></button><a href="https://github.com/YerdemA/raman-petrol" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://raman-petrol.amplify.app" target="_blank" rel="noopener noreferrer">Canlı site</a></div>
 </div></div></section>
 
 <style>
 #depolar .pin{z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
-#depolar .in{width:min(100%,clamp(330px,58vw,860px))}
-#depolar h2{font-size:clamp(32px,4.2vw,72px)}
-#depolar ul{list-style:none;margin-top:clamp(16px,3vh,34px)}
+#depolar .in{width:min(100%,clamp(340px,56vw,840px))}
+#depolar h2{font-size:clamp(32px,4vw,68px)}
+#depolar ul{list-style:none;margin-top:clamp(14px,2.6vh,28px)}
 #depolar li a{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4px 24px;align-items:baseline;padding:clamp(9px,1.45vh,16px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent);text-decoration:none;transition:padding .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
 #depolar li b{font-weight:560;font-stretch:112%;font-size:clamp(18px,1.5vw,23px);letter-spacing:-.015em}
 #depolar li span{font-size:15.5px;line-height:1.4}
 @media(hover:hover){#depolar li a:hover{padding-left:18px;border-color:currentColor}}
-#depolar .act{margin-top:clamp(14px,2.6vh,28px)}
-@media(max-width:899px){#depolar{height:auto;padding-bottom:50svh}#depolar .pin{position:relative;height:auto;min-height:100svh;justify-content:flex-start;align-items:flex-start;padding-top:104px}#depolar .in{width:74%}#depolar li a{grid-template-columns:minmax(0,1fr)}}
+#depolar .act{margin-top:clamp(14px,2.4vh,26px)}
+@media(max-width:899px){#depolar{padding-bottom:34svh}#depolar .pin{justify-content:flex-start;align-items:flex-start;padding-top:96px}#depolar .in{width:100%;max-width:640px;margin-inline:auto}#depolar li a{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="depolar"><div class="pin"><div class="in">
+<section id="depolar"><div class="pin"><div class="in panel">
 <h2>Diğer kodlarım</h2>
 <ul>
-<li><a href="https://github.com/ymsalih/3Dpremiumsiteler"><b>Yekar Auto</b><span>Oto galeri için kaydırmalı 3D showroom. React, Three.js</span></a></li>
-<li><a href="https://github.com/ymsalih/iqum"><b>IQUM</b><span>90 levelli, düello modlu hafıza oyunu. Flutter, Firebase</span></a></li>
-<li><a href="https://github.com/ymsalih/eslesuygulamasi"><b>Şark Köşesi</b><span>81 il için kayıtsız, takma adlı anlık sohbet. TypeScript</span></a></li>
-<li><a href="https://github.com/ymsalih/octopusenglish.web"><b>Octopus English Web</b><span>Uygulamanın tanıtım sitesi. Astro</span></a></li>
-<li><a href="https://github.com/ymsalih/TaskTracker"><b>Görev Yönetim Sistemi</b><span>Rol tabanlı görev takibi. ASP.NET Core, EF Core</span></a></li>
+<li><a href="https://github.com/ymsalih/3Dpremiumsiteler" target="_blank" rel="noopener noreferrer"><b>Yekar Auto</b><span>Oto galeri için kaydırmalı 3D showroom. React, Three.js</span></a></li>
+<li><a href="https://github.com/ymsalih/iqum" target="_blank" rel="noopener noreferrer"><b>IQUM</b><span>90 levelli, düello modlu hafıza oyunu. Flutter, Firebase</span></a></li>
+<li><a href="https://github.com/ymsalih/eslesuygulamasi" target="_blank" rel="noopener noreferrer"><b>Şark Köşesi</b><span>81 il için kayıtsız, takma adlı anlık sohbet. TypeScript</span></a></li>
+<li><a href="https://github.com/ymsalih/octopusenglish.web" target="_blank" rel="noopener noreferrer"><b>Octopus English Web</b><span>Uygulamanın tanıtım sitesi. Astro</span></a></li>
+<li><a href="https://github.com/ymsalih/TaskTracker" target="_blank" rel="noopener noreferrer"><b>Görev Yönetim Sistemi</b><span>Rol tabanlı görev takibi. ASP.NET Core, EF Core</span></a></li>
 </ul>
-<a class="act" href="https://github.com/ymsalih"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>github.com/ymsalih</span></a>
+<a class="act" href="https://github.com/ymsalih" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>github.com/ymsalih</span></a>
 </div></div></section>
 
 <style>
-#hakkimda .pin{z-index:2;padding-top:clamp(82px,11.5vh,150px)}
-#hakkimda h2{font-size:clamp(32px,3.9vw,66px);line-height:1.05}
-#hakkimda .lead{margin-top:12px;max-width:68ch;font-size:clamp(16px,1.25vw,19px);line-height:1.45}
-#hakkimda ul,#hakkimda ol{list-style:none;margin:0;padding:0;display:grid;column-gap:clamp(20px,3vw,48px)}
-#hakkimda ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(16px,2.8vh,32px)}
-#hakkimda ul li{padding:clamp(10px,1.6vh,18px) 0 clamp(12px,2vh,24px);border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
-#hakkimda h3{font-stretch:112%;font-weight:560;font-size:clamp(18px,1.5vw,23px);letter-spacing:-.015em;line-height:1.25}
-#hakkimda ul p{margin-top:5px;font-size:clamp(15px,1.1vw,17px);line-height:1.42}
-#hakkimda ol{grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding-top:clamp(10px,1.6vh,18px)}
-#hakkimda ol li{font-size:15px;line-height:1.4}#hakkimda ol b{display:block;font-weight:560;font-size:16.5px}#hakkimda ol time{font-weight:500}
-@media(max-width:899px){#hakkimda{height:auto;padding-bottom:60svh}#hakkimda .pin{position:relative;height:auto;min-height:100svh;padding-top:104px}#hakkimda ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}#hakkimda ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+#hakkimda .pin{z-index:2;padding-top:clamp(80px,9.5vh,126px)}
+#hakkimda h2{font-size:clamp(30px,3.6vw,60px);line-height:1.05}
+#hakkimda .lead{margin-top:10px;max-width:68ch;font-size:clamp(16px,1.2vw,18.5px);line-height:1.45}
+#hakkimda ul,#hakkimda ol{list-style:none;margin:0;padding:0;display:grid;column-gap:clamp(20px,2.8vw,44px)}
+#hakkimda ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(14px,2.4vh,26px)}
+#hakkimda ul li{padding:clamp(9px,1.4vh,16px) 0 clamp(10px,1.7vh,20px);border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+#hakkimda h3{font-stretch:112%;font-weight:560;font-size:clamp(17.5px,1.4vw,22px);letter-spacing:-.015em;line-height:1.25}
+#hakkimda ul p{margin-top:5px;font-size:clamp(14.5px,1.05vw,16.5px);line-height:1.42}
+#hakkimda ol{grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding-top:clamp(10px,1.5vh,16px)}
+#hakkimda ol li{font-size:14.5px;line-height:1.4}#hakkimda ol b{display:block;font-weight:560;font-size:16px}#hakkimda ol time{font-weight:500}
+@media(min-width:900px) and (max-height:760px){#hakkimda .pin{padding-top:74px}#hakkimda .panel{padding:18px 26px}#hakkimda ul{margin-top:12px}#hakkimda ul li{padding:8px 0 10px}#hakkimda ol{padding-top:10px}}
+@media(max-width:899px){#hakkimda{padding-bottom:36svh}#hakkimda .pin{padding-top:96px}#hakkimda ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#hakkimda ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
 </style>
-<section id="hakkimda"><div class="pin">
+<section id="hakkimda"><div class="pin"><div class="in panel">
 <h2>Ekibinize ne katarım</h2>
 <p class="lead">Hızlı öğrenen, sorumluluk alan ve ekiple uyumlu çalışan biri olarak, çalıştığım kuruma ölçülebilir değer katmayı hedefliyorum.</p>
 <ul>
@@ -183,74 +187,74 @@ section{position:relative;height:170svh}
 <li><time>2026</time><b>Microsoft Türkiye</b>AI Innovators stajı, yerel RAG asistanı</li>
 <li><time>2027</time><b>Fırat Üniversitesi</b>Yazılım Mühendisliği, beklenen mezuniyet</li>
 </ol>
-</div></section>
+</div></div></section>
 
 <style>
 #iletisim{height:auto}
-#iletisim .pin{position:relative;height:auto;min-height:100svh;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,3.4vh,36px);padding-top:96px}
-#iletisim .in{width:min(100%,clamp(330px,52vw,780px))}
-#iletisim h2{font-size:clamp(34px,4.6vw,78px);line-height:1.04}
-#iletisim .in>p{margin-top:18px;max-width:46ch;font-size:clamp(17px,1.3vw,20px)}
-#iletisim .cta{justify-content:flex-start;margin-top:26px}
-.ch{list-style:none;margin-top:clamp(22px,4vh,40px)}
+#iletisim .pin{position:relative;height:auto;min-height:100svh;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,2.8vh,28px);padding-top:96px}
+#iletisim .in{width:min(100%,clamp(340px,50vw,760px))}
+#iletisim h2{font-size:clamp(32px,4.2vw,72px);line-height:1.04}
+#iletisim .in>p{margin-top:16px;max-width:46ch;font-size:clamp(17px,1.25vw,19.5px)}
+#iletisim .cta{justify-content:flex-start;margin-top:24px}
+.ch{list-style:none;margin-top:clamp(18px,3.2vh,32px)}
 .ch a{display:grid;grid-template-columns:26px minmax(0,8.5em) minmax(0,1fr);gap:2px 16px;align-items:center;min-height:58px;padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);text-decoration:none;transition:padding .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
 @media(hover:hover){.ch a:hover{padding-left:16px;border-color:currentColor}}
 .ch b{font-weight:560;font-size:18px}.ch span{font-size:16px;overflow-wrap:anywhere}
 footer{font-size:15px}
-@media(max-width:899px){#iletisim .pin{padding-top:46svh}.ch a{grid-template-columns:26px minmax(0,1fr)}.ch span{grid-column:2}}
+#iletisim footer{width:fit-content;max-width:100%;padding:10px 18px;border-radius:16px;background:color-mix(in srgb,var(--bg) 68%,transparent);border:1px solid color-mix(in srgb,var(--ink) 11%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+@media(max-width:899px){#iletisim .pin{padding-top:46svh}#iletisim .in,#iletisim footer{width:100%;max-width:640px;margin-inline:auto}.ch a{grid-template-columns:26px minmax(0,1fr)}.ch span{grid-column:2}}
 </style>
-<section id="iletisim"><div class="pin"><div class="in">
+<section id="iletisim"><div class="pin"><div class="in panel">
 <h2>Bir fikrin ya da projen varsa konuşalım</h2>
 <p>Yapay zekâ özelliği, mobil uygulama, web sitesi ya da ekibinde bir yer... Kısaca ne düşündüğünü yaz, sana dönüş yapayım.</p>
 <div class="cta"><a class="act pri" href="mailto:salihatic@gmail.com?subject=Portfolyo%20siteniz%20%C3%BCzerinden"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>E-posta gönder</span></a><button class="act" type="button" id="kopya"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Adresi kopyala</span></button></div>
 <ul class="ch">
-<li><a href="mailto:salihatic@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><b>E-posta</b><span>salihatic@gmail.com</span></a></li>
-<li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg><b>LinkedIn</b><span>İş geçmişim ve belgelerim</span></a></li>
-<li><a href="https://github.com/ymsalih"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><b>GitHub</b><span>ymsalih, herkese açık kodlarım</span></a></li>
-<li><a href="https://www.instagram.com/salihatic/"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg><b>Instagram</b><span>@salihatic</span></a></li>
+<li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg><b>LinkedIn</b><span>İş geçmişim ve belgelerim</span></a></li>
+<li><a href="https://github.com/ymsalih" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><b>GitHub</b><span>ymsalih, herkese açık kodlarım</span></a></li>
+<li><a href="https://www.instagram.com/salihatic/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg><b>Instagram</b><span>@salihatic</span></a></li>
 </ul></div>
 <footer>Muhammed Salih Atiç, 2026</footer>
 </div></section>
 </main>
 
 <style>
-.det{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;color:#f3e7e1;transition:opacity .3s,visibility 0s .3s;padding:84px clamp(18px,3.4vw,56px) 64px}
-.det.on{visibility:visible;opacity:1;transition:opacity .3s .15s}
-.det .in{width:min(100%,clamp(330px,46vw,740px))}
-.det h2{font-size:clamp(36px,4.6vw,78px);line-height:1.06}
-.det dl{margin-top:clamp(28px,5vh,56px);display:grid;gap:clamp(20px,3vh,32px)}
+.det{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;color:#f3e7e1;background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,color-mix(in srgb,var(--bg) 32%,transparent) 58%,transparent 88%);transition:opacity .36s cubic-bezier(.22,1,.36,1),visibility 0s .36s;padding:84px clamp(18px,3.4vw,56px) 64px}
+.det.on{visibility:visible;opacity:1;transition:opacity .36s cubic-bezier(.22,1,.36,1) .12s}
+.det .in{width:min(100%,clamp(340px,47vw,740px));background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,0) 48%),color-mix(in srgb,var(--bg) 74%,transparent);border-color:color-mix(in srgb,#f3e7e1 14%,transparent)}
+.det h2{font-size:clamp(34px,4.2vw,72px);line-height:1.06}
+.det dl{margin-top:clamp(24px,4.2vh,46px);display:grid;gap:clamp(18px,2.8vh,28px)}
 .det dt{font-weight:560;font-size:clamp(19px,1.5vw,23px);letter-spacing:-.01em}
 .det dd{margin-top:6px;max-width:58ch;color:#e6d6d0}
 .det .x{position:fixed;z-index:6;top:14px;right:clamp(18px,3.4vw,56px);--ink:#f3e7e1;--bg:#1f1322}
-.det .in>*,.det dl>div{transform:translateY(34px);opacity:0}
-.det.on .in>*,.det.on dl>div{transform:none;opacity:1;transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .6s;transition-delay:calc(.22s + var(--i,0)*.07s)}
-.ln{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.det .act{--ink:#f3e7e1;--bg:#1f1322}.det .x{margin:0;background:#1f1322;border-color:#8d7a86}
-@media(max-width:899px){.det{padding-top:46svh}}
+.det .in>*,.det dl>div{transform:translateY(28px);opacity:0}
+.det.on .in>*,.det.on dl>div{transform:none;opacity:1;transition:transform .75s cubic-bezier(.16,1,.3,1),opacity .5s;transition-delay:calc(.18s + var(--i,0)*.06s)}
+.ln{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.det .act{--ink:#f3e7e1;--bg:#1f1322}.det .x{margin:0;background:color-mix(in srgb,#1f1322 76%,transparent);border-color:color-mix(in srgb,#f3e7e1 35%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+@media(max-width:899px){.det{padding-top:44svh;background:linear-gradient(to top,color-mix(in srgb,var(--bg) 82%,transparent) 0%,color-mix(in srgb,var(--bg) 44%,transparent) 64%,transparent 100%)}.det .in{width:100%;max-width:640px;margin-inline:auto}}
 </style>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d0"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d0">Octopus English</h2><dl>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d0"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d0">Octopus English</h2><dl>
 <div style="--i:1"><dt>Neden yaptım</dt><dd>İngilizce öğrenirken kullandığım uygulamalar fazla karışıktı ve takıldığım yerlere dokunmuyordu. İhtiyacım olan uygulamayı kendim yazdım.</dd></div>
 <div style="--i:2"><dt>Ne yapıyor</dt><dd>Eklediğin kelimenin anlamını kendisi getiriyor, tekrar ettiriyor, hikâye dinletiyor, telaffuzunu kelime kelime kontrol ediyor ve yapay zekâyla senaryolu sohbet açıyor.</dd></div>
 <div style="--i:3"><dt>Neyle kurdum</dt><dd>iOS ve Android için tek Flutter kod tabanı. Firebase, Gemini, Google Cloud TTS ve RevenueCat ile abonelik.</dd></div>
 <div style="--i:4"><dt>En zor gün</dt><dd>4 Kasım 2026'da uygulama bot saldırısına uğradı. Yapay zekâ tarafındaki korumalar dayandı, ama çeviri servisinin kotası bir günde bitti. Artık her istek sunucuda kimlik ve uygulama doğrulamasından geçiyor.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://apps.apple.com/tr/app/id6806376062"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg><span>App Store</span></a><a class="act" href="https://play.google.com/store/apps/details?id=com.owlish.app"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d1"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d1">Çevrimdışı RAG Asistanı</h2><dl>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg><span>App Store</span></a><a class="act" href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d1"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d1">Çevrimdışı RAG Asistanı</h2><dl>
 <div style="--i:1"><dt>Problem</dt><dd>Kurumsal belgeler dışarı çıkamaz. Bulutta çalışan bir asistana yüklemek çoğu zaman seçenek bile değildir.</dd></div>
 <div style="--i:2"><dt>Çözüm</dt><dd>Phi-3.5 Mini ve Qwen3 Embedding modelleri Foundry Local ile bilgisayarın kendi donanımında çalışıyor. PDF, Word ve metin dosyalarını okuyor.</dd></div>
 <div style="--i:3"><dt>Kendim yazdığım kısım</dt><dd>Hazır vektör veritabanı kullanmadım. Parçaları SQLite içinde sakladım, kosinüs benzerliğini sıfırdan yazdım.</dd></div>
 <div style="--i:4"><dt>Doğruluk</dt><dd>Yalnızca belgelerdeki bilgiye dayanması, cevap belgede yoksa bunu söylemesi için yönlendiriliyor.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/foundry-local-rag"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d2"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d2">Mynet Haber Chatbotu</h2><dl>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/foundry-local-rag" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d2"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d2">Mynet Haber Chatbotu</h2><dl>
 <div style="--i:1"><dt>Problem</dt><dd>Dil modeli bugünün haberini bilmez, bilmediğinde de uydurabilir. Cevabın gerçek metne dayanması gerekiyordu.</dd></div>
 <div style="--i:2"><dt>Veri</dt><dd>Arka planda 25 dakikada bir RSS kaynaklarını tarıyor, metni reklamlardan temizliyor, parçalayıp ChromaDB veritabanına yazıyor.</dd></div>
 <div style="--i:3"><dt>Arama</dt><dd>Anlam aramasını BM25 anahtar kelime aramasıyla birleştiriyor, sonuçları bir cross-encoder ile yeniden sıralıyor.</dd></div>
 <div style="--i:4"><dt>Neyle kurdum</dt><dd>FastAPI arka uç, Gradio arayüz, yanıt için Gemini 2.5 Flash.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/Mynet_chatbot"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d3"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d3">Raman Petrol</h2><dl>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/Mynet_chatbot" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d3"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d3">Raman Petrol</h2><dl>
 <div style="--i:1"><dt>Dört saat, 31 ekip</dt><dd>AWS Student Builder Group'un front-end hackathon'unda petrol-design ekibi olarak geliştirdik ve birinci olduk.</dd></div>
 <div style="--i:2"><dt>Fikir</dt><dd>Batman'da petrol haber başlığı değil, gündelik hayat. Kurgusal bir petrol şirketi üzerinden o emeğin görünmeyen yolculuğunu anlattık.</dd></div>
 <div style="--i:3"><dt>Nasıl çalışıyor</dt><dd>Kaydırdıkça kamera kuyudan rezervuara, oradan rafineri ve tankere ilerliyor. Pompa, rafineri ve tanker modelleri kodla üretildi.</dd></div>
 <div style="--i:4"><dt>Neyle kurduk</dt><dd>React Three Fiber, GSAP, Lenis ve AWS Amplify.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/YerdemA/raman-petrol"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a><a class="act" href="https://raman-petrol.amplify.app"><span>Canlı siteyi aç</span></a></div></div></div>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/YerdemA/raman-petrol" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a><a class="act" href="https://raman-petrol.amplify.app" target="_blank" rel="noopener noreferrer"><span>Canlı siteyi aç</span></a></div></div></div>
 
 <script id="vs" type="x-shader">#version 300 es
 precision highp float;precision highp int;precision highp sampler2D;
@@ -597,38 +601,41 @@ if(b2){const mk=(t,src)=>{const s=b2.createShader(t);b2.shaderSource(s,src);b2.c
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),F=1/Math.tan(17.5*PI/180);
 const ground=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8'].map(hex),deep=['#0a2c31','#1d2416','#2a1930','#381f12'].map(hex),ink=[hex('#1f1322'),hex('#f3e7e1')],dark=[1,1,1,1,1,1,1,1,0];
 /* x, y, ölçek, yön, eğim, gölge, zemin yüksekliği, yansıma */
-const wide=[[0,1,1,0,0,0,-.5,.3],[-2,.12,.9,0,0,1.25,-1.6,.42],[1.75,.12,1.02,-.35,.2,1.5,-1.55,.42],[-1.75,.12,.8,.42,.14,1.8,-1.66,.42],[1.58,.12,.96,-.34,.07,1.7,-1.5,.42],[-1.6,-.14,1,.42,.12,1.6,-1.62,.42],[-2.6,-.2,.68,.35,.05,.9,-2.6,0],[0,-2.72,1,0,.24,0,-3.2,0],[2.35,.05,.92,-.42,.08,1.5,-1.35,.3]];
-const wideD=[[2.3,0,1.22,-.6,.22,1.6,-1.9,.35],[2.35,.05,1,-.5,.18,1.9,-2.15,.35],[1.86,.02,.92,-.4,.08,1.6,-1.5,.35],[2.25,-.05,1.2,-.7,.12,1.7,-1.75,.35]];
+const wide=[[0,1,1,0,0,0,-.5,.3],[-2.1,.12,.88,0,0,1.25,-1.6,.42],[2.05,.12,.98,-.35,.2,1.5,-1.55,.42],[-2.05,.12,.78,.42,.14,1.8,-1.66,.42],[1.92,.12,.94,-.34,.07,1.7,-1.5,.42],[-1.95,-.14,.96,.42,.12,1.6,-1.62,.42],[-2.75,-.2,.68,.35,.05,.9,-2.6,0],[0,-2.72,1,0,.24,0,-3.2,0],[2.45,.05,.9,-.42,.08,1.5,-1.35,.3]];
+const wideD=[[2.35,0,1.16,-.6,.22,1.6,-1.9,.35],[2.4,.05,.96,-.5,.18,1.9,-2.15,.35],[2.02,.02,.9,-.4,.08,1.6,-1.5,.35],[2.3,-.05,1.14,-.7,.12,1.7,-1.75,.35]];
 const slim=[[0,1.1,1,0,0,0,.5,.28],[0,1.02,.56,0,0,1.25,.02,.35],[0,.98,.6,-.35,.2,1.5,0,.35],[0,1.05,.44,-.4,.16,1.8,.06,.35],[0,.98,.56,-.3,.07,1.6,.05,.3],[0,.9,.55,-.42,.12,1.6,.1,.35],[.95,-.3,.95,.3,0,.7,-2.6,0],[0,-3.62,1,0,.24,0,-4,0],[0,1.25,.56,-.3,.06,1.4,.42,.28]];
 let vw,vh,asp,dpr,secs,small,room=0,aroom=-1;const foot=$('.foot');
-const size=()=>{vw=innerWidth;vh=cv.clientHeight||innerHeight;asp=vw/vh;small=vw<900;dpr=Math.min(devicePixelRatio||1,small?2:1.75);cv.width=vw*dpr;cv.height=vh*dpr;gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);bc.width=vw*k;bc.height=vh*k;b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop);const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ol=$('#hakkimda ol');aroom=small?-1:2.52*(1-2*(ol.offsetTop+ol.offsetHeight)/vh)};
+const size=()=>{vw=innerWidth;vh=cv.clientHeight||innerHeight;asp=vw/vh;small=vw<900;dpr=Math.min(devicePixelRatio||1,small?2:1.75);cv.width=vw*dpr;cv.height=vh*dpr;gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);bc.width=vw*k;bc.height=vh*k;b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop);const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ha=$('#hakkimda .in');aroom=small?-1:2.52*(1-2*(ha.getBoundingClientRect().bottom-ha.closest('.pin').getBoundingClientRect().top)/vh)};
 size();addEventListener('resize',size);const fro=new ResizeObserver(()=>size());fro.observe($('main'));fro.observe(foot);
 const place=(i,open)=>{const v=5.045*asp;if(small){const a=[...(open?[0,1.2,[.62,.42,.5,.55][i-2],wideD[i-2][3]*.7,.15,1.6,.15,.3]:slim[i])];
    if(!open&&i===0){a[2]=Math.min(v*.89/NW,.9);a[1]=1.92-NH*a[2]/2;a[6]=a[1]-NH*a[2]/2-.07}else if(i<6||i===8)a[2]*=Math.min(1.25,v/2.6);if(i===6){a[0]=v*.46;a[2]=.6}if(i===7&&v<3)a[1]=-4.5;return a}
-  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=1.92-room-.2;a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);return a};
+  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=Math.max(.65,1.92-room-.2);a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);return a};
 const where=()=>{const y=scrollY;let i=0;while(i<secs.length-2&&y>=secs[i+1])i++;return i+sat((y-secs[i])/(secs[i+1]-secs[i]))};
 
 let f=0,t=0,last=0,det=-1,od=0,intro=calm?1:0,mx=9,my=9,tx0=9,ty0=9,ms=0,mt=0,px=0,py=0,spin=0;
-addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;tx0=px*asp*8/F;ty0=py*8/F;mt=1;lens.block=!!e.target.closest?.('a,button,h2,h3,p,small,li,dl,ol');if(mx>8){mx=tx0;my=ty0}});
+addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;tx0=px*asp*8/F;ty0=py*8/F;mt=1;lens.block=!!e.target.closest?.('.panel,a,button,h2,h3,p,small,li,dl,ol');if(mx>8){mx=tx0;my=ty0}});
 addEventListener('pointerdown',e=>{if(e.pointerType!=='touch'||e.target.closest?.('a,button'))return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;mx=tx0=px*asp*8/F;my=ty0=py*8/F;lens.block=false;lens.tap=performance.now()+2600;lens.h=Math.min(lens.h,.03)});
 addEventListener('scroll',()=>lens.tap=0,{passive:true});
 document.addEventListener('pointerleave',()=>mt=0);
 function frame(now){
   const dt=Math.min((now-last)/1000||0,.05);last=now;if(!calm)t+=dt;
   const d=r=>calm?1:1-Math.exp(-dt*r);
-  if(jump){jump.k=Math.min(1,jump.k+dt/1.2);f=jump.b;if(jump.k>=1)jump=null}else f+=(where()-f)*d(7);od+=((det>=0?1:0)-od)*d(4.6);if(od<.0005&&det<0)od=0;intro=Math.min(1,intro+dt/1.9);
+  if(jump){jump.k=Math.min(1,jump.k+dt/.75);f=jump.b;if(jump.k>=1)jump=null}else f+=(where()-f)*d(6.5);od+=((det>=0?1:0)-od)*d(5.2);if(od<.0005&&det<0)od=0;intro=Math.min(1,intro+dt/1.9);
   mx+=(tx0-mx)*d(9);my+=(ty0-my)*d(9);ms+=(mt-ms)*d(5);lensStep(dt,d,now);
   draw();
 }
 let jump=null;
 window.__jump=b=>{const a=jump?(jump.k>.5?jump.b:jump.a):Math.round(f);f=b;lens.tap=0;jump=a===b||calm?null:{a,b,k:0}};
-let lastDet=0,nav=-1;const FA=$$('main .pin');const NA=$$('header nav a'),NK=[-1,0,1,1,1,1,1,2,3];
+let lastDet=0,nav=-1,pBg='',pIk='',pVl='';const FA=$$('main .pin');const NA=$$('header nav a'),NK=[-1,0,1,1,1,1,1,2,3];
 function draw(){
-  const i=jump?jump.a:Math.min(S-2,Math.floor(f)),j2=jump?jump.b:i+1,k=jump?jump.k:sat((f-i-.36)/.52),e=ease(k),A=place(i),B=place(j2),L=A.map((v,j)=>mix(v,B[j],e));
+  const i=jump?jump.a:Math.min(S-2,Math.floor(f)),j2=jump?jump.b:i+1,k=jump?jump.k:sat((f-i-.03)/.94),e=ease(k),A=place(i),B=place(j2),L=A.map((v,j)=>mix(v,B[j],e));
   if(det>=0)lastDet=det;const O=place(lastDet+2,true),oe=ease(od),T=L.map((v,j)=>mix(v,O[j],oe));
   const bg=ground[i].map((v,j)=>mix(mix(v,ground[j2][j],e),deep[lastDet][j],oe)),dk=mix(dark[i],dark[j2],e),ik=ink[0].map((v,j)=>mix(v,ink[1][j],dk>.5?1:0));
-  const css=c=>`rgb(${c.map(v=>Math.round(v*255)).join()})`;root.style.setProperty('--bg',css(bg));root.style.setProperty('--ink',css(ik));
-  if(!small)FA.forEach((e,j)=>{const o=j===S-1?sat((f-j+.4)/.25):Math.min(sat((f-j+.42)/.25),1-sat((f-j-.36)/.2));if(e._o!==o)e.style.opacity=e._o=o});else if(FA[0]._o!=null)FA.forEach(e=>{e.style.opacity='';e._o=null});
+  const tr=Math.sin(e*PI),css=c=>`rgb(${c.map(v=>Math.round(v*255)).join()})`,cBg=css(bg),cIk=css(ik),cVl=(64+tr*12).toFixed(1)+'%';
+  if(cBg!==pBg){pBg=cBg;root.style.setProperty('--bg',cBg)}
+  if(cIk!==pIk){pIk=cIk;root.style.setProperty('--ink',cIk)}
+  if(cVl!==pVl){pVl=cVl;root.style.setProperty('--veil',cVl);root.style.setProperty('--lveil',(72+tr*10).toFixed(1)+'%')}
+  if(!small)FA.forEach((el,j)=>{const fi=j===0?1:sat((f-j+.34)/.3),fo=j===S-1?1:1-sat((f-j-.04)/.3),o=Math.min(fi,fo);if(el._o!==o){el.style.opacity=el._o=o;el.style.pointerEvents=o<.05?'none':''}});else if(FA[0]._o!=null)FA.forEach(el=>{el.style.opacity='';el.style.pointerEvents='';el._o=null});
   const cur=NK[Math.round(f)];if(cur!==nav){nav=cur;NA.forEach((a,j)=>j===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
   const sway=calm?0:Math.sin(t*.25)*.1,yb=f<.5?.45:1;
   back(bg,T,mix(dk,1,oe),mix(i,j2,e));
@@ -653,7 +660,7 @@ window.__det=n=>det=n;
 {/* bölüm bağlantıları: kaydırmadan, doğrudan geçiş */
 const secs=$$('main section'),go=(id,push)=>{const el=document.getElementById(id),n=secs.indexOf(el);if(n<0)return false;
   const land=()=>{scrollTo({top:el.offsetTop,behavior:'instant'});window.__jump?.(n);el.tabIndex=-1;el.focus({preventScroll:true})};
-  if(calm)land();else{root.classList.add('jmp');clearTimeout(go.a);clearTimeout(go.b);go.a=setTimeout(land,170);go.b=setTimeout(()=>root.classList.remove('jmp'),760)}
+  if(calm)land();else{root.classList.add('jmp');clearTimeout(go.a);clearTimeout(go.b);go.a=setTimeout(land,160);go.b=setTimeout(()=>root.classList.remove('jmp'),520)}
   if(push)try{history.pushState(null,'','#'+id)}catch{}return true};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;if(go(a.getAttribute('href').slice(1),true))e.preventDefault()});
 addEventListener('popstate',()=>go(location.hash.slice(1)||'giris'));}
@@ -663,7 +670,7 @@ const close=()=>{if(cur<0)return;D[cur].classList.remove('on');root.classList.re
 $$('[data-open]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.open)));
 D.forEach(d=>{$('.x',d).addEventListener('click',close);d.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const a=$$('button,a',d),i=a.indexOf(document.activeElement);if(e.shiftKey&&i===0){e.preventDefault();a.at(-1).focus()}else if(!e.shiftKey&&i===a.length-1){e.preventDefault();a[0].focus()}})});
 addEventListener('keydown',e=>e.key==='Escape'&&close());
-$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='Adresi seçip kopyala'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
+$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='salihatic@gmail.com'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
 }
 </script>
 </body>
