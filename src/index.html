@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muhammed Salih Atiç</title>
+<meta name="claude:search" content="Personal portfolio site of a software engineer, in Turkish. The name is written in glossy 3D pearls that reshape as the visitor scrolls: a liquid drop, an octopus, a microchip, a newspaper feeding a chat bubble, a nodding oil pump, a branching code history, a landscape and an opening envelope. Pointing at the pearls opens a lens that shows a technology logo. States what he builds, shows projects with repositories, and ends with contact options. Also: portfolio, CV site, WebGL scroll animation.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/wdth.css">
+<style>
+/* Tek madde: ham petrol incileri. Karanlık bir stüdyo, yansıtan bir zemin; yalnızca iletişim aydınlık. */
+:root{color-scheme:light;--bg:#2a1628;--ink:#f3e7e1}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 17px/1.55 "Mona Sans Variable","Mona Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-stretch:125%;font-weight:560;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:2px}
+#gl,#bg{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}#bg{z-index:-1}
+main,header{transition:opacity .45s}
+.jmp main{opacity:0;transition:opacity .16s}section:focus{outline:none}
+#lb{position:fixed;z-index:6;left:0;top:0;pointer-events:none;opacity:0;padding:5px 14px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:560;white-space:nowrap}
+.hint{opacity:.86}.hint .t{display:none}@media(hover:none){.hint .t{display:inline}.hint .m{display:none}}
+.open main,.open header{opacity:0;pointer-events:none}
+.act{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-weight:500;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;isolation:isolate}
+.act::before{content:"";position:absolute;inset:-1px;background:var(--ink);transform:translateY(102%);transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:-1}
+@media(hover:hover){.act:hover::before{transform:none}.act:hover span,.act:hover .ic{color:var(--bg)}}
+.act{gap:10px}.act.pri{color:var(--bg);background:var(--ink);border-color:var(--ink)}.act.pri::before{background:var(--bg)}
+@media(hover:hover){.act.pri:hover span,.act.pri:hover .ic{color:var(--ink)}}
+.ic{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.soc{display:flex;gap:4px;list-style:none;margin:0;padding:0}.soc a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;transition:background .3s,color .3s}
+@media(hover:hover){.soc a:hover{background:var(--ink);color:var(--bg)}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Tabler Icons, MIT --><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></symbol><symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077" /><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5l0 14" /><path d="M18 13l-6 6" /><path d="M6 13l6 6" /></symbol></svg>
+<style>
+header{position:fixed;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,3.4vw,56px);font-size:16px;font-weight:500}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
+header .act{min-height:42px;padding:0 20px}header nav a:not(.act){background:linear-gradient(currentColor,currentColor) 0 calc(50% + 12px)/0 1px no-repeat;transition:background-size .4s cubic-bezier(.2,.8,.2,1)}
+header nav a:not(.act):hover,header nav a[aria-current]:not(.act){background-size:100% 1px}
+header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}
+</style>
+<header><a href="#giris" aria-label="Muhammed Salih Atiç, başa dön"><span class="lg">Muhammed Salih Atiç</span><span class="sm">M. Salih Atiç</span></a><nav aria-label="Bölümler"><a class="lg" href="#ne-yapiyorum">Ne yapıyorum</a><a href="#projeler">Projeler</a><a class="lg" href="#hakkimda">Hakkımda</a><a class="act" href="#iletisim"><span>İletişim</span></a></nav></header>
+<canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div>
+
+<main>
+<style>
+section{position:relative;height:170svh}
+.pin{position:sticky;top:0;height:100svh;padding:84px clamp(18px,3.4vw,56px) clamp(24px,4.5vh,52px)}
+#giris .pin{display:flex;align-items:flex-end;z-index:2}
+.foot{width:100%}
+.say{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
+.say h2{font-size:clamp(28px,3.1vw,54px);line-height:1.08;max-width:22ch;letter-spacing:-.032em}
+.say p{margin-top:14px;font-size:clamp(16px,1.2vw,19px);line-height:1.5;max-width:68ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-end}
+.shop{display:flex;flex-wrap:wrap;gap:0 20px}.shop a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
+#giris .cta{max-width:440px}@media(max-width:1160px){#giris .cta{max-width:330px}}@media(max-width:899px){#giris .cta{max-width:none}}
+.nogl #giris h1{position:static;width:auto;height:auto;clip-path:none;white-space:normal;font-size:12vw}
+@media(max-width:899px){.say{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start;gap:8px 12px}.say h2{font-size:clamp(26px,6.7vw,40px)}}
+@media(max-width:899px){#giris{height:auto}#giris .pin{position:relative;height:auto;min-height:100svh;padding-top:calc(84px + min(39vw,330px))}}
+</style>
+<section id="giris"><div class="pin">
+<h1 class="vh">Muhammed Salih Atiç</h1>
+<div class="foot"><div class="say"><div><h2>Yapay zekâyı, insanların kullandığı ürünlere dönüştürüyorum</h2>
+<p>Karmaşık problemleri analitik bir yaklaşımla parçalarına ayırıp sistematik şekilde çözmeyi seven bir Yazılım Mühendisliği son sınıf öğrencisiyim. Projelerimde asenkron veri akışları, hibrit arama mimarileri ve gerçek zamanlı veri altyapıları tasarlayıp hayata geçirdim. Yapay zekâyı hem ürünlerimin içine hem de geliştirme sürecime dahil ediyorum.</p></div>
+<div class="cta"><a class="act pri" href="#projeler"><span>Projeleri incele</span></a><a class="act" href="#iletisim"><span>Bana ulaş</span></a>
+<div class="shop"><a href="https://apps.apple.com/tr/app/id6806376062" aria-label="App Store, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" aria-label="Google Play, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
+<ul class="soc"><li><a href="https://github.com/ymsalih" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li><li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li><li><a href="https://www.instagram.com/salihatic/" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg></a></li></ul></div></div>
+</div>
+</div></section>
+
+<style>
+.pro .pin{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;z-index:2}
+.txt{position:relative;width:min(100%,clamp(330px,39vw,620px))}
+.right .txt{margin-left:auto}
+.txt h2{font-size:clamp(38px,5.5vw,96px);line-height:1.05}
+.txt p{margin-top:clamp(16px,2.4vh,28px);max-width:36ch;font-size:clamp(17px,1.35vw,21px);line-height:1.45}
+.txt small{display:block;margin-top:12px;font-size:15px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:clamp(20px,3.4vh,38px)}.go a{gap:8px;display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+@media(max-width:899px){.pro .pin{justify-content:flex-end}.txt{width:100%;max-width:560px}.right .txt{margin-left:0}}
+</style>
+<style>
+.what li{padding:clamp(12px,2vh,20px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent)}
+.what ul{list-style:none;margin-top:clamp(18px,3.4vh,38px)}
+.what .txt{width:min(100%,clamp(330px,47vw,720px))}.what .txt h2{font-size:clamp(34px,4.4vw,76px)}
+.what h3{font-stretch:112%;font-weight:560;font-size:clamp(18px,1.6vw,25px);letter-spacing:-.015em}
+.what .txt li p{margin-top:5px;max-width:56ch;font-size:clamp(15.5px,1.15vw,18px)}
+@media(max-width:899px){.what{height:auto}.what .pin{position:relative;height:auto;min-height:100svh;padding-top:51svh}}
+</style>
+<section id="ne-yapiyorum" class="pro right what"><div class="pin"><div class="txt">
+<h2>Fikri çalışan bir ürüne dönüştürüyorum</h2>
+<ul>
+<li><h3>Yapay zekâ entegrasyonu</h3><p>Kendi belgelerinden cevap veren asistanlar, akıllı arama ve sohbet özellikleri. <a href="#cevrimdisi-rag">RAG asistanı</a> ve <a href="#haber-chatbotu">haber chatbotu</a> örnekleri.</p></li>
+<li><h3>Mobil uygulama</h3><p>iOS ve Android için tek kod tabanı; tasarımdan aboneliğe, mağaza yayınına kadar. Örneği <a href="#projeler">Octopus English</a>.</p></li>
+<li><h3>Web ve 3D deneyim</h3><p>Kaydırdıkça ilerleyen tanıtım siteleri ve yönetim panelleri. Örneği <a href="#raman-petrol">Raman Petrol</a>.</p></li>
+</ul>
+<small class="hint"><span class="m">İncilerin üzerine gel</span><span class="t">İncilere dokun</span>, kullandığım teknolojiler ortaya çıksın.</small>
+</div></div></section>
+
+<section id="projeler" class="pro"><div class="pin"><div class="txt">
+<h2>Octopus English</h2>
+<p>İngilizceyi kural ezberleterek değil, konuşturup yazdırarak öğreten mobil uygulama.</p>
+<small>App Store ve Google Play'de yayında</small>
+<div class="go"><button class="act" type="button" data-open="0"><span>Nasıl yaptığımı gör</span></button><a href="https://apps.apple.com/tr/app/id6806376062"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
+</div></div></section>
+
+<section id="cevrimdisi-rag" class="pro right"><div class="pin"><div class="txt">
+<h2>Çevrimdışı RAG Asistanı</h2>
+<p>Belgelerden soru yanıtlıyor, internete hiç çıkmıyor. Model de belgeler de cihazda kalıyor.</p>
+<small>Microsoft Türkiye stajı</small>
+<div class="go"><button class="act" type="button" data-open="1"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/foundry-local-rag"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+</div></div></section>
+
+<section id="haber-chatbotu" class="pro"><div class="pin"><div class="txt">
+<h2>Mynet Haber Chatbotu</h2>
+<p>Haberleri 25 dakikada bir kendisi topluyor, soruları kaynak linkleriyle yanıtlıyor.</p>
+<small>RAG, hibrit arama, FastAPI</small>
+<div class="go"><button class="act" type="button" data-open="2"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/Mynet_chatbot"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+</div></div></section>
+
+<section id="raman-petrol" class="pro right"><div class="pin"><div class="txt">
+<h2>Raman Petrol</h2>
+<p>Batman petrolünün kuyudan tankere yolculuğu. Kaydırdıkça ilerleyen 3D bir anlatı.</p>
+<small>AWS Student Builder Group hackathon'unda 31 ekip arasında 1.</small>
+<div class="go"><button class="act" type="button" data-open="3"><span>Nasıl yaptığımızı gör</span></button><a href="https://github.com/YerdemA/raman-petrol"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://raman-petrol.amplify.app">Canlı site</a></div>
+</div></div></section>
+
+<style>
+#depolar .pin{z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
+#depolar .in{width:min(100%,clamp(330px,58vw,860px))}
+#depolar h2{font-size:clamp(32px,4.2vw,72px)}
+#depolar ul{list-style:none;margin-top:clamp(16px,3vh,34px)}
+#depolar li a{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4px 24px;align-items:baseline;padding:clamp(9px,1.45vh,16px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent);text-decoration:none;transition:padding .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
+#depolar li b{font-weight:560;font-stretch:112%;font-size:clamp(18px,1.5vw,23px);letter-spacing:-.015em}
+#depolar li span{font-size:15.5px;line-height:1.4}
+@media(hover:hover){#depolar li a:hover{padding-left:18px;border-color:currentColor}}
+#depolar .act{margin-top:clamp(14px,2.6vh,28px)}
+@media(max-width:899px){#depolar{height:auto;padding-bottom:50svh}#depolar .pin{position:relative;height:auto;min-height:100svh;justify-content:flex-start;align-items:flex-start;padding-top:104px}#depolar .in{width:74%}#depolar li a{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="depolar"><div class="pin"><div class="in">
+<h2>Diğer kodlarım</h2>
+<ul>
+<li><a href="https://github.com/ymsalih/3Dpremiumsiteler"><b>Yekar Auto</b><span>Oto galeri için kaydırmalı 3D showroom. React, Three.js</span></a></li>
+<li><a href="https://github.com/ymsalih/iqum"><b>IQUM</b><span>90 levelli, düello modlu hafıza oyunu. Flutter, Firebase</span></a></li>
+<li><a href="https://github.com/ymsalih/eslesuygulamasi"><b>Şark Köşesi</b><span>81 il için kayıtsız, takma adlı anlık sohbet. TypeScript</span></a></li>
+<li><a href="https://github.com/ymsalih/octopusenglish.web"><b>Octopus English Web</b><span>Uygulamanın tanıtım sitesi. Astro</span></a></li>
+<li><a href="https://github.com/ymsalih/TaskTracker"><b>Görev Yönetim Sistemi</b><span>Rol tabanlı görev takibi. ASP.NET Core, EF Core</span></a></li>
+</ul>
+<a class="act" href="https://github.com/ymsalih"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>github.com/ymsalih</span></a>
+</div></div></section>
+
+<style>
+#hakkimda .pin{z-index:2;padding-top:clamp(82px,11.5vh,150px)}
+#hakkimda h2{font-size:clamp(32px,3.9vw,66px);line-height:1.05}
+#hakkimda .lead{margin-top:12px;max-width:68ch;font-size:clamp(16px,1.25vw,19px);line-height:1.45}
+#hakkimda ul,#hakkimda ol{list-style:none;margin:0;padding:0;display:grid;column-gap:clamp(20px,3vw,48px)}
+#hakkimda ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(16px,2.8vh,32px)}
+#hakkimda ul li{padding:clamp(10px,1.6vh,18px) 0 clamp(12px,2vh,24px);border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+#hakkimda h3{font-stretch:112%;font-weight:560;font-size:clamp(18px,1.5vw,23px);letter-spacing:-.015em;line-height:1.25}
+#hakkimda ul p{margin-top:5px;font-size:clamp(15px,1.1vw,17px);line-height:1.42}
+#hakkimda ol{grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding-top:clamp(10px,1.6vh,18px)}
+#hakkimda ol li{font-size:15px;line-height:1.4}#hakkimda ol b{display:block;font-weight:560;font-size:16.5px}#hakkimda ol time{font-weight:500}
+@media(max-width:899px){#hakkimda{height:auto;padding-bottom:60svh}#hakkimda .pin{position:relative;height:auto;min-height:100svh;padding-top:104px}#hakkimda ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}#hakkimda ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+</style>
+<section id="hakkimda"><div class="pin">
+<h2>Ekibinize ne katarım</h2>
+<p class="lead">Hızlı öğrenen, sorumluluk alan ve ekiple uyumlu çalışan biri olarak, çalıştığım kuruma ölçülebilir değer katmayı hedefliyorum.</p>
+<ul>
+<li><h3>LLM uygulaması geliştirme</h3><p>Python, Gemini, Phi-3.5 ve LangChain ile iki asistan yazdım: <a href="#cevrimdisi-rag">çevrimdışı RAG</a> ve <a href="#haber-chatbotu">haber chatbotu</a>.</p></li>
+<li><h3>RAG ve arama kalitesi</h3><p>Vektör aramasını BM25 ile birleştirip sonuçları yeniden sıraladım. Kosinüs benzerliğini hazır araç kullanmadan yazdım.</p></li>
+<li><h3>Canlıya alma</h3><p><a href="#projeler">Octopus English</a> iki mağazada yayında. Abonelik, sunucu ve güncellemeleri ben yürütüyorum.</p></li>
+<li><h3>API ve veritabanı</h3><p>FastAPI ve ASP.NET Core ile arka uç; PostgreSQL, Supabase ve SQLite ile veri katmanı kurdum.</p></li>
+<li><h3>Güvenlik ve dayanıklılık</h3><p>Bir bot saldırısının ardından her isteği sunucuda doğrulayan, kotayla sınırlayan yapıya geçtim.</p></li>
+<li><h3>Ekip çalışması</h3><p>Üç farklı kurumda staj yaptım. <a href="#raman-petrol">Raman Petrol</a> ile ekipçe 31 takım arasında birinci olduk.</p></li>
+</ul>
+<ol aria-label="Stajlar ve eğitim">
+<li><time>2025</time><b>ISETIA Teknoloji</b>Yazılım stajı, ASP.NET Core</li>
+<li><time>2026</time><b>TEİAŞ</b>Staj, kurumsal BT sistemleri</li>
+<li><time>2026</time><b>Microsoft Türkiye</b>AI Innovators stajı, yerel RAG asistanı</li>
+<li><time>2027</time><b>Fırat Üniversitesi</b>Yazılım Mühendisliği, beklenen mezuniyet</li>
+</ol>
+</div></section>
+
+<style>
+#iletisim{height:auto}
+#iletisim .pin{position:relative;height:auto;min-height:100svh;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,3.4vh,36px);padding-top:96px}
+#iletisim .in{width:min(100%,clamp(330px,52vw,780px))}
+#iletisim h2{font-size:clamp(34px,4.6vw,78px);line-height:1.04}
+#iletisim .in>p{margin-top:18px;max-width:46ch;font-size:clamp(17px,1.3vw,20px)}
+#iletisim .cta{justify-content:flex-start;margin-top:26px}
+.ch{list-style:none;margin-top:clamp(22px,4vh,40px)}
+.ch a{display:grid;grid-template-columns:26px minmax(0,8.5em) minmax(0,1fr);gap:2px 16px;align-items:center;min-height:58px;padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);text-decoration:none;transition:padding .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
+@media(hover:hover){.ch a:hover{padding-left:16px;border-color:currentColor}}
+.ch b{font-weight:560;font-size:18px}.ch span{font-size:16px;overflow-wrap:anywhere}
+footer{font-size:15px}
+@media(max-width:899px){#iletisim .pin{padding-top:46svh}.ch a{grid-template-columns:26px minmax(0,1fr)}.ch span{grid-column:2}}
+</style>
+<section id="iletisim"><div class="pin"><div class="in">
+<h2>Bir fikrin ya da projen varsa konuşalım</h2>
+<p>Yapay zekâ özelliği, mobil uygulama, web sitesi ya da ekibinde bir yer... Kısaca ne düşündüğünü yaz, sana dönüş yapayım.</p>
+<div class="cta"><a class="act pri" href="mailto:salihatic@gmail.com?subject=Portfolyo%20siteniz%20%C3%BCzerinden"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>E-posta gönder</span></a><button class="act" type="button" id="kopya"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Adresi kopyala</span></button></div>
+<ul class="ch">
+<li><a href="mailto:salihatic@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><b>E-posta</b><span>salihatic@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg><b>LinkedIn</b><span>İş geçmişim ve belgelerim</span></a></li>
+<li><a href="https://github.com/ymsalih"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><b>GitHub</b><span>ymsalih, herkese açık kodlarım</span></a></li>
+<li><a href="https://www.instagram.com/salihatic/"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg><b>Instagram</b><span>@salihatic</span></a></li>
+</ul></div>
+<footer>Muhammed Salih Atiç, 2026</footer>
+</div></section>
+</main>
+
+<style>
+.det{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;color:#f3e7e1;transition:opacity .3s,visibility 0s .3s;padding:84px clamp(18px,3.4vw,56px) 64px}
+.det.on{visibility:visible;opacity:1;transition:opacity .3s .15s}
+.det .in{width:min(100%,clamp(330px,46vw,740px))}
+.det h2{font-size:clamp(36px,4.6vw,78px);line-height:1.06}
+.det dl{margin-top:clamp(28px,5vh,56px);display:grid;gap:clamp(20px,3vh,32px)}
+.det dt{font-weight:560;font-size:clamp(19px,1.5vw,23px);letter-spacing:-.01em}
+.det dd{margin-top:6px;max-width:58ch;color:#e6d6d0}
+.det .x{position:fixed;z-index:6;top:14px;right:clamp(18px,3.4vw,56px);--ink:#f3e7e1;--bg:#1f1322}
+.det .in>*,.det dl>div{transform:translateY(34px);opacity:0}
+.det.on .in>*,.det.on dl>div{transform:none;opacity:1;transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .6s;transition-delay:calc(.22s + var(--i,0)*.07s)}
+.ln{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.det .act{--ink:#f3e7e1;--bg:#1f1322}.det .x{margin:0;background:#1f1322;border-color:#8d7a86}
+@media(max-width:899px){.det{padding-top:46svh}}
+</style>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d0"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d0">Octopus English</h2><dl>
+<div style="--i:1"><dt>Neden yaptım</dt><dd>İngilizce öğrenirken kullandığım uygulamalar fazla karışıktı ve takıldığım yerlere dokunmuyordu. İhtiyacım olan uygulamayı kendim yazdım.</dd></div>
+<div style="--i:2"><dt>Ne yapıyor</dt><dd>Eklediğin kelimenin anlamını kendisi getiriyor, tekrar ettiriyor, hikâye dinletiyor, telaffuzunu kelime kelime kontrol ediyor ve yapay zekâyla senaryolu sohbet açıyor.</dd></div>
+<div style="--i:3"><dt>Neyle kurdum</dt><dd>iOS ve Android için tek Flutter kod tabanı. Firebase, Gemini, Google Cloud TTS ve RevenueCat ile abonelik.</dd></div>
+<div style="--i:4"><dt>En zor gün</dt><dd>4 Kasım 2026'da uygulama bot saldırısına uğradı. Yapay zekâ tarafındaki korumalar dayandı, ama çeviri servisinin kotası bir günde bitti. Artık her istek sunucuda kimlik ve uygulama doğrulamasından geçiyor.</dd></div>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://apps.apple.com/tr/app/id6806376062"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg><span>App Store</span></a><a class="act" href="https://play.google.com/store/apps/details?id=com.owlish.app"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d1"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d1">Çevrimdışı RAG Asistanı</h2><dl>
+<div style="--i:1"><dt>Problem</dt><dd>Kurumsal belgeler dışarı çıkamaz. Bulutta çalışan bir asistana yüklemek çoğu zaman seçenek bile değildir.</dd></div>
+<div style="--i:2"><dt>Çözüm</dt><dd>Phi-3.5 Mini ve Qwen3 Embedding modelleri Foundry Local ile bilgisayarın kendi donanımında çalışıyor. PDF, Word ve metin dosyalarını okuyor.</dd></div>
+<div style="--i:3"><dt>Kendim yazdığım kısım</dt><dd>Hazır vektör veritabanı kullanmadım. Parçaları SQLite içinde sakladım, kosinüs benzerliğini sıfırdan yazdım.</dd></div>
+<div style="--i:4"><dt>Doğruluk</dt><dd>Yalnızca belgelerdeki bilgiye dayanması, cevap belgede yoksa bunu söylemesi için yönlendiriliyor.</dd></div>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/foundry-local-rag"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d2"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d2">Mynet Haber Chatbotu</h2><dl>
+<div style="--i:1"><dt>Problem</dt><dd>Dil modeli bugünün haberini bilmez, bilmediğinde de uydurabilir. Cevabın gerçek metne dayanması gerekiyordu.</dd></div>
+<div style="--i:2"><dt>Veri</dt><dd>Arka planda 25 dakikada bir RSS kaynaklarını tarıyor, metni reklamlardan temizliyor, parçalayıp ChromaDB veritabanına yazıyor.</dd></div>
+<div style="--i:3"><dt>Arama</dt><dd>Anlam aramasını BM25 anahtar kelime aramasıyla birleştiriyor, sonuçları bir cross-encoder ile yeniden sıralıyor.</dd></div>
+<div style="--i:4"><dt>Neyle kurdum</dt><dd>FastAPI arka uç, Gradio arayüz, yanıt için Gemini 2.5 Flash.</dd></div>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/Mynet_chatbot"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
+<div class="det" role="dialog" aria-modal="true" aria-labelledby="d3"><button class="act x" type="button"><span>Kapat</span></button><div class="in"><h2 id="d3">Raman Petrol</h2><dl>
+<div style="--i:1"><dt>Dört saat, 31 ekip</dt><dd>AWS Student Builder Group'un front-end hackathon'unda petrol-design ekibi olarak geliştirdik ve birinci olduk.</dd></div>
+<div style="--i:2"><dt>Fikir</dt><dd>Batman'da petrol haber başlığı değil, gündelik hayat. Kurgusal bir petrol şirketi üzerinden o emeğin görünmeyen yolculuğunu anlattık.</dd></div>
+<div style="--i:3"><dt>Nasıl çalışıyor</dt><dd>Kaydırdıkça kamera kuyudan rezervuara, oradan rafineri ve tankere ilerliyor. Pompa, rafineri ve tanker modelleri kodla üretildi.</dd></div>
+<div style="--i:4"><dt>Neyle kurduk</dt><dd>React Three Fiber, GSAP, Lenis ve AWS Amplify.</dd></div>
+</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/YerdemA/raman-petrol"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a><a class="act" href="https://raman-petrol.amplify.app"><span>Canlı siteyi aç</span></a></div></div></div>
+
+<script id="vs" type="x-shader">#version 300 es
+precision highp float;precision highp int;precision highp sampler2D;
+uniform sampler2D tP,tN;uniform int uA,uB,uW,uR;
+uniform float uK,uT,uS,uF,uAsp,uPx,uScl,uYaw,uPit,uMs,uIn;uniform vec3 uOff;uniform vec2 uM;uniform float uRef,uFl,uHole,uHR;
+out vec3 vN,vP;out float vTint,vD,vPx;
+vec2 rot(vec2 v,float a){float c=cos(a),s=sin(a);return vec2(c*v.x-s*v.y,s*v.x+c*v.y);}
+void form(int s,out vec3 p,out vec3 n,out float z,out float tint){
+ ivec2 q=ivec2(gl_VertexID%uW,gl_VertexID/uW+s*uR);
+ vec4 a=texelFetch(tP,q,0),b=texelFetch(tN,q,0);p=a.xyz;n=b.xyz;z=a.w;tint=0.;float w=b.w,t=uT;
+ if(s==1){
+  float d=.085*sin(p.x*2.6+t*.9)+.075*sin(p.y*3.1-t*.7+p.z*1.4)+.06*sin(p.z*3.7+t*1.1+p.x*2.);
+  float r=.02*sin(p.y*15.-t*2.2+p.x*4.);
+  if(w<.5){p*=1.+d+r;n=normalize(n+.9*vec3(cos(p.x*2.6+t*.9),cos(p.y*3.1-t*.7),cos(p.z*3.7+t*1.1))*.28);}
+  else{p.xz=rot(p.xz,t*.18*w);p.y+=.08*sin(t+w*9.);}
+ }else if(s==2){
+  float a0=atan(p.z,p.x);p.y+=.05*sin(t*1.3);
+  if(w>0.){p.y+=.2*w*w*sin(t*1.3-w*5.+a0*2.);p.xz+=vec2(-sin(a0),cos(a0))*.3*w*w*sin(t*.9-w*4.+a0*3.);}
+  else if(w>-.5)p*=1.+.018*sin(t*1.3+p.y*3.);
+  if(w<-.5)tint=w<-1.5?2.:1.;
+ }else if(s==3||s==6){
+  float g=floor(w),f=fract(w);
+  if(g>0.){float d=fract(f-t*(s==3?-.22:.13)+g*.37);tint=d<.1?3.:0.;p*=1.+(tint>0.?.012:0.);}
+  if(w<-.5){tint=3.;p.z+=.03*sin(t*2.);}
+  p.y+=.04*sin(t*.9);
+ }else if(s==4){
+  /* gazete dalgalanır, ışık satırları tarar, bulunan satırlar balona akar */
+  if(w<3.5){
+   float sy=1.7-mod(t*.6,4.2),lf=w>.5&&w<2.5?exp(-pow((p.y-sy)/.17,2.)):0.,c=max(0.,p.x+p.y*.8-1.42);
+   float a1=p.x*1.7+t*.9,a2=p.y*1.4-t*.7;
+   p.z+=.075*sin(a1)+.05*sin(a2)+c*c*.95+lf*.1;p.x-=c*c*.3;
+   n=normalize(n+vec3(-.2*cos(a1)-c*1.5,-.1*cos(a2)-c*1.1,0.));
+   tint=w<-.5||(w>-.1&&w<.5)?1.:w<-.1?0.:(w>1.5&&w<2.5)||lf>.5?3.:2.;p.y+=.03*sin(t*.8);
+  }else if(w<8.5){
+   if(w>4.5){p.y+=.11*max(0.,sin(t*3.-(w-5.)*.8));tint=1.;}
+   p.y+=.055*sin(t*1.1);p.x+=.02*sin(t*.8);
+  }else{
+   float u=fract(w+t*.24);vec3 e=vec3(1.12,-.12,.9),m=mix(p,e,.55)+vec3(.05,.62,.75),a3=mix(p,m,u),b3=mix(m,e,u);
+   p=mix(a3,b3,u);z*=smoothstep(0.,.12,u)*(1.-smoothstep(.9,1.,u));tint=3.;
+  }
+ }else if(s==5){
+  float ph=t*.85,th=-.246*sin(ph);vec2 C=vec2(-1.12,-.38),V=vec2(0.,.78);
+  if(w>.5&&w<1.5){p.xy=V+rot(p.xy-V,th);n.xy=rot(n.xy,th);}
+  else if(w>1.5&&w<2.5)p.y+=1.42*sin(th);
+  else if(w>2.5&&w<3.5){p.xy=C+rot(p.xy-C,ph);n.xy=rot(n.xy,ph);}
+  else if(w>3.5){vec2 E=V+rot(vec2(-1.12,0.),th),Q=C+.27*vec2(cos(ph),sin(ph)),d=normalize(E-Q);p=vec3(mix(Q,E,p.x)+vec2(-d.y,d.x)*p.y,p.z);}
+ }else if(s==7){
+  float x=p.x,y=p.z;
+  p.y=.34*sin(x*.8+t*.35+y*.5)+.22*sin(y*1.5-t*.45+x*.35)+.09*sin(x*2.3-y*1.7+t*.6);
+  n=normalize(vec3(-(.27*cos(x*.8+t*.35+y*.5)+.2*cos(x*2.3-y*1.7+t*.6)),1.,-(.33*cos(y*1.5-t*.45+x*.35))));
+ }else if(s==8){
+  if(w>.5&&w<1.5){float an=2.45+.12*sin(t*.9);p.yz=vec2(.86,.1)+rot(p.yz-vec2(.86,.1),an);n.yz=rot(n.yz,an);}
+  else if(w>1.5){p.y+=.62+.07*sin(t*.9);if(w>2.5)tint=3.;}
+  p.y-=.3-.04*sin(t*.9);
+ }else{float q=p.x*.9+p.y*.5-t*.9;tint=.4;p.z+=.07*sin(q);p.y+=.022*sin(q);n=normalize(n+vec3(-.16*cos(q),0.,0.));}
+}
+void main(){
+ vec3 a,b,na,nb;float za,zb,ta,tb;form(uA,a,na,za,ta);form(uB,b,nb,zb,tb);
+ float id=float(gl_VertexID),r=fract(sin(id*12.9898)*43758.5453),r2=fract(sin(id*78.233)*24634.634);
+ float k=smoothstep(r*.38,r*.38+.62,uK),m=sin(k*3.14159);
+ vec3 p=mix(a,b,k),n=normalize(mix(na,nb,k)+1e-4);
+ vec3 mid=mix(a,b,.5);
+ p+=m*vec3(sin(mid.y*2.3+r*5.),cos(mid.x*1.9+r2*4.),sin(mid.x*1.4+mid.y*2.+r2*6.))*(.28+.5*r2);
+ float i=smoothstep(r*.4,r*.4+.6,uIn);p=mix(normalize(p+1e-3)*(3.4+3.*r2)+vec3(0.,-2.5,0.),p,i);
+ p.xz=rot(p.xz,uYaw);n.xz=rot(n.xz,uYaw);p.yz=rot(p.yz,uPit);n.yz=rot(n.yz,uPit);
+ p=p*uScl+uOff;
+ float ds=8.-p.z;vec2 d=p.xy*8./ds-uM;float l=length(d)+1e-4,e=exp(-l*l*5.5)*uMs*(1.-uHole);
+ float l2=mix(l,sqrt(l*l+uHR*uHR),uHole*(1.-smoothstep(uHR*.9,uHR*3.2,l))),ri=(l2-uHR)/(.4*uHR);
+ p.xy+=d/l*(e*.3+l2-l)*ds/8.;p.z+=e*.35+uHole*.22*exp(-ri*ri);
+ if(uRef>0.){p.y=2.*uFl-p.y;float g=uFl-p.y;p.x+=.05*g*sin(g*11.-uT*1.7+p.x*2.);p.y+=.03*sin(p.x*5.+uT*1.3);n.y=-n.y;}
+ float dist=8.-p.z;
+ gl_Position=vec4(p.x*uF/uAsp,p.y*uF,(dist-.5)/30.*2.*dist-dist,dist);
+ float size=mix(za,zb,k)*uS*uScl*(.82+.36*r)*(1.+.5*e)*smoothstep(0.,.3,i);
+ vPx=max(size*uF*uPx/dist,1.);gl_PointSize=vPx+1.5;
+ vN=n;vP=p;vD=dist;vTint=k<.5?ta:tb;
+}</script>
+<script id="fs" type="x-shader">#version 300 es
+precision highp float;in vec3 vN,vP;in float vTint,vD,vPx;uniform float uT,uLit,uRef,uFl;out vec4 o;
+void main(){
+ vec2 c=(gl_PointCoord*2.-1.)*(vPx+1.5)/vPx;c.y=-c.y;float r2=dot(c,c),l=sqrt(r2);
+ float a=1.-smoothstep(1.-2.2/vPx,1.+.6/vPx,l);if(a<.08)discard;
+ vec3 n=vec3(c,sqrt(max(1.-r2,0.))),N=normalize(vN),L=normalize(vec3(-.45,.8,.55));
+ float mac=smoothstep(-.75,.95,dot(N,L)),dif=max(dot(n,L),0.),rim=pow(1.-clamp(abs(N.z),0.,1.),2.);
+ float f=N.x*1.3+N.y*1.9+vP.y*.55+vP.x*.3+uT*.07+n.y*.16;
+ float s1=.5+.5*sin(f*3.2),s2=.5+.5*sin(f*3.2+2.2),s3=.5+.5*sin(f*1.7+4.);
+ vec3 plum=vec3(.17,.06,.16),petrol=vec3(.03,.27,.31),copper=vec3(.74,.37,.24),sea=vec3(.52,.73,.67);
+ vec3 col=mix(plum,petrol,smoothstep(.2,.85,s1));
+ col=mix(col,copper,smoothstep(.72,1.,s2)*(.45+.4*rim));
+ col=mix(col,sea,smoothstep(.8,1.,s3*s1)*.55+rim*.16);
+ col=mix(col,mix(sea,vec3(.93,.72,.6),smoothstep(.3,.9,s2))*(.42+.5*s1),uLit*.62);
+ col*=.34+.95*mac*(.5+.65*dif);
+ vec3 r=2.*n.z*n-vec3(0.,0.,1.);
+ float box=smoothstep(.55,.8,r.y)*smoothstep(.62,.3,abs(r.x+.25));
+ col+=vec3(1.,.95,.92)*(box*.34*(.35+mac)+pow(max(dot(r,L),0.),34.)*.75*mac);
+ if(vTint>2.5)col=mix(vec3(.87,.42,.27),vec3(1.,.72,.56),dif*.75)*(.72+.4*dif);
+ else if(vTint>1.5)col=vec3(.07,.03,.08)+box*.8;
+ else if(vTint>.3&&vTint<.5)col=col*1.22+mix(vec3(.10,.13,.13),vec3(.20,.12,.08),s2)*(.55+.6*dif)+(1.-smoothstep(3.,8.,vPx))*vec3(.2,.17,.15);
+ else if(vTint>.5)col=vec3(.96,.89,.84)*(.6+.42*dif)*(.66+.36*mac);
+ a*=1.-smoothstep(8.8,13.,vD);if(uRef>0.){float g=uFl-vP.y;if(g<0.)discard;float k=uRef*exp(-g*1.7);o=vec4(col*.9*k,k);}else o=vec4(col*a,a);
+}</script>
+<script id="lv" type="x-shader">#version 300 es
+precision highp float;in vec2 aA,aB;in float aR;uniform vec2 uM;uniform float uK,uH,uZ,uF,uAsp,uD,uT;out float vS;
+void main(){
+ float k=smoothstep(aR*.35,aR*.35+.65,uK),h=smoothstep(aR*.3,aR*.3+.7,uH);
+ vec2 p=mix(aA,aB,k)+sin(k*3.14159)*.55*vec2(sin(aR*241.),cos(aR*157.));
+ p.x*=cos(.3*sin(uT*1.2));p=mix(1.5*vec2(cos(aR*311.),sin(aR*311.)),p,h)*uZ+uM;
+ gl_Position=vec4(p.x*uF/(8.*uAsp),p.y*uF/8.,-.9,1.);vS=max(uD*(.35+.65*h),1.);gl_PointSize=vS+1.;
+}</script>
+<script id="lf" type="x-shader">#version 300 es
+precision highp float;in float vS;uniform vec3 uC;out vec4 o;
+void main(){vec2 c=(gl_PointCoord*2.-1.)*(vS+1.)/vS;c.y=-c.y;float r=dot(c,c),a=1.-smoothstep(1.-2.2/vS,1.+.6/vS,sqrt(r));if(a<.08)discard;
+ vec3 n=vec3(c,sqrt(max(1.-r,0.)));float d=max(dot(n,normalize(vec3(-.45,.8,.6))),0.);
+ o=vec4((uC*(.84+.42*d)+pow(d,14.)*.45)*a,a);}</script>
+<script id="bf" type="x-shader">#version 300 es
+precision highp float;uniform vec2 uR;uniform vec3 uC;uniform vec4 uO;uniform vec2 uL;uniform float uT,uS,uD;out vec4 o;
+uniform vec2 uF;
+/* karanlık stüdyo: yumuşak anahtar ışık, belli belirsiz ipek, altta petrol gibi yansıtan zemin */
+float h(vec2 p){p+=vec2(sin(p.y*.62+uT*.05+uS*.9),cos(p.x*.55-uT*.04))*.85;p+=vec2(sin(p.y*1.1-uT*.035),cos(p.x*.9+uS*.7))*.4;float a=sin(p.x*1.1+p.y*.85+uS*1.1),b=sin(p.x*.5-p.y*1.2+1.7);return .5*a*a+.4*b*b;}
+float hash(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+vec3 wall(vec2 w){
+ vec2 p=w*.5;float e=.06,a=h(p);vec3 n=normalize(vec3(a-h(p+vec2(e,0.)),a-h(p+vec2(0.,e)),e*2.2));
+ float dif=dot(n,normalize(vec3(-.5+uL.x*.3,.7+uL.y*.2,.7)));
+ vec2 g=w-uO.xy-vec2(-.25+uL.x*.5,.75);float key=exp(-dot(g,g)*.12),core=exp(-dot(g,g)*.42);
+ vec3 lit=mix(uC,uC.gbr*.35+uC*.9+vec3(.05,.03,.02),.45);
+ vec3 dk=uC*(.42+.34*dif)+lit*key*.62+lit*core*.38;
+ vec3 lg=uC*(.9+.1*dif+.09*key);
+ return mix(lg,dk,uD);
+}
+void main(){
+ vec2 w=(gl_FragCoord.xy*2.-uR)/uR.y*2.52;vec3 c=wall(w);
+ float q=uF.x-w.y;
+ if(q>0.&&uF.y>0.){float z=1./(q+.16);vec2 m=vec2(w.x+.05*sin(z*5.-uT*.8+w.x*2.)*q*3.,uF.x+q*.9+.05*sin(w.x*z*1.5+uT*.7));
+  float rip=sin(w.x*z*.8+uT*.5)*sin(z*9.-uT*1.1);
+  vec3 fl=wall(m)*mix(.93,.62,uD)*(1.+rip*.07*smoothstep(2.4,0.,q));fl+=uC*exp(-q*9.)*.22;
+  c=mix(c,fl,uF.y*smoothstep(0.,.05,q));}
+ float sh=uO.z>.05?exp(-dot((w-uO.xy-vec2(.38,-.55)*uO.z)/uO.z,(w-uO.xy-vec2(.38,-.55)*uO.z)/uO.z)*.9)*uO.w:0.;
+ c*=1.-sh*mix(.22,.1,uD);c*=1.-mix(.06,.34,uD)*smoothstep(2.,5.4,length(w*vec2(.78,1.)));
+ c+=(hash(gl_FragCoord.xy)-.5)*.014;o=vec4(c,1.);
+}</script>
+<script type="module">
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,PI=Math.PI,root=document.documentElement;
+const W=256,R=innerWidth<900?72:150,N=W*R,S=9;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const mix=(a,b,k)=>a+(b-a)*k,sat=x=>Math.min(1,Math.max(0,x)),ease=k=>k*k*(3-2*k);
+
+/* ---------- formlar: her biri N nokta, [x,y,z,boyut] ve [nx,ny,nz,parça] ---------- */
+const P=new Float32Array(N*S*4),Q=new Float32Array(N*S*4);
+const put=(s,i,p,n,w=0,z=1)=>{const o=(s*N+i)*4;P.set([p[0],p[1],p[2],z],o);Q.set([n[0],n[1],n[2],w],o)};
+/* parts: [ağırlık, () => [p,n,w,z]] listesini N noktaya paylaştırır, sırayı karıştırır */
+function fill(s,parts){
+  const tot=parts.reduce((a,p)=>a+p[0],0),order=Uint32Array.from({length:N},(_,i)=>i);
+  for(let i=N-1;i>0;i--){const j=rnd()*(i+1)|0;[order[i],order[j]]=[order[j],order[i]]}
+  let i=0;parts.forEach(([w,f],k)=>{const end=k===parts.length-1?N:Math.min(N,i+Math.round(N*w/tot)),c=end-i;for(let j=0;j<c;j++)put(s,order[i++],...f(j,c))});
+}
+const g1=j=>(j*.7548776662+.5)%1,g2=j=>(j*.5698402910+.5)%1;
+const fib=(j,c)=>{const y=1-2*(j+.5)/c,r=Math.sqrt(1-y*y),a=j*2.399963;return[Math.cos(a)*r,y,Math.sin(a)*r]};
+const box=(cx,cy,cz,x,y,z,w=0,ang=0)=>{
+  const A=[y*z,y*z,x*z,x*z,x*y,x*y],t=A.reduce((a,b)=>a+b),c=Math.cos(ang),s=Math.sin(ang);
+  return[t*2,(j,m)=>{let r=(j+.5)/m*t,f=0;while(r>A[f]&&f<5)r-=A[f++];const u=g1(j)-.5,v=g2(j)-.5,p=f<2?[0,u*y,v*z]:f<4?[u*x,0,v*z]:[u*x,v*y,0],n=[0,0,0],ax=f>>1,sg=f&1?1:-1;p[ax]=sg*[x,y,z][ax]/2;n[ax]=sg;
+    return[[cx+p[0]*c-p[1]*s,cy+p[0]*s+p[1]*c,cz+p[2]],[n[0]*c-n[1]*s,n[0]*s+n[1]*c,n[2]],w]}]};
+const leg=(x0,y0,z0,x1,y1,z1,r,w=0)=>{const d=[x1-x0,y1-y0,z1-z0],l=Math.hypot(...d);return[l*r*6.3,(j,m)=>{const t=(j+.5)/m,a=j*2.399963,n=[Math.cos(a),0,Math.sin(a)];return[[x0+d[0]*t+n[0]*r,y0+d[1]*t,z0+d[2]*t+n[2]*r],n,w]}]};
+
+fill(1,[[96,(j,c)=>{const n=fib(j,c);return[n.map(v=>v*1.34),n,0]}],
+  ...[[2.15,.75,.2,.13],[-1.95,-.85,.5,.17],[1.55,-1.25,.6,.09],[-1.7,1.15,-.3,.08]].map(([x,y,z,r],k)=>[r*13,(j,c)=>{const n=fib(j,c);return[[x+n[0]*r,y+n[1]*r,z+n[2]*r],n,1+k*.2,.8]}])]);
+
+/* ahtapot */
+{const arms=[...Array(8)].map((_,k)=>{const a=k/8*2*PI+.39,front=Math.sin(a);return[13,(j,m)=>{
+    const t=1-Math.pow(1-(j+.5)/m,.62),at=u=>{const cu=Math.max(0,u-.55)/.45,rad=.3+1.75*Math.pow(u,1.12)-.32*cu*cu*cu,an=a+u*.75*(k%2?1:.55);return[Math.cos(an)*rad,-.3-1.02*(1-Math.exp(-3.4*u))+.62*cu*cu+.12*Math.sin(u*7+k),Math.sin(an)*rad]};
+    const p=at(t),q=at(t+.01),T=q.map((v,i)=>v-p[i]),l=Math.hypot(...T);T.forEach((v,i)=>T[i]=v/l);
+    let U=[-T[2],0,T[0]];const ul=Math.hypot(...U)||1;U=U.map(v=>v/ul);const V=[T[1]*U[2]-T[2]*U[1],T[2]*U[0]-T[0]*U[2],T[0]*U[1]-T[1]*U[0]];
+    const b=j*2.399963,r=.235*Math.pow(1-t,.8)+.03,n=U.map((v,i)=>v*Math.cos(b)+V[i]*Math.sin(b));
+    return[p.map((v,i)=>v+n[i]*r),n,Math.max(t,.002)]}]});
+ fill(2,[[62,(j,c)=>{const n=fib(j,c),up=n[1]>0?1.28:.86,b=1+.1*Math.max(0,n[1]);return[[n[0]*.74*b,.42+n[1]*.78*up,n[2]*.72*b],n,0]}],...arms,
+  ...[-1,1].flatMap(s=>{const c0=[s*.33,.2,.68];return[[2.6,(j,c)=>{const n=fib(j,c);return[c0.map((v,i)=>v+n[i]*.17),n,-1,.8]}],[1,(j,c)=>{const n=fib(j,c);return[[c0[0]+n[0]*.085,c0[1]+n[1]*.105,c0[2]+.115+n[2]*.08],n,-2,.7]}]]})]);}
+
+/* çip: sinyaller dışarı çıkmaz, çevredeki halkada döner */
+{const tube=(pts,r,k,len0,len1)=>{const L=[];let T=0;for(let i=1;i<pts.length;i++){const l=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);L.push(l);T+=l}
+   return[T*r*7,(j,m)=>{let d=(j+.5)/m*T,i=0;const u=d/T;while(i<L.length-1&&d>L[i])d-=L[i++];const a=pts[i],b=pts[i+1],q=d/L[i],b2=j*2.399963,dx=(b[0]-a[0])/L[i],dy=(b[1]-a[1])/L[i],n=[-dy*Math.cos(b2),dx*Math.cos(b2),Math.sin(b2)];return[[mix(a[0],b[0],q)+n[0]*r,mix(a[1],b[1],q)+n[1]*r,n[2]*r],n,k+mix(len0,len1,u)*.96]}]};
+ const parts=[box(0,0,.02,1.86,1.86,.3),box(0,0,.24,1.02,1.02,.16),box(0,0,.34,.5,.5,.1,-1)];
+ for(let side=0;side<4;side++)for(let k=0;k<6;k++){const o=(k-2.5)*.27,c=Math.cos(side*PI/2),s=Math.sin(side*PI/2),R2=([x,y])=>[x*c-y*s,x*s+y*c],bend=Math.sign(o)*(.1+Math.abs(o)*.42),far=1.62+(2.5-Math.abs(k-2.5))*.04;
+   parts.push(tube([[.93,o],[1.2,o],[1.2+Math.abs(bend),o+bend],[far+.12,o+bend]].map(R2),.034,1+side*6+k,0,1));
+   const e=R2([far+.17,o+bend]);parts.push([.3,(j,m)=>{const n=fib(j,m);return[[e[0]+n[0]*.075,e[1]+n[1]*.075,n[2]*.075],n,0,.8]}])}
+ const q=2.02,rr=.42,ring=[];for(let i=0;i<=80;i++){const a=i/80*2*PI,co=Math.cos(a),si=Math.sin(a),p=5;const k=Math.pow(Math.pow(Math.abs(co),p)+Math.pow(Math.abs(si),p),-1/p);ring.push([co*k*q,si*k*q])}
+ parts.push(tube(ring,.05,30,0,1));fill(3,parts);
+/* sürüm geçmişi: ana dal ve birleşen dallar */
+ const g=[],ln=(f,r,k,a,b)=>{const pts=[];for(let i=0;i<=40;i++)pts.push(f(i/40));g.push(tube(pts,r,k,a,b))},node=(x,y,r,w=0)=>g.push([r*r*16,(j,m)=>{const n=fib(j,m);return[[x+n[0]*r,y+n[1]*r,n[2]*r],n,w,.85]}]);
+ ln(t=>[0,mix(-3.1,3.1,t)],.06,1,0,1);
+ [[-2.5,-.4,.82],[-.9,1.5,-.78],[.5,2.7,.95],[-1.7,.6,1.5]].forEach(([a,b,x],k)=>{const e=t=>t<.28?t/.28:t>.72?(1-t)/.28:1,z=v=>v*v*(3-2*v);ln(t=>[x*z(e(t)),mix(a,b,t)],.045,2+k,mix(0,1,(a+3.1)/6.2),mix(0,1,(b+3.1)/6.2));node(x,mix(a,b,.42),.12);node(x,mix(a,b,.62),.12,k%2?-1:0)});
+ [-2.5,-1.7,-.9,-.4,.5,1.5,2.7].forEach((y,i)=>node(0,y,.17,i%3===1?-1:0));fill(6,g)}
+
+/* maskeden kabartma: kenara uzaklık yüksekliğe çevrilir */
+function relief(CW,CH,draw,M,D){const c=document.createElement('canvas');c.width=CW;c.height=CH;const x=c.getContext('2d',{willReadFrequently:true});draw(x);
+  const d=x.getImageData(0,0,CW,CH).data,f=new Float32Array(CW*CH);let area=0;for(let i=0;i<f.length;i++)if(d[i*4+3]>127){f[i]=1e4;area++}
+  for(let y=1;y<CH-1;y++)for(let i=1;i<CW-1;i++){const k=y*CW+i;if(f[k])f[k]=Math.min(f[k],f[k-1]+1,f[k-CW]+1,f[k-CW-1]+1.414,f[k-CW+1]+1.414)}
+  for(let y=CH-2;y>0;y--)for(let i=CW-2;i>0;i--){const k=y*CW+i;if(f[k])f[k]=Math.min(f[k],f[k+1]+1,f[k+CW]+1,f[k+CW+1]+1.414,f[k+CW-1]+1.414)}
+  const h=f.map(v=>{const q=1-Math.min(1,v/D);return v?Math.sqrt(1-q*q)*D:0});for(let n=0;n<3;n++)for(const st of[1,CW])for(let k=CW;k<f.length-CW;k++)if(f[k])h[k]=(h[k-st]+2*h[k]+h[k+st])/4;
+  let l,sp=Math.sqrt(area/M*1.155);do{l=[];for(let y=2,row=0;y<CH-3;y+=sp*.866,row++)for(let i=row%2*sp/2+2;i<CW-3;i+=sp){const k=Math.round(y)*CW+Math.round(i);if(f[k]){const gx=(h[k+2]-h[k-2])/4,gy=(h[k+2*CW]-h[k-2*CW])/4,g=Math.hypot(gx,gy,.8);l.push([i,y,h[k],-gx/g,gy/g,.8/g])}}sp*=1.006}while(l.length>M);return l}
+/* gazete ve sohbet balonu */
+function news(){
+  const X=-.36,sheet=(w,h,z,rot,code)=>[w*h*2.25,j=>{const x=(g1(j)-.5)*w,y=(g2(j)-.5)*h,c=Math.cos(rot),s=Math.sin(rot);return[[X+x*c-y*s,x*s+y*c,z],[0,0,1],code]}];
+  const ln=(x0,x1,y,w,rd=.026)=>[(x1-x0)*rd*22,(j,m)=>{const b=j*2.399963,e=(j+.5)/m;return[[X+mix(x0,x1,e),y+Math.sin(b)*rd,.05+Math.cos(b)*rd],[0,Math.sin(b),Math.cos(b)],w,.86]}];
+  const parts=[sheet(2.34,2.94,0,0,0),[3.4,j=>{const e=j%2,q=g1(j);/* arka yaprağın görünen kenarları */const x=e?mix(-1.17,1.17,q):mix(1.0,1.17,g2(j)),y=e?mix(-1.47,-1.28,g2(j)):mix(-1.47,1.47,q),c=Math.cos(.075),s=Math.sin(.075);return[[X+.05+x*c-y*s,-.04+x*s+y*c,-.14],[0,0,1],-.75]}]];
+  const tc=Math.cos(.34),ts=-Math.sin(.34),turn=(x,y,z,n,w,sz)=>[[1.12+x*tc+z*ts,-.66+y,.86-x*ts+z*tc],[n[0]*tc+n[2]*ts,n[1],-n[0]*ts+n[2]*tc],w,sz];
+  let H,B;parts.push([3.6,(j,m)=>{H??=relief(900,240,x=>{x.font='800 250px "Mona Sans Variable","Mona Sans",Arial,sans-serif';x.textAlign='center';const k=Math.min(1,860/x.measureText('HABER').width);x.translate(450,205);x.scale(k,1);x.fillText('HABER',0,0)},m,18);const e=H[j%H.length],q=1.98/900;return[[X+(e[0]-450)*q,1.12-(e[1]-120)*q,.03+e[2]*q*1.4],[e[3],e[4],e[5]],3,.9]}]);
+  parts.push(ln(-1,1,.79,3,.016),ln(-1,1,1.385,3,.016));
+  const ph=box(X-.55,.36,.05,.9,.66,.07,-.25);parts.push([ph[0]*2.1,ph[1]]);
+  for(let k=0;k<15;k++)parts.push(ln(.06,k%6===5?.5:.93+rnd()*.07,.64-k*.137,k===2||k===5?2:1,k===2||k===5?.036:.026));
+  for(let k=0;k<9;k++)parts.push(ln(-1,k%5===4?-.45:-.17+rnd()*.07,-.18-k*.137,k===1||k===5?2:1,k===1||k===5?.036:.026));
+  const bub=x=>{x.beginPath();x.roundRect(24,40,652,340,130);x.fill();x.beginPath();x.moveTo(110,300);x.quadraticCurveTo(135,420,62,486);x.quadraticCurveTo(230,470,310,350);x.fill()};
+  parts.push([9.5,(j,m)=>{B??=relief(700,500,bub,Math.round(m*.66),62);const n=B.length,e=B[j%n],q=1.95/700,bk=j>=n;return turn((e[0]-350)*q,-(e[1]-210)*q,(bk?-1:1)*e[2]*q*.95,[e[3],e[4],bk?-e[5]:e[5]],4,1)}]);
+  [-.42,0,.42].forEach((x,k)=>parts.push([1,(j,m)=>{const n=fib(j,m);return turn(x+n[0]*.12,n[1]*.12,.2+n[2]*.1,n,5+k,.8)}]));
+  /* bulunan satırlardan balona akan inciler */
+  const src=[[.5,.366],[.5,-.045],[-.6,-.317],[-.6,-.865]];parts.push([.2,(j,m)=>{const a=src[j%4],n=Math.ceil(m/4);return[[X+a[0]+(j%4<2?.42:.4),a[1],.12],[0,0,1],10+((j>>2)+.25*(j%4))/n*.999,1.75]}]);
+  fill(4,parts)}
+news();
+
+/* at başı pompa */
+{const parts=[box(.0,-1.32,0,3.5,.12,.95),leg(-.42,-1.26,.36,0,.76,.1,.055),leg(.5,-1.26,.36,0,.76,.1,.055),leg(-.42,-1.26,-.36,0,.76,-.1,.055),leg(.5,-1.26,-.36,0,.76,-.1,.055),leg(-.24,-.4,.25,.27,-.4,.25,.035),leg(-.24,-.4,-.25,.27,-.4,-.25,.035),
+  box(.08,.86,0,2.6,.2,.2,1),box(-1.12,-.86,0,.72,.8,.44),
+  [2.7,(j)=>{const a=mix(-.62,.62,g1(j)),e=rnd()<.4,r=e?1.6:mix(1.1,1.6,Math.sqrt(g2(j))),z=e?(rnd()-.5)*.24:(rnd()<.5?-.12:.12);return[[Math.cos(a)*r-.12,.86+Math.sin(a)*r*.82,z],e?[Math.cos(a),Math.sin(a),0]:[0,0,Math.sign(z)],1]}],
+  leg(1.47,-1.2,0,1.47,.5,0,.024,2),box(1.47,-1.14,0,.26,.3,.26),box(1.47,-.92,0,.42,.09,.12),
+  ...[-.3,.3].flatMap(z=>[[1.9,(j)=>{const a=g1(j)*PI+PI/2,ed=rnd()<.25,r=ed?.44:.44*Math.sqrt(g2(j));return[[-1.12+Math.cos(a)*r-.02,-.38+Math.sin(a)*r,z+Math.sign(z)*(ed?rnd()*.1:rnd()<.35?0:.1)],[0,0,Math.sign(z)],3]}],box(-1.0,-.38,z,.52,.12,.09,3),[.36,()=>[[rnd(),(rnd()-.5)*.07,z*.8+(rnd()-.5)*.06],[0,.2,Math.sign(z)],4]]]),
+  [2.6,()=>{const a=rnd()*2*PI,r=Math.pow(rnd(),.7);return[[Math.cos(a)*r*3,-1.41,Math.sin(a)*r*1.7],[0,1,0],0,.62]}]];fill(5,parts)}
+
+/* arazi */
+{const nx=Math.round(Math.sqrt(N*1.9)),nz=Math.floor(N/nx);for(let i=0;i<N;i++){const a=i%nx,b=Math.floor(i/nx);put(7,i,[(a/nx-.5)*13+(b%2)*.03,0,(Math.min(b,nz)/nz-.62)*6.8],[0,1,0],0,1.28)}}
+
+/* zarf */
+{const sl=(z0,w)=>[3,(j,m)=>{const x=g1(j),y=g2(j);let u=x,v=y;if(u+v>1){u=1-u;v=1-v}return[[mix(-1.3,1.3,u+v*.5),.86-v*1.02,.1+z0],[0,0,1],w]}],ed=(x0,y0,x1,y1,z,r,w)=>[Math.hypot(x1-x0,y1-y0)*r*8,(j,m)=>{const t=(j+.5)/m,a=j*2.399963,dx=x1-x0,dy=y1-y0,l=Math.hypot(dx,dy),n=[-dy/l*Math.cos(a),dx/l*Math.cos(a),Math.sin(a)];return[[x0+dx*t+n[0]*r,y0+dy*t+n[1]*r,z+n[2]*r],n,w]}];
+ const p=[box(0,0,-.16,2.6,1.72,.08),box(0,.02,0,2.24,1.36,.05,2),sl(0,1),
+  ed(-1.3,.86,0,-.16,.1,.05,1),ed(1.3,.86,0,-.16,.1,.05,1),ed(-1.3,.86,1.3,.86,.06,.05,0),ed(-1.3,-.86,1.3,-.86,.1,.055,0),ed(-1.3,-.86,-1.3,.86,.06,.055,0),ed(1.3,-.86,1.3,.86,.06,.055,0),ed(-1.3,-.86,-.12,.06,.2,.05,0),ed(1.3,-.86,.12,.06,.2,.05,0),
+  /* on cep: ust kenari V bicimli */
+  [6.5,(j)=>{const x=mix(-1.3,1.3,g1(j)),top=mix(.02,.84,Math.pow(Math.abs(x)/1.3,1.05));return[[x,mix(-.86,top,g2(j)),.13],[0,0,1],0]}]];
+ [[.42,-.86,.1],[.2,-.86,.7],[-.02,-.86,.46]].forEach(([y,a,b])=>p.push(ed(a,y,b,y,.05,.035,3)));fill(8,p)}
+
+/* ad: maskeden uzaklık alanı, oradan şişkin harf yüzeyi */
+const NW=6.6;let NH=2.5;
+function name(){
+  const CW=1320,CH=innerWidth<900?860:700,c=document.createElement('canvas');c.width=CW;c.height=CH;const x=c.getContext('2d',{willReadFrequently:true}),rows=['Muhammed','Salih Atiç'];
+  const face=q=>`800 ${q}px "Mona Sans Variable","Mona Sans",Arial,sans-serif`;try{x.letterSpacing='-3px';x.fontStretch=innerWidth<900?'condensed':'semi-condensed'}catch{}
+  let q=300;x.font=face(q);q*=(CW-24)/Math.max(...rows.map(w=>x.measureText(w).width));x.font=face(q);x.textAlign='center';
+  const cap=q*.73,gap=q*.2;rows.forEach((w,i)=>x.fillText(w,CW/2,14+cap+i*(cap+gap)));
+  const d=x.getImageData(0,0,CW,CH).data,f=new Float32Array(CW*CH);let y1=0;for(let i=0;i<f.length;i++)if(d[i*4+3]>127){f[i]=1e4;y1=Math.max(y1,i/CW|0)}
+  const a=1,b=1.414;for(let y=1;y<CH-1;y++)for(let i=1;i<CW-1;i++){const k=y*CW+i;if(f[k])f[k]=Math.min(f[k],f[k-1]+a,f[k-CW]+a,f[k-CW-1]+b,f[k-CW+1]+b)}
+  for(let y=CH-2;y>0;y--)for(let i=CW-2;i>0;i--){const k=y*CW+i;if(f[k])f[k]=Math.min(f[k],f[k+1]+a,f[k+CW]+a,f[k+CW+1]+b,f[k+CW-1]+b)}
+  const D=q*.082,hh=new Float32Array(f.length);let area=0;for(let i=0;i<f.length;i++)if(f[i]){const v=1-Math.min(1,f[i]/D);hh[i]=Math.sqrt(1-v*v)*D;area++}
+  for(let n=0;n<3;n++)for(const st of[1,CW])for(let k=CW;k<f.length-CW;k++)if(f[k])hh[k]=(hh[k-st]+2*hh[k]+hh[k+st])/4;
+  let list,sp=Math.sqrt(area/N*1.155);do{list=[];for(let row=0,y=1;y<CH-2;y+=sp*.866,row++)for(let i=row%2*sp/2+1;i<CW-2;i+=sp){const k=Math.round(y)*CW+Math.round(i);if(f[k])list.push([i,y,k])}sp*=1.006}while(list.length>N);
+  const sc=NW/CW;NH=y1*sc;const cy=y1/2;
+  fill(0,[[1,(j)=>{const e=j<list.length?list[j]:list[rnd()*list.length|0],k=e[2],gx=(hh[k+2]-hh[k-2])/4,gy=(hh[k+2*CW]-hh[k-2*CW])/4,l=Math.hypot(gx,gy,.8);return[[(e[0]-CW/2)*sc,(cy-e[1])*sc,hh[k]*sc*1.1],[-gx/l,gy/l,.8/l],0,.98]}]]);
+}
+name();
+
+/* ---------- WebGL2 ---------- */
+const cv=$('#gl'),gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true,powerPreference:'high-performance'});
+if(!gl)root.classList.add('nogl');
+if(gl){
+const sh=(t,id)=>{const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent.trim());gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(s));return s};
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'#vs'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'#fs'));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
+const U=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(pr,k)});
+gl.bindVertexArray(gl.createVertexArray());gl.enable(gl.DEPTH_TEST);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);
+const tx=[P,Q].map((d,i)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);return t});
+const load=()=>[P,Q].forEach((d,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,W,R*S,0,gl.RGBA,gl.FLOAT,d)});load();
+gl.uniform1i(U.tP,0);gl.uniform1i(U.tN,1);gl.uniform1i(U.uW,W);gl.uniform1i(U.uR,R);
+
+/* ---------- mercek: inciler açılır, içinde o bölümün teknolojisi belirir ----------
+   Simgeler: Simple Icons (CC0). Logolar sahiplerinin markasıdır. */
+const ICON={
+python:["Python", "3776AB", "M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"],
+flutter:["Flutter", "02569B", "M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"],
+dart:["Dart", "0175C2", "M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z"],
+react:["React", "61DAFB", "M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"],
+typescript:["TypeScript", "3178C6", "M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"],
+nextdotjs:["Next.js", "000000", "M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"],
+dotnet:["ASP.NET Core", "512BD4", "M24 8.77h-2.468v7.565h-1.425V8.77h-2.462V7.53H24zm-6.852 7.565h-4.821V7.53h4.63v1.24h-3.205v2.494h2.953v1.234h-2.953v2.604h3.396zm-6.708 0H8.882L4.78 9.863a2.896 2.896 0 0 1-.258-.51h-.036c.032.189.048.592.048 1.21v5.772H3.157V7.53h1.659l3.965 6.32c.167.261.275.442.323.54h.024c-.04-.233-.06-.629-.06-1.185V7.529h1.372zm-8.703-.693a.868.829 0 0 1-.869.829.868.829 0 0 1-.868-.83.868.829 0 0 1 .868-.828.868.829 0 0 1 .869.829Z"],
+firebase:["Firebase", "DD2C00", "M19.455 8.369c-.538-.748-1.778-2.285-3.681-4.569-.826-.991-1.535-1.832-1.884-2.245a146 146 0 0 0-.488-.576l-.207-.245-.113-.133-.022-.032-.01-.005L12.57 0l-.609.488c-1.555 1.246-2.828 2.851-3.681 4.64-.523 1.064-.864 2.105-1.043 3.176-.047.241-.088.489-.121.738-.209-.017-.421-.028-.632-.033-.018-.001-.035-.002-.059-.003a7.46 7.46 0 0 0-2.28.274l-.317.089-.163.286c-.765 1.342-1.198 2.869-1.252 4.416-.07 2.01.477 3.954 1.583 5.625 1.082 1.633 2.61 2.882 4.42 3.611l.236.095.071.025.003-.001a9.59 9.59 0 0 0 2.941.568q.171.006.342.006c1.273 0 2.513-.249 3.69-.742l.008.004.313-.145a9.63 9.63 0 0 0 3.927-3.335c1.01-1.49 1.577-3.234 1.641-5.042.075-2.161-.643-4.304-2.133-6.371m-7.083 6.695c.328 1.244.264 2.44-.191 3.558-1.135-1.12-1.967-2.352-2.475-3.665-.543-1.404-.87-2.74-.974-3.975.48.157.922.366 1.315.622 1.132.737 1.914 1.902 2.325 3.461zm.207 6.022c.482.368.99.712 1.513 1.028-.771.21-1.565.302-2.369.273a8 8 0 0 1-.373-.022c.458-.394.869-.823 1.228-1.279zm1.347-6.431c-.516-1.957-1.527-3.437-3.002-4.398-.647-.421-1.385-.741-2.194-.95.011-.134.026-.268.043-.4.014-.113.03-.216.046-.313.133-.689.332-1.37.589-2.025.099-.25.206-.499.321-.74l.004-.008c.177-.358.376-.719.61-1.105l.092-.152-.003-.001c.544-.851 1.197-1.627 1.942-2.311l.288.341c.672.796 1.304 1.548 1.878 2.237 1.291 1.549 2.966 3.583 3.612 4.48 1.277 1.771 1.893 3.579 1.83 5.375-.049 1.395-.461 2.755-1.195 3.933-.694 1.116-1.661 2.05-2.8 2.708-.636-.318-1.559-.839-2.539-1.599.79-1.575.952-3.28.479-5.072zm-2.575 5.397c-.725.939-1.587 1.55-2.09 1.856-.081-.029-.163-.06-.243-.093l-.065-.026c-1.49-.616-2.747-1.656-3.635-3.01-.907-1.384-1.356-2.993-1.298-4.653.041-1.19.338-2.327.882-3.379.316-.07.638-.114.96-.131l.084-.002c.162-.003.324-.003.478 0 .227.011.454.035.677.07.073 1.513.445 3.145 1.105 4.852.637 1.644 1.694 3.162 3.144 4.515z"],
+supabase:["Supabase", "3FCF8E", "M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"],
+postgresql:["PostgreSQL", "4169E1", "M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"],
+langchain:["LangChain", "7FC8FF", "M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27 3.432-3.432a2.284 2.284 0 0 1 3.277 0 2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273 3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432-3.271-3.272-3.433 3.433a2.284 2.284 0 0 1-3.277 0 2.28 2.28 0 0 1 0-3.276L12 12z"],
+googlegemini:["Google Gemini", "8E75B2", "M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"],
+threedotjs:["Three.js", "000000", "M.38 0a.268.268 0 0 0-.256.332l2.894 11.716a.268.268 0 0 0 .01.04l2.89 11.708a.268.268 0 0 0 .447.128L23.802 7.15a.268.268 0 0 0-.112-.45l-5.784-1.667a.268.268 0 0 0-.123-.035L6.38 1.715a.268.268 0 0 0-.144-.04L.456.01A.268.268 0 0 0 .38 0zm.374.654L5.71 2.08 1.99 5.664zM6.61 2.34l4.864 1.4-3.65 3.515zm-.522.12l1.217 4.926-4.877-1.4zm6.28 1.538l4.878 1.404-3.662 3.53zm-.52.13l1.208 4.9-4.853-1.392zm6.3 1.534l4.947 1.424-3.715 3.574zm-.524.12l1.215 4.926-4.876-1.398zm-15.432.696l4.964 1.424-3.726 3.586zM8.047 8.15l4.877 1.4-3.66 3.527zm-.518.137l1.236 5.017-4.963-1.432zm6.274 1.535l4.965 1.425-3.73 3.586zm-.52.127l1.235 5.012-4.958-1.43zm-9.63 2.438l4.873 1.406-3.656 3.523zm5.854 1.687l4.863 1.403-3.648 3.51zm-.54.04l1.214 4.927-4.875-1.4zm-3.896 4.02l5.037 1.442-3.782 3.638z"],
+gsap:["GSAP", "0AE448", "M9.83,7.59C10.647,7.595 11.267,7.828 11.672,8.282C12.055,8.713 12.239,9.336 12.219,10.132L12.205,10.193C12.197,10.211 12.185,10.229 12.17,10.243C12.14,10.272 12.099,10.288 12.057,10.288L10.398,10.288C10.29,10.288 10.199,10.2 10.199,10.093C10.199,9.669 10.071,9.435 9.809,9.383L9.689,9.372C9.347,9.372 9.125,9.583 9.119,9.951C9.112,10.361 9.344,10.734 10.004,11.374C10.872,12.19 11.221,12.913 11.204,13.867C11.177,15.411 10.127,16.41 8.531,16.41C7.716,16.41 7.093,16.191 6.678,15.761C6.258,15.324 6.066,14.683 6.106,13.855C6.108,13.813 6.125,13.772 6.155,13.743C6.185,13.714 6.226,13.698 6.267,13.698L7.983,13.698C8.007,13.699 8.03,13.705 8.052,13.715C8.073,13.726 8.092,13.741 8.107,13.76C8.12,13.775 8.129,13.793 8.135,13.813C8.14,13.832 8.141,13.853 8.137,13.873C8.118,14.171 8.171,14.394 8.288,14.518C8.363,14.598 8.469,14.639 8.599,14.639C8.916,14.639 9.102,14.414 9.109,14.024C9.115,13.687 9.007,13.39 8.427,12.792C7.676,12.058 7.003,11.3 7.024,10.108C7.037,9.416 7.311,8.784 7.798,8.327C8.312,7.845 9.014,7.59 9.83,7.59ZM4.047,7.618C4.794,7.612 5.381,7.842 5.789,8.303C6.221,8.79 6.44,9.524 6.441,10.485C6.44,10.527 6.422,10.567 6.392,10.597C6.362,10.626 6.322,10.643 6.28,10.643L4.479,10.643C4.448,10.642 4.417,10.629 4.395,10.607C4.373,10.584 4.361,10.553 4.36,10.522C4.346,9.899 4.172,9.576 3.828,9.538L3.757,9.534C3.067,9.535 2.66,10.472 2.444,10.992C2.142,11.719 1.988,12.507 2.018,13.293C2.033,13.659 2.092,14.173 2.438,14.386C2.746,14.575 3.185,14.45 3.451,14.24C3.716,14.031 3.93,13.669 4.02,13.339C4.033,13.293 4.033,13.258 4.021,13.241C4.015,13.233 4.003,13.229 3.989,13.226L3.485,13.222C3.461,13.222 3.436,13.216 3.414,13.206C3.392,13.196 3.372,13.181 3.356,13.162C3.344,13.148 3.335,13.13 3.331,13.112C3.327,13.093 3.327,13.074 3.331,13.056L3.647,11.682C3.663,11.611 3.726,11.558 3.804,11.548L3.804,11.545L6.839,11.545C6.846,11.545 6.854,11.545 6.86,11.546C6.939,11.556 6.995,11.63 6.994,11.71L6.994,11.714L6.678,13.085C6.661,13.163 6.583,13.22 6.494,13.22L6.113,13.22C6.1,13.22 6.086,13.225 6.075,13.233C6.064,13.241 6.056,13.253 6.052,13.266C5.7,14.46 5.223,15.282 4.594,15.775C4.058,16.195 3.399,16.391 2.517,16.391C1.725,16.391 1.191,16.136 0.738,15.633C0.14,14.967 -0.107,13.879 0.043,12.566C0.313,10.103 1.589,7.618 4.047,7.618ZM21.016,7.75C23.026,7.75 24.03,8.662 23.999,10.461C23.962,12.569 22.678,14.119 20.745,14.477C20.47,14.527 20.191,14.547 19.912,14.545L18.978,14.541C18.963,14.541 18.948,14.547 18.937,14.558C18.926,14.568 18.92,14.583 18.92,14.598C18.92,14.608 18.922,14.618 18.928,14.627C18.933,14.636 18.941,14.643 18.95,14.648L19.744,15.062C19.809,15.096 19.835,15.153 19.82,15.226C19.815,15.249 19.618,16.139 19.613,16.159C19.596,16.237 19.533,16.282 19.442,16.282L17.739,16.282C17.715,16.282 17.69,16.277 17.668,16.267C17.646,16.257 17.626,16.241 17.61,16.223C17.598,16.208 17.589,16.191 17.585,16.173C17.58,16.155 17.581,16.135 17.585,16.116L19.481,7.875C19.5,7.789 19.581,7.751 19.653,7.751L21.016,7.75ZM17.273,7.762C17.292,7.77 17.31,7.781 17.324,7.795C17.338,7.81 17.351,7.828 17.358,7.847C17.366,7.866 17.369,7.886 17.369,7.906L17.358,16.119C17.361,16.138 17.36,16.158 17.355,16.177C17.35,16.196 17.34,16.213 17.328,16.228C17.313,16.245 17.295,16.259 17.274,16.268C17.254,16.277 17.232,16.282 17.21,16.281L15.397,16.281C15.377,16.282 15.356,16.277 15.337,16.27C15.318,16.262 15.3,16.25 15.286,16.236C15.272,16.221 15.26,16.204 15.253,16.185C15.245,16.166 15.241,16.146 15.241,16.125L15.28,15.328C15.282,15.241 15.28,15.217 15.229,15.211L15.161,15.209L13.447,15.209C13.323,15.209 13.314,15.22 13.27,15.334L12.914,16.191C12.882,16.252 12.818,16.281 12.722,16.281L10.927,16.281C10.818,16.281 10.74,16.173 10.781,16.072L14.499,7.873C14.524,7.824 14.562,7.75 14.648,7.75L17.214,7.75C17.234,7.75 17.254,7.754 17.273,7.762ZM15.5,9.985C15.492,9.953 15.466,9.956 15.445,9.998C15.43,10.028 15.416,10.06 15.405,10.091L14.121,13.274C14.114,13.294 14.109,13.31 14.105,13.322C14.104,13.328 14.103,13.335 14.104,13.341C14.105,13.347 14.108,13.353 14.111,13.358C14.115,13.363 14.12,13.367 14.126,13.37C14.131,13.373 14.137,13.376 14.143,13.376L15.215,13.39C15.334,13.38 15.34,13.374 15.352,13.253C15.354,13.21 15.506,10.022 15.5,9.985ZM20.112,9.582C20.097,9.582 20.083,9.588 20.072,9.599C20.061,9.609 20.055,9.624 20.054,9.639C20.054,9.649 20.057,9.659 20.062,9.668C20.068,9.677 20.075,9.685 20.084,9.69C20.097,9.697 20.869,10.104 20.926,10.135C20.968,10.158 20.969,10.198 20.955,10.267C20.948,10.298 20.415,12.642 20.416,12.644C20.419,12.647 20.435,12.655 20.515,12.655L20.551,12.655C21.446,12.619 21.934,11.561 21.952,10.534C21.961,9.979 21.772,9.638 21.429,9.588L21.358,9.582L20.112,9.582Z"],
+sqlite:["SQLite", "003B57", "M21.678.521c-1.032-.92-2.28-.55-3.513.544a8.71 8.71 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13.044 13.044 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146a1.689 1.689 0 0 0-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22.41 22.41 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.842 1.842 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a22.953 22.953 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27.01 27.01 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a9.98 9.98 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a32.8 32.8 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"],
+streamlit:["Streamlit", "FF4B4B", "M16.673 11.32l6.862-3.618c.233-.136.554.12.442.387L20.463 17.1zm-8.556-.229l3.473-5.187c.203-.328.578-.316.793-.028l7.886 11.75zm-3.375 7.25c-.28 0-.835-.284-.993-.716l-3.72-9.46c-.118-.331.139-.614.48-.464l19.474 10.306c-.149.147-.453.337-.72.334z"],
+fastapi:["FastAPI", "009688", "M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"],
+gradio:["Gradio", "F97316", "M 12 1.527 A 1.532 1.532 0 0 0 11.24 1.73 L 0.7695 7.732 A 1.532 1.532 0 0 0 0 9.021 L 0 9.109 A 1.532 1.532 0 0 0 0.7695 10.4 L 3.57 12 L 0.7695 13.61 C 0.256 13.9 0 14.42 0 14.94 C 0 15.45 0.256 15.97 0.7695 16.26 L 11.24 22.27 C 11.71 22.54 12.29 22.54 12.76 22.27 L 23.23 16.26 C 23.73 15.98 23.99 15.48 24 14.97 L 24 14.9 C 23.99 14.4 23.73 13.89 23.23 13.61 L 20.42 12 L 23.23 10.4 A 1.532 1.532 0 0 0 24 9.223 L 24 8.91 A 1.532 1.532 0 0 0 23.23 7.732 L 12.76 1.73 A 1.532 1.532 0 0 0 12 1.527 z M 12 4.826 L 19.39 9.061 L 17.34 10.24 L 12.76 7.602 C 12.53 7.47 12.27 7.398 12 7.398 C 11.73 7.398 11.47 7.469 11.24 7.602 L 6.652 10.24 L 4.613 9.061 L 12 4.826 z M 12 10.7 L 14.27 12 L 12 13.3 L 9.734 12 L 12 10.7 z M 6.652 13.77 L 11.24 16.39 A 1.532 1.532 0 0 0 12.76 16.39 L 17.34 13.77 L 19.39 14.94 L 12 19.17 L 4.613 14.94 L 6.652 13.77 z"],
+huggingface:["Hugging Face", "FFD21E", "M12.025 1.13c-5.77 0-10.449 4.647-10.449 10.378 0 1.112.178 2.181.503 3.185.064-.222.203-.444.416-.577a.96.96 0 0 1 .524-.15c.293 0 .584.124.84.284.278.173.48.408.71.694.226.282.458.611.684.951v-.014c.017-.324.106-.622.264-.874s.403-.487.762-.543c.3-.047.596.06.787.203s.31.313.4.467c.15.257.212.468.233.542.01.026.653 1.552 1.657 2.54.616.605 1.01 1.223 1.082 1.912.055.537-.096 1.059-.38 1.572.637.121 1.294.187 1.967.187.657 0 1.298-.063 1.921-.178-.287-.517-.44-1.041-.384-1.581.07-.69.465-1.307 1.081-1.913 1.004-.987 1.647-2.513 1.657-2.539.021-.074.083-.285.233-.542.09-.154.208-.323.4-.467a1.08 1.08 0 0 1 .787-.203c.359.056.604.29.762.543s.247.55.265.874v.015c.225-.34.457-.67.683-.952.23-.286.432-.52.71-.694.257-.16.547-.284.84-.285a.97.97 0 0 1 .524.151c.228.143.373.388.43.625l.006.04a10.3 10.3 0 0 0 .534-3.273c0-5.731-4.678-10.378-10.449-10.378M8.327 6.583a1.5 1.5 0 0 1 .713.174 1.487 1.487 0 0 1 .617 2.013c-.183.343-.762-.214-1.102-.094-.38.134-.532.914-.917.71a1.487 1.487 0 0 1 .69-2.803m7.486 0a1.487 1.487 0 0 1 .689 2.803c-.385.204-.536-.576-.916-.71-.34-.12-.92.437-1.103.094a1.487 1.487 0 0 1 .617-2.013 1.5 1.5 0 0 1 .713-.174m-10.68 1.55a.96.96 0 1 1 0 1.921.96.96 0 0 1 0-1.92m13.838 0a.96.96 0 1 1 0 1.92.96.96 0 0 1 0-1.92M8.489 11.458c.588.01 1.965 1.157 3.572 1.164 1.607-.007 2.984-1.155 3.572-1.164.196-.003.305.12.305.454 0 .886-.424 2.328-1.563 3.202-.22-.756-1.396-1.366-1.63-1.32q-.011.001-.02.006l-.044.026-.01.008-.03.024q-.018.017-.035.036l-.032.04a1 1 0 0 0-.058.09l-.014.025q-.049.088-.11.19a1 1 0 0 1-.083.116 1.2 1.2 0 0 1-.173.18q-.035.029-.075.058a1.3 1.3 0 0 1-.251-.243 1 1 0 0 1-.076-.107c-.124-.193-.177-.363-.337-.444-.034-.016-.104-.008-.2.022q-.094.03-.216.087-.06.028-.125.063l-.13.074q-.067.04-.136.086a3 3 0 0 0-.135.096 3 3 0 0 0-.26.219 2 2 0 0 0-.12.121 2 2 0 0 0-.106.128l-.002.002a2 2 0 0 0-.09.132l-.001.001a1.2 1.2 0 0 0-.105.212q-.013.036-.024.073c-1.139-.875-1.563-2.317-1.563-3.203 0-.334.109-.457.305-.454m.836 10.354c.824-1.19.766-2.082-.365-3.194-1.13-1.112-1.789-2.738-1.789-2.738s-.246-.945-.806-.858-.97 1.499.202 2.362c1.173.864-.233 1.45-.685.64-.45-.812-1.683-2.896-2.322-3.295s-1.089-.175-.938.647 2.822 2.813 2.562 3.244-1.176-.506-1.176-.506-2.866-2.567-3.49-1.898.473 1.23 2.037 2.16c1.564.932 1.686 1.178 1.464 1.53s-3.675-2.511-4-1.297c-.323 1.214 3.524 1.567 3.287 2.405-.238.839-2.71-1.587-3.216-.642-.506.946 3.49 2.056 3.522 2.064 1.29.33 4.568 1.028 5.713-.624m5.349 0c-.824-1.19-.766-2.082.365-3.194 1.13-1.112 1.789-2.738 1.789-2.738s.246-.945.806-.858.97 1.499-.202 2.362c-1.173.864.233 1.45.685.64.451-.812 1.683-2.896 2.322-3.295s1.089-.175.938.647-2.822 2.813-2.562 3.244 1.176-.506 1.176-.506 2.866-2.567 3.49-1.898-.473 1.23-2.037 2.16c-1.564.932-1.686 1.178-1.464 1.53s3.675-2.511 4-1.297c.323 1.214-3.524 1.567-3.287 2.405.238.839 2.71-1.587 3.216-.642.506.946-3.49 2.056-3.522 2.064-1.29.33-4.568 1.028-5.713-.624"],
+tailwindcss:["Tailwind CSS", "06B6D4", "M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"],
+vite:["Vite", "9135FF", "M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"],
+git:["Git", "F03C2E", "M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"],
+github:["GitHub", "181717", "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"],
+astro:["Astro", "BC52EE", "M8.358 20.162c-1.186-1.07-1.532-3.316-1.038-4.944.856 1.026 2.043 1.352 3.272 1.535 1.897.283 3.76.177 5.522-.678.202-.098.388-.229.608-.36.166.473.209.95.151 1.437-.14 1.185-.738 2.1-1.688 2.794-.38.277-.782.525-1.175.787-1.205.804-1.531 1.747-1.078 3.119l.044.148a3.158 3.158 0 0 1-1.407-1.188 3.31 3.31 0 0 1-.544-1.815c-.004-.32-.004-.642-.048-.958-.106-.769-.472-1.113-1.161-1.133-.707-.02-1.267.411-1.415 1.09-.012.053-.028.104-.045.165h.002zm-5.961-4.445s3.24-1.575 6.49-1.575l2.451-7.565c.092-.366.36-.614.662-.614.302 0 .57.248.662.614l2.45 7.565c3.85 0 6.491 1.575 6.491 1.575L16.088.727C15.93.285 15.663 0 15.303 0H8.697c-.36 0-.615.285-.784.727l-5.516 14.99z"],
+googlecloud:["Google Cloud", "4285F4", "M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"],
+revenuecat:["RevenueCat", "F2545B", "M4.3036.3999c-1.5246 0-3.2129.1508-4.303.4136v14.9997c.3083.1722.8432.28 1.5632.28.7404 0 1.2553-.1072 1.5433-.28v-5.2323a14.8588 14.8588 0 0 0 2.121.1512h.3294l2.8604 5.0588c.432.195 1.0288.3024 1.9348.3024.8033 0 1.38-.1104 1.6476-.3024l-3.437-5.8358c1.4195-.8004 2.326-2.2698 2.326-4.4964C10.8894 1.827 8.4232.4 4.3037.4zm15.4543 0c-1.3788 0-2.624.2707-3.6901.7945-2.4552 1.203-3.9609 3.7376-3.9609 7.3627 0 4.8245 2.6552 7.7155 7.1659 7.7155.9 0 1.5868-.3014 2.005.2554.4194.5568-.3582 1.2165-.7746 1.5105-1.6338 1.1544-5.7217-.1024-9.4908-.4804C5.5994 17.015.9264 16.3009.146 19.1928c-.4104 1.5264.1225 2.5013.6421 3.0503 1.044 1.1046 2.882 1.357 4.344 1.357a13.959 13.959 0 0 0 2.0508-.1558 1.311 1.311 0 0 0 1.023-.8063c.1674-.4254.0861-.904-.212-1.2562a1.3464 1.3464 0 0 0-1.2352-.4523c-1.5012.2706-3.6213.8685-4.4343.0105-.2748-.291-.2268-1.0037 0-1.2257.6048-.8748 4.493-.5393 8.4127-.0293 4.329.4344 8.4023 1.8609 10.945.6351.9955-.48 2.318-1.1941 2.318-3.792h-.0012c0-1.1473-.1489-2.274-.4476-3.3797-1.3818.1872-2.4783.2857-3.2883.2941-2.845 0-4.869-1.4484-4.869-5.0963 0-3.648 2.0461-5.1573 5.0179-5.1573 1.2011 0 2.129.2512 3.1405.7336.1062-.9234-.1058-2.1605-.5906-2.8523-.78-.4608-2.0014-.6703-3.2038-.6703zM4.51 3.1889c2.0579 0 3.2108.7111 3.2108 2.4421 0 1.6824-1.0912 2.3554-2.8816 2.3554a10.2838 10.2838 0 0 1-1.7706-.1511V3.3166a7.7782 7.7782 0 0 1 1.4413-.1277z"],
+codemagic:["Codemagic", "F45E3F", "M22.833 10.117L16.937 7.24c-.07-.035-.106-.106-.142-.177l-2.912-5.896c-.498-1.03-1.776-1.457-2.807-.96a2.09 2.09 0 0 0-.959.96L7.205 7.063a.81.81 0 0 1-.142.177l-5.896 2.913c-1.03.497-1.457 1.776-.96 2.806a2.1 2.1 0 0 0 .96.96l5.896 2.876c.07.036.106.107.142.142l2.948 5.896c.497 1.03 1.776 1.457 2.806.96a2.09 2.09 0 0 0 .959-.96l2.877-5.896c.036-.07.107-.142.142-.142l5.896-2.912c1.03-.498 1.457-1.776.96-2.806-.178-.427-.533-.746-.96-.96zm-4.368.427l-2.735 2.38c-.533.497-.924 1.136-1.066 1.847l-.71 3.551c-.036.143-.178.25-.32.214-.071 0-.107-.036-.142-.107l-2.38-2.735c-.497-.533-1.137-.923-1.847-1.066l-3.552-.71c-.142-.035-.249-.178-.213-.32 0-.07.035-.106.106-.142l2.735-2.38c.533-.497.924-1.136 1.066-1.847l.71-3.551c.036-.143.178-.25.32-.214a.27.27 0 0 1 .142.071l2.38 2.735c.497.533 1.137.924 1.847 1.066l3.552.71c.142.036.249.178.213.32a.38.38 0 0 1-.106.178z"],
+gmail:["Gmail", "EA4335", "M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"],
+instagram:["Instagram", "FF0069", "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"]};
+const TECH=['python flutter react typescript nextdotjs dotnet firebase supabase googlegemini threedotjs','googlegemini flutter langchain react supabase threedotjs postgresql','flutter dart firebase googlegemini googlecloud revenuecat codemagic','python sqlite streamlit','fastapi python googlegemini langchain gradio huggingface','react threedotjs gsap tailwindcss vite','git typescript flutter react astro dotnet github','dotnet python flutter','gmail github instagram'].map(x=>x.split(' '));
+const lp=gl.createProgram();gl.attachShader(lp,sh(gl.VERTEX_SHADER,'#lv'));gl.attachShader(lp,sh(gl.FRAGMENT_SHADER,'#lf'));['aA','aB','aR'].forEach((n,i)=>gl.bindAttribLocation(lp,i,n));gl.linkProgram(lp);
+const Lu=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(lp,k)}),LM=innerWidth<900?1300:2300,mainVao=gl.getParameter(gl.VERTEX_ARRAY_BINDING),lva=gl.createVertexArray(),lbuf=gl.createBuffer(),ld=new Float32Array(LM*5);
+for(let i=0;i<LM;i++)ld[i*5+4]=rnd();
+gl.bindVertexArray(lva);gl.bindBuffer(gl.ARRAY_BUFFER,lbuf);gl.bufferData(gl.ARRAY_BUFFER,ld,gl.DYNAMIC_DRAW);[[0,2,0],[1,2,8],[2,1,16]].forEach(([a,n,o])=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,n,gl.FLOAT,false,20,o)});gl.bindVertexArray(mainVao);
+const icache={},lbl=$('#lb');
+function icon(k){if(icache[k])return icache[k];const Z=312,c=document.createElement('canvas');c.width=c.height=Z;const x=c.getContext('2d',{willReadFrequently:true});x.scale(Z/24,Z/24);x.fill(new Path2D(ICON[k][2]));
+  const d=x.getImageData(0,0,Z,Z).data;let area=0;for(let i=3;i<d.length;i+=4)if(d[i]>127)area++;
+  let sp=Math.sqrt(area/LM*1.155),l;do{l=[];for(let y=0,r=0;y<Z;y+=sp*.866,r++)for(let i=r%2*sp/2;i<Z;i+=sp)if(d[((y|0)*Z+(i|0))*4+3]>127)l.push([i/Z*2-1,1-y/Z*2]);sp*=1.006}while(l.length>LM);
+  for(let i=l.length-1;i>0;i--){const j=rnd()*(i+1)|0;[l[i],l[j]]=[l[j],l[i]]}
+  let q=hexc(ICON[k][1]);const lum=.3*q[0]+.59*q[1]+.11*q[2];return icache[k]={l,sp:sp/Z*2,q,lum}}
+const hexc=h=>[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255);
+const lens={h:0,k:1,cur:null,tr:0,hold:0,n:TECH.map(()=>0),ox:0,oy:0,tap:0,block:false,R:.5};
+function pick(sec,snap){const L=TECH[sec],id=L[lens.n[sec]++%L.length],ic=icon(id);if(id===lens.cur&&L.length>1)return pick(sec,snap);
+  for(let i=0;i<LM;i++){const p=ic.l[i%ic.l.length],o=i*5;if(snap){ld[o]=p[0];ld[o+1]=p[1]}else{ld[o]=ld[o+2];ld[o+1]=ld[o+3]}ld[o+2]=p[0];ld[o+3]=p[1]}
+  gl.bindBuffer(gl.ARRAY_BUFFER,lbuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,ld);lens.k=snap?1:0;lens.cur=id;lens.ic=ic;lens.tr=lens.hold=0;lbl.textContent=ICON[id][0]}
+/* işaretçi nesnenin üzerinde mi: noktaların küçük bir örneklemi ekrana izdüşürülür */
+function over(){const v=last_;if(!v||v.k>.25&&v.k<.75)return-1;const s=v.k<.5?v.i:v.j,T=v.T;
+  if(s===7)return my<T[1]+.62*T[2]?s:-1;
+  const cy=Math.cos(v.y),sy=Math.sin(v.y),cp=Math.cos(v.p),sp=Math.sin(v.p),rr=(small?.13:.17)**2;
+  for(let j=0;j<1600;j++){const o=(s*N+j)*4;let x=P[o],y=P[o+1],z=P[o+2];if(s===5&&y<-1.4)continue;
+    const x1=cy*x-sy*z,z1=sy*x+cy*z,y1=cp*y-sp*z1,z2=sp*y+cp*z1,q=8/(8-z2*T[2]),a=(x1*T[2]+T[0])*q-mx,b=(y1*T[2]+T[1])*q-my;if(a*a+b*b<rr)return s}
+  return-1}
+let last_=null;
+function lensStep(dt,d,now){
+  const live=(mt||now<lens.tap)&&!lens.block&&intro>=1,s=live?over():-1;
+  if(s>=0){if(lens.h<.04){pick(s,true);lens.sec=s}else{lens.tr+=Math.hypot(mx-lens.ox,my-lens.oy);lens.hold+=dt;if(lens.sec!==s||lens.k>=1&&(lens.tr>.85||lens.hold>2.4)){lens.sec=s;pick(s,false)}}}
+  lens.ox=mx;lens.oy=my;lens.h+=((s>=0?1:0)-lens.h)*d(s>=0?7:5);if(lens.h<.002)lens.h=0;lens.k=calm?1:Math.min(1,lens.k+dt/.7);
+  lens.R+=(((lens.sec===0?.5:.58)*(small?.68:1))-lens.R)*d(6)}
+function lensDraw(dk){
+  const o=lens.h>.02&&lens.ic;lbl.style.opacity=o?sat(lens.h*1.6-.6):0;if(!o)return;
+  const y=(1-my*F/8)/2*vh,r=lens.R*F/8*vh/2,up=y+r+48>vh;lbl.style.transform=`translate(${((mx*F/(8*asp)+1)/2*vw).toFixed(1)}px,${(up?y-r-44:y+r+10).toFixed(1)}px) translateX(-50%)`;
+  let c=lens.ic.q;if(dk>.5){if(lens.ic.lum<.5)c=c.map(v=>mix(v,1,lens.ic.lum<.12?.93:lens.ic.lum<.3?.42:.24))}else if(lens.ic.lum>.7)c=c.map(v=>v*.7);
+  gl.useProgram(lp);gl.bindVertexArray(lva);gl.clear(gl.DEPTH_BUFFER_BIT);const Z=lens.R*.7;
+  gl.uniform2f(Lu.uM,mx,my);gl.uniform1f(Lu.uK,lens.k);gl.uniform1f(Lu.uH,lens.h);gl.uniform1f(Lu.uZ,Z);gl.uniform1f(Lu.uF,F);gl.uniform1f(Lu.uAsp,asp);gl.uniform1f(Lu.uT,t);gl.uniform1f(Lu.uD,lens.ic.sp*Z*1.62*F/8*cv.height/2);gl.uniform3f(Lu.uC,...c);
+  gl.drawArrays(gl.POINTS,0,LM);gl.bindVertexArray(mainVao);gl.useProgram(pr)}
+
+/* ---------- zemin: ayrı tuval, düşük çözünürlük ---------- */
+const bc=$('#bg'),b2=bc.getContext('webgl2',{antialias:false,alpha:false});let back=()=>{};
+if(b2){const mk=(t,src)=>{const s=b2.createShader(t);b2.shaderSource(s,src);b2.compileShader(s);if(!b2.getShaderParameter(s,b2.COMPILE_STATUS))console.error(b2.getShaderInfoLog(s));return s},bp=b2.createProgram();
+ b2.attachShader(bp,mk(b2.VERTEX_SHADER,'#version 300 es\nvoid main(){vec2 p=vec2(gl_VertexID%2*4-1,gl_VertexID/2*4-1);gl_Position=vec4(p,0.,1.);}'));b2.attachShader(bp,mk(b2.FRAGMENT_SHADER,$('#bf').textContent.trim()));b2.linkProgram(bp);b2.useProgram(bp);b2.bindVertexArray(b2.createVertexArray());
+ const B=new Proxy({},{get:(o,k)=>o[k]??=b2.getUniformLocation(bp,k)});
+ back=(c,T,d,s)=>{b2.uniform2f(B.uR,bc.width,bc.height);b2.uniform3f(B.uC,...c);b2.uniform4f(B.uO,T[0],T[1],T[5]*T[2],intro*Math.min(1,T[5]));b2.uniform2f(B.uL,px*ms,py*ms);b2.uniform2f(B.uF,T[6],Math.min(1,T[7]*2.2));b2.uniform1f(B.uT,t);b2.uniform1f(B.uS,s);b2.uniform1f(B.uD,d);b2.drawArrays(b2.TRIANGLES,0,3)}}
+
+/* ---------- sahne düzeni ---------- */
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),F=1/Math.tan(17.5*PI/180);
+const ground=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8'].map(hex),deep=['#0a2c31','#1d2416','#2a1930','#381f12'].map(hex),ink=[hex('#1f1322'),hex('#f3e7e1')],dark=[1,1,1,1,1,1,1,1,0];
+/* x, y, ölçek, yön, eğim, gölge, zemin yüksekliği, yansıma */
+const wide=[[0,1,1,0,0,0,-.5,.3],[-2,.12,.9,0,0,1.25,-1.6,.42],[1.75,.12,1.02,-.35,.2,1.5,-1.55,.42],[-1.75,.12,.8,.42,.14,1.8,-1.66,.42],[1.58,.12,.96,-.34,.07,1.7,-1.5,.42],[-1.6,-.14,1,.42,.12,1.6,-1.62,.42],[-2.6,-.2,.68,.35,.05,.9,-2.6,0],[0,-2.72,1,0,.24,0,-3.2,0],[2.35,.05,.92,-.42,.08,1.5,-1.35,.3]];
+const wideD=[[2.3,0,1.22,-.6,.22,1.6,-1.9,.35],[2.35,.05,1,-.5,.18,1.9,-2.15,.35],[1.86,.02,.92,-.4,.08,1.6,-1.5,.35],[2.25,-.05,1.2,-.7,.12,1.7,-1.75,.35]];
+const slim=[[0,1.1,1,0,0,0,.5,.28],[0,1.02,.56,0,0,1.25,.02,.35],[0,.98,.6,-.35,.2,1.5,0,.35],[0,1.05,.44,-.4,.16,1.8,.06,.35],[0,.98,.56,-.3,.07,1.6,.05,.3],[0,.9,.55,-.42,.12,1.6,.1,.35],[.95,-.3,.95,.3,0,.7,-2.6,0],[0,-3.62,1,0,.24,0,-4,0],[0,1.25,.56,-.3,.06,1.4,.42,.28]];
+let vw,vh,asp,dpr,secs,small,room=0,aroom=-1;const foot=$('.foot');
+const size=()=>{vw=innerWidth;vh=cv.clientHeight||innerHeight;asp=vw/vh;small=vw<900;dpr=Math.min(devicePixelRatio||1,small?2:1.75);cv.width=vw*dpr;cv.height=vh*dpr;gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);bc.width=vw*k;bc.height=vh*k;b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop);const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ol=$('#hakkimda ol');aroom=small?-1:2.52*(1-2*(ol.offsetTop+ol.offsetHeight)/vh)};
+size();addEventListener('resize',size);const fro=new ResizeObserver(()=>size());fro.observe($('main'));fro.observe(foot);
+const place=(i,open)=>{const v=5.045*asp;if(small){const a=[...(open?[0,1.2,[.62,.42,.5,.55][i-2],wideD[i-2][3]*.7,.15,1.6,.15,.3]:slim[i])];
+   if(!open&&i===0){a[2]=Math.min(v*.89/NW,.9);a[1]=1.92-NH*a[2]/2;a[6]=a[1]-NH*a[2]/2-.07}else if(i<6||i===8)a[2]*=Math.min(1.25,v/2.6);if(i===6){a[0]=v*.46;a[2]=.6}if(i===7&&v<3)a[1]=-4.5;return a}
+  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=1.92-room-.2;a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);return a};
+const where=()=>{const y=scrollY;let i=0;while(i<secs.length-2&&y>=secs[i+1])i++;return i+sat((y-secs[i])/(secs[i+1]-secs[i]))};
+
+let f=0,t=0,last=0,det=-1,od=0,intro=calm?1:0,mx=9,my=9,tx0=9,ty0=9,ms=0,mt=0,px=0,py=0,spin=0;
+addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;tx0=px*asp*8/F;ty0=py*8/F;mt=1;lens.block=!!e.target.closest?.('a,button,h2,h3,p,small,li,dl,ol');if(mx>8){mx=tx0;my=ty0}});
+addEventListener('pointerdown',e=>{if(e.pointerType!=='touch'||e.target.closest?.('a,button'))return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;mx=tx0=px*asp*8/F;my=ty0=py*8/F;lens.block=false;lens.tap=performance.now()+2600;lens.h=Math.min(lens.h,.03)});
+addEventListener('scroll',()=>lens.tap=0,{passive:true});
+document.addEventListener('pointerleave',()=>mt=0);
+function frame(now){
+  const dt=Math.min((now-last)/1000||0,.05);last=now;if(!calm)t+=dt;
+  const d=r=>calm?1:1-Math.exp(-dt*r);
+  if(jump){jump.k=Math.min(1,jump.k+dt/1.2);f=jump.b;if(jump.k>=1)jump=null}else f+=(where()-f)*d(7);od+=((det>=0?1:0)-od)*d(4.6);if(od<.0005&&det<0)od=0;intro=Math.min(1,intro+dt/1.9);
+  mx+=(tx0-mx)*d(9);my+=(ty0-my)*d(9);ms+=(mt-ms)*d(5);lensStep(dt,d,now);
+  draw();
+}
+let jump=null;
+window.__jump=b=>{const a=jump?(jump.k>.5?jump.b:jump.a):Math.round(f);f=b;lens.tap=0;jump=a===b||calm?null:{a,b,k:0}};
+let lastDet=0,nav=-1;const FA=$$('main .pin');const NA=$$('header nav a'),NK=[-1,0,1,1,1,1,1,2,3];
+function draw(){
+  const i=jump?jump.a:Math.min(S-2,Math.floor(f)),j2=jump?jump.b:i+1,k=jump?jump.k:sat((f-i-.36)/.52),e=ease(k),A=place(i),B=place(j2),L=A.map((v,j)=>mix(v,B[j],e));
+  if(det>=0)lastDet=det;const O=place(lastDet+2,true),oe=ease(od),T=L.map((v,j)=>mix(v,O[j],oe));
+  const bg=ground[i].map((v,j)=>mix(mix(v,ground[j2][j],e),deep[lastDet][j],oe)),dk=mix(dark[i],dark[j2],e),ik=ink[0].map((v,j)=>mix(v,ink[1][j],dk>.5?1:0));
+  const css=c=>`rgb(${c.map(v=>Math.round(v*255)).join()})`;root.style.setProperty('--bg',css(bg));root.style.setProperty('--ink',css(ik));
+  if(!small)FA.forEach((e,j)=>{const o=j===S-1?sat((f-j+.4)/.25):Math.min(sat((f-j+.42)/.25),1-sat((f-j-.36)/.2));if(e._o!==o)e.style.opacity=e._o=o});else if(FA[0]._o!=null)FA.forEach(e=>{e.style.opacity='';e._o=null});
+  const cur=NK[Math.round(f)];if(cur!==nav){nav=cur;NA.forEach((a,j)=>j===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+  const sway=calm?0:Math.sin(t*.25)*.1,yb=f<.5?.45:1;
+  back(bg,T,mix(dk,1,oe),mix(i,j2,e));
+  gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.uniform1i(U.uA,i);gl.uniform1i(U.uB,j2);gl.uniform1f(U.uK,k);gl.uniform1f(U.uT,t+2);gl.uniform1f(U.uIn,intro*(2-intro));
+  gl.uniform1f(U.uS,small?.062:.0445);gl.uniform1f(U.uF,F);gl.uniform1f(U.uAsp,asp);gl.uniform1f(U.uPx,cv.height/2);
+  gl.uniform3f(U.uOff,T[0],T[1],0);gl.uniform1f(U.uScl,T[2]);const yw=T[3]+(sway+px*.16*ms)*yb+Math.sin(e*PI)*.5,pt=T[4]-py*.07*ms;last_={T,i,j:j2,k,y:yw,p:pt};gl.uniform1f(U.uYaw,yw);gl.uniform1f(U.uPit,pt);
+  gl.uniform2f(U.uM,mx,my);gl.uniform1f(U.uMs,calm?0:ms*(1-.6*oe));gl.uniform1f(U.uLit,Math.max(dk*.82,oe*.8));
+  gl.uniform1f(U.uFl,T[6]);gl.uniform1f(U.uHole,lens.h);gl.uniform1f(U.uHR,lens.R);
+  if(T[7]>.02){gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);gl.uniform1f(U.uRef,T[7]*intro);gl.drawArrays(gl.POINTS,0,N);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE)}
+  gl.uniform1f(U.uRef,0);gl.drawArrays(gl.POINTS,0,N);lensDraw(mix(dk,1,oe));
+}
+const loop=n=>{frame(n);if(!window.__still)requestAnimationFrame(loop)};requestAnimationFrame(loop);
+window.__lens=(x,y,s)=>{mx=x;my=y;lens.sec=s;lens.h=1;lens.R=(s===0?.5:.58)*(small?.68:1);pick(s,true);draw()};
+window.__shot=(sf,o,tt)=>{f=sf;t=tt??3;intro=1;det=o??-1;od=o==null?0:1;draw()};
+document.fonts?.load('800 100px "Mona Sans Variable"').then(()=>{name();news();load();size()}).catch(()=>{});
+
+/* ---------- proje ayrıntıları ---------- */
+let from;const D=$$('.det');
+window.__det=n=>det=n;
+}
+{/* bölüm bağlantıları: kaydırmadan, doğrudan geçiş */
+const secs=$$('main section'),go=(id,push)=>{const el=document.getElementById(id),n=secs.indexOf(el);if(n<0)return false;
+  const land=()=>{scrollTo({top:el.offsetTop,behavior:'instant'});window.__jump?.(n);el.tabIndex=-1;el.focus({preventScroll:true})};
+  if(calm)land();else{root.classList.add('jmp');clearTimeout(go.a);clearTimeout(go.b);go.a=setTimeout(land,170);go.b=setTimeout(()=>root.classList.remove('jmp'),760)}
+  if(push)try{history.pushState(null,'','#'+id)}catch{}return true};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;if(go(a.getAttribute('href').slice(1),true))e.preventDefault()});
+addEventListener('popstate',()=>go(location.hash.slice(1)||'giris'));}
+{const D=$$('.det');let cur=-1,from;const bg=[$('main'),$('header')];
+const open=n=>{cur=n;from=document.activeElement;D[n].scrollTop=0;D[n].classList.add('on');root.classList.add('open');document.body.style.overflow='hidden';bg.forEach(e=>e.inert=true);window.__det?.(n);setTimeout(()=>$('.x',D[n]).focus({preventScroll:true}),60);if(!gl)D[n].style.background='#0f3a40'};
+const close=()=>{if(cur<0)return;D[cur].classList.remove('on');root.classList.remove('open');document.body.style.overflow='';bg.forEach(e=>e.inert=false);window.__det?.(-1);cur=-1;from?.focus({preventScroll:true})};
+$$('[data-open]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.open)));
+D.forEach(d=>{$('.x',d).addEventListener('click',close);d.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const a=$$('button,a',d),i=a.indexOf(document.activeElement);if(e.shiftKey&&i===0){e.preventDefault();a.at(-1).focus()}else if(!e.shiftKey&&i===a.length-1){e.preventDefault();a[0].focus()}})});
+addEventListener('keydown',e=>e.key==='Escape'&&close());
+$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='Adresi seçip kopyala'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
+}
+</script>
+</body>
+</html>

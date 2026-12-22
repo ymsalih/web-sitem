@@ -1,0 +1,78 @@
+// Sitenin arama motorlarına görünen bilgileri ve proje sayfalarının metinleri. Metin değiştirmek için burayı düzenle.
+const GH = 'https://github.com/ymsalih';
+export const kisi = {
+  ad: 'Muhammed Salih Atiç',
+  digerAdlar: ['Salih Atiç', 'Muhammed Salih Atic', 'Salih Atic', 'ymsalih'],
+  unvan: 'Yazılım Mühendisi Adayı',
+  okul: 'Fırat Üniversitesi',
+  baslik: 'Muhammed Salih Atiç | Yapay Zekâ ve Yazılım Mühendisi Adayı',
+  aciklama: 'Muhammed Salih Atiç, yapay zekâ odaklı web ve mobil uygulamalar geliştiren yazılım mühendisi adayı. RAG asistanları, Octopus English ve 3D web projeleri.',
+  hesaplar: [GH, 'https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/', 'https://www.instagram.com/salihatic/'],
+  bilgiler: ['Yapay zekâ', 'Büyük dil modelleri', 'RAG', 'Python', 'FastAPI', 'Flutter', 'React', 'Next.js', 'ASP.NET Core', 'PostgreSQL'],
+};
+export const projeler = [
+  {
+    slug: 'octopus-english', ayrinti: 0, zemin: '#0e3b41', tur: 'MobileApplication',
+    ad: 'Octopus English',
+    baslik: 'Octopus English: İngilizce Öğrenme Uygulaması | Salih Atiç',
+    aciklama: 'Octopus English, Türkçe konuşanlar için geliştirdiğim İngilizce öğrenme uygulaması. Kelime tekrarı, hikâye, telaffuz ve yapay zekâ ile sohbet pratiği.',
+    giris: "Türkçe konuşanlar için geliştirdiğim İngilizce öğrenme uygulaması. Kural ezberletmek yerine konuşturuyor, yazdırıyor ve tekrar ettiriyor. App Store ve Google Play'de yayında.",
+    alt: 'Octopus English projesini temsil eden, incilerden oluşan 3D ahtapot',
+    bolumler: [
+      ['Neden geliştirdim', ['İngilizce öğrenirken kullandığım uygulamaların arayüzleri fazla kalabalıktı ve takıldığım yerlere dokunmuyordu. İhtiyacım olan uygulamayı kendim yazmaya karar verdim.']],
+      ['Uygulamada neler var', ['Kelime havuzuna eklenen her kelimenin Türkçe anlamı otomatik geliyor. Kartlarla tekrar sırasında kullanıcı kelimeyi hatırlayıp hatırlamadığını işaretliyor ve sonunda başarı yüzdesini görüyor.', 'Hikâye bölümünde metin hem okunuyor hem dinleniyor. Telaffuz bölümü okunanı kelime kelime kontrol ediyor. Sohbet pratiğinde ise iş görüşmesi gibi senaryolarla yapay zekâya karşı İngilizce pratik yapılıyor.']],
+      ['Teknik yapı', ['iOS ve Android sürümleri tek bir Flutter kod tabanından çıkıyor. Arka tarafta Firebase, yapay zekâ özelliklerinde Gemini, seslendirmede Google Cloud TTS kullanıyorum. Abonelikler RevenueCat, iOS derlemeleri Codemagic üzerinden yürüyor.']],
+      ['Bot saldırısından ne öğrendim', ["4 Kasım 2026'da uygulama bot saldırısına uğradı. Yapay zekâ tarafındaki korumalar dayandı, ama ikinci planda bıraktığım çeviri servisinin kotası bir günde bitti.", 'Bunun üzerine istekleri sunucuda kimlik ve uygulama doğrulamasından geçiren yapıyı kurdum, kullanım kotaları ve bütçe uyarıları ekledim. En kritik servisi korumanın yetmediğini, her dış servisin aynı ciddiyeti istediğini bu olayla öğrendim.']],
+    ],
+    teknoloji: ['Flutter', 'Dart', 'Firebase', 'Gemini', 'Google Cloud TTS', 'RevenueCat', 'Codemagic'],
+    linkler: [["App Store'da aç", 'https://apps.apple.com/tr/app/id6806376062'], ["Google Play'de aç", 'https://play.google.com/store/apps/details?id=com.owlish.app']],
+  },
+  {
+    slug: 'cevrimdisi-rag-asistani', ayrinti: 1, zemin: '#29311f', tur: 'SoftwareSourceCode',
+    ad: 'Çevrimdışı RAG Asistanı',
+    baslik: 'Çevrimdışı RAG Asistanı, Foundry Local ile | Salih Atiç',
+    aciklama: 'İnternete çıkmadan belgelerden soru yanıtlayan RAG asistanı. Foundry Local, Phi-3.5 Mini, Qwen3 Embedding ve SQLite ile Microsoft Türkiye stajında geliştirildi.',
+    giris: 'Belgelerden soru yanıtlayan ve internete hiç çıkmayan bir RAG asistanı. Microsoft Türkiye AI Innovators stajımın bitirme projesi olarak geliştirdim.',
+    alt: 'Çevrimdışı RAG asistanını temsil eden, incilerden oluşan 3D mikroçip',
+    bolumler: [
+      ['Hangi sorunu çözüyor', ['Kurumsal belgeleri bulutta çalışan bir yapay zekâ asistanına yüklemek çoğu zaman mümkün değildir. Bu projede hem dil modeli hem belgeler kullanıcının bilgisayarında kalıyor, hiçbir veri dışarı gönderilmiyor.']],
+      ['Nasıl çalışıyor', ['Yüklenen PDF, Word ve metin dosyaları okunup anlamlı parçalara bölünüyor. Her parça Qwen3 Embedding modeliyle vektöre çevrilip SQLite veritabanına yazılıyor.', 'Soru geldiğinde aynı yöntemle vektöre çevriliyor, belgelerdeki en yakın parçalar bulunuyor ve bunlar Phi-3.5 Mini modeline veriliyor. Modeller Microsoft Foundry Local ile bilgisayarın kendi donanımında çalışıyor.']],
+      ['Vektör aramasını neden kendim yazdım', ['Hazır bir vektör veritabanı kullanmak yerine kosinüs benzerliğini sıfırdan yazdım. Aramanın arkasındaki matematik böylece projenin içinde açıkça duruyor ve sistem ek bir servise bağımlı kalmıyor.']],
+      ['Uydurma cevaba karşı', ['Model yalnızca bulunan belgelere dayanması ve cevap belgelerde yoksa bunu açıkça söylemesi için yönlendiriliyor.']],
+    ],
+    teknoloji: ['Python', 'Foundry Local', 'Phi-3.5 Mini', 'Qwen3 Embedding', 'SQLite', 'Streamlit'],
+    linkler: [["Kodu GitHub'da aç", GH + '/foundry-local-rag']], kod: GH + '/foundry-local-rag', dil: 'Python',
+  },
+  {
+    slug: 'mynet-haber-chatbotu', ayrinti: 2, zemin: '#38243f', tur: 'SoftwareSourceCode',
+    ad: 'Mynet Haber Chatbotu',
+    baslik: 'Haber Chatbotu: Hibrit Aramalı RAG Projesi | Salih Atiç',
+    aciklama: 'Haberleri 25 dakikada bir toplayan ve soruları kaynak linkleriyle yanıtlayan RAG chatbotu. BM25, vektör araması, cross-encoder, FastAPI ve ChromaDB.',
+    giris: 'Haberleri RSS kaynaklarından kendisi toplayan ve soruları kaynak linkleriyle yanıtlayan bir RAG chatbotu.',
+    alt: 'Haber chatbotunu temsil eden, incilerden oluşan 3D gazete ve sohbet balonu',
+    bolumler: [
+      ['Neden RAG', ['Dil modeli bugünün haberini bilmez, bilmediğinde de uydurabilir. Bu yüzden cevabın gerçek haber metnine dayanması ve kullanıcının kaynağı görebilmesi gerekiyordu.']],
+      ['Haberler nasıl toplanıyor', ['Arka planda çalışan bir iş parçacığı 25 dakikada bir RSS kaynaklarını tarıyor. Yeni haberlerin sayfasına gidip reklamları ve gereksiz etiketleri ayıklıyor, kalan metni parçalara bölüyor. Aynı haberin iki kez eklenmesi benzersiz kimliklerle engelleniyor.', 'Parçalar multilingual-e5-large modeliyle vektöre çevrilip ChromaDB veritabanına yazılıyor.']],
+      ['Hibrit arama ve yeniden sıralama', ['Soru iki yoldan aranıyor: BM25 anahtar kelimeleri, vektör araması ise anlamı yakalıyor. İki liste Reciprocal Rank Fusion yöntemiyle birleştiriliyor.', 'Son adımda bir cross-encoder modeli adayları soruyla birlikte yeniden puanlıyor. Yanıtı üreten modele yalnızca en ilgili metinler gidiyor.']],
+      ['Mimari', ['Arka uç FastAPI, arayüz Gradio ile ayrı tutuldu. Yanıtları Gemini 2.5 Flash üretiyor. Uzayan sohbetler özetlenerek saklanıyor, böylece geçmiş büyüdükçe sistem şişmiyor.']],
+    ],
+    teknoloji: ['Python', 'FastAPI', 'ChromaDB', 'BM25', 'Cross-Encoder', 'Gemini 2.5 Flash', 'LangChain', 'Gradio'],
+    linkler: [["Kodu GitHub'da aç", GH + '/Mynet_chatbot']], kod: GH + '/Mynet_chatbot', dil: 'Python',
+  },
+  {
+    slug: 'raman-petrol', ayrinti: 3, zemin: '#4a2c1c', tur: 'SoftwareSourceCode',
+    ad: 'Raman Petrol',
+    baslik: 'Raman Petrol: Kaydırmalı 3D Web Sitesi | Salih Atiç',
+    aciklama: 'Batman petrolünün kuyudan tankere yolculuğunu anlatan kaydırmalı 3D web sitesi. React Three Fiber ile yapıldı, hackathonda 31 ekip arasında birinci oldu.',
+    giris: 'Batman petrolünün kuyudan tankere yolculuğunu, sayfayı kaydırdıkça ilerleyen bir 3D sahneyle anlatan web sitesi. AWS Student Builder Group hackathonunda 31 ekip arasında birinci oldu.',
+    alt: 'Raman Petrol projesini temsil eden, incilerden oluşan 3D petrol pompası',
+    bolumler: [
+      ['Dört saatte birincilik', ["Projeyi petrol-design ekibi olarak, dört saatlik bir front-end hackathonunda geliştirdik. Raman Petrol kurgusal bir şirket, ama anlattığı hikâye gerçek: Batman'da petrol bir haber başlığı değil, gündelik hayatın parçası."]],
+      ['Site nasıl ilerliyor', ['Ziyaretçi sayfayı kaydırdıkça kamera kuyu başından yer altına iniyor, petrole ulaşıyor, sonra onu rafineride, varil hattında ve tankerde takip ediyor. Yolculuğun sonunda şirketin hikâyesi kaya katmanları arasında anlatılıyor.']],
+      ['3D web sitesini hızlı tutmak', ['Modeller sıkıştırıldı, görünmeyen parçalar çizilmiyor ve çözünürlük cihaza göre değişiyor. Telefonlar için ayrı bir kamera yolu var. Hareketi azaltma ayarını açan kullanıcılar da düşünüldü.']],
+      ['Geriye ne kaldı', ['Kurduğumuz yapı, başka sektörlere uyarlanabilecek yeniden kullanılabilir bir iskelete dönüşüyor.']],
+    ],
+    teknoloji: ['React', 'Three.js', 'React Three Fiber', 'GSAP', 'Lenis', 'Tailwind CSS', 'Vite', 'AWS Amplify'],
+    linkler: [['Canlı siteyi aç', 'https://raman-petrol.amplify.app'], ["Kodu GitHub'da aç", 'https://github.com/YerdemA/raman-petrol']], kod: 'https://github.com/YerdemA/raman-petrol', dil: 'JavaScript',
+  },
+];
