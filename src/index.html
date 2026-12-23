@@ -24,7 +24,6 @@ main,header{transition:opacity .36s cubic-bezier(.22,1,.36,1)}
 #iletisim .panel{background:linear-gradient(155deg,rgba(255,255,255,.38),rgba(255,255,255,0) 52%),color-mix(in srgb,var(--bg) var(--lveil),transparent);border-color:color-mix(in srgb,var(--ink) 13%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 24px 60px -24px rgba(31,19,34,.16);text-shadow:none}
 #lb{position:fixed;z-index:6;left:0;top:0;pointer-events:none;opacity:0;padding:5px 14px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:560;white-space:nowrap}
 .hint{opacity:.86}.hint .t{display:none}@media(hover:none){.hint .t{display:inline}.hint .m{display:none}}
-.open main,.open header{opacity:0;pointer-events:none}
 .act{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-weight:500;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;isolation:isolate}
 .act::before{content:"";position:absolute;inset:-1px;background:var(--ink);transform:translateY(102%);transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:-1}
 @media(hover:hover){.act:hover::before{transform:none}.act:hover span,.act:hover .ic{color:var(--bg)}}
@@ -38,7 +37,7 @@ main,header{transition:opacity .36s cubic-bezier(.22,1,.36,1)}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Tabler Icons, MIT --><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></symbol><symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077" /><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5l0 14" /><path d="M18 13l-6 6" /><path d="M6 13l6 6" /></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Tabler Icons, MIT --><symbol id="i-microphone" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5" /><path d="M5 10a7 7 0 0 0 14 0" /><path d="M8 21l8 0" /><path d="M12 17l0 4" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" /><path d="M15 19l2 2l4 -4" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></symbol><symbol id="i-vector" viewBox="0 0 24 24"><path d="M3 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2" /><path d="M17 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2" /><path d="M17 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2" /><path d="M3 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2" /><path d="M5 7l0 10" /><path d="M19 7l0 10" /><path d="M7 5l10 0" /><path d="M7 19l10 0" /></symbol><symbol id="i-math-function" viewBox="0 0 24 24"><path d="M3 19a2 2 0 0 0 2 2c2 0 2 -4 3 -9s1 -9 3 -9a2 2 0 0 1 2 2" /><path d="M5 12h6" /><path d="M15 12l6 6" /><path d="M15 18l6 -6" /></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12" /><path d="M9 9h6v6h-6l0 -6" /><path d="M3 10h2" /><path d="M3 14h2" /><path d="M10 3v2" /><path d="M14 3v2" /><path d="M21 10h-2" /><path d="M21 14h-2" /><path d="M14 21v-2" /><path d="M10 21v-2" /></symbol><symbol id="i-message-off" viewBox="0 0 24 24"><path d="M8 9h1m4 0h3" /><path d="M8 13h5" /><path d="M8 4h10a3 3 0 0 1 3 3v8c0 .577 -.163 1.116 -.445 1.573m-2.555 1.427h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8c0 -1.085 .576 -2.036 1.439 -2.562" /><path d="M3 3l18 18" /></symbol><symbol id="i-rss" viewBox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M4 4a16 16 0 0 1 16 16" /><path d="M4 11a9 9 0 0 1 9 9" /></symbol><symbol id="i-database" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" /><path d="M4 6v6a8 3 0 0 0 16 0v-6" /><path d="M4 12v6a8 3 0 0 0 16 0v-6" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" /><path d="M21 21l-6 -6" /></symbol><symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 16.008v-8.018a1.98 1.98 0 0 0 -1 -1.717l-7 -4.008a2.016 2.016 0 0 0 -2 0l-7 4.008c-.619 .355 -1 1.01 -1 1.718v8.018c0 .709 .381 1.363 1 1.717l7 4.008a2.016 2.016 0 0 0 2 0l7 -4.008c.619 -.355 1 -1.01 1 -1.718" /><path d="M12 22v-10" /><path d="M12 12l8.73 -5.04" /><path d="M3.27 6.96l8.73 5.04" /></symbol><symbol id="i-device-mobile" viewBox="0 0 24 24"><path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14" /><path d="M11 4h2" /><path d="M12 17v.01" /></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" /></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></symbol><symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077" /><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5l0 14" /><path d="M18 13l-6 6" /><path d="M6 13l6 6" /></symbol></svg>
 <style>
 header{position:fixed;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(14px,3.4vw,56px);font-size:16px;font-weight:500;background:color-mix(in srgb,var(--bg) 56%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent);backdrop-filter:blur(16px) saturate(1.16);-webkit-backdrop-filter:blur(16px) saturate(1.16)}
 header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
@@ -48,7 +47,7 @@ header nav a:not(.act):hover,header nav a[aria-current]:not(.act){background-siz
 header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}@media(max-width:420px){header{font-size:14px}header .act{min-height:38px;padding:0 14px}}
 </style>
 <header><a href="#giris" aria-label="Muhammed Salih Atiç, başa dön"><span class="lg">Muhammed Salih Atiç</span><span class="sm">M. Salih Atiç</span></a><nav aria-label="Bölümler"><a class="lg" href="#ne-yapiyorum">Ne yapıyorum</a><a href="#projeler">Projeler</a><a class="lg" href="#hakkimda">Hakkımda</a><a class="act" href="#iletisim"><span>İletişim</span></a></nav></header>
-<canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div><svg id="hat" aria-hidden="true"></svg>
 
 <main>
 <style>
@@ -62,7 +61,11 @@ section{position:relative;height:100svh}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-end}
 .shop{display:flex;flex-wrap:wrap;gap:0 20px}.shop a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
 #giris .cta{max-width:440px}@media(max-width:1160px){#giris .cta{max-width:330px}}@media(max-width:899px){#giris .cta{max-width:none}}
-.nogl #giris h1{position:static;width:auto;height:auto;clip-path:none;white-space:normal;font-size:12vw}
+.nogl #gl,.nogl #bg,.nogl #hat,.nogl .hint{display:none}.nogl .pin{opacity:1!important;pointer-events:auto!important}.nogl main>section{background:var(--bg) var(--g) 50% 0/cover no-repeat;color:var(--ink)}
+.nogl #giris{--bg:#2a1628;--g:url(/img/s/g0.webp)}.nogl #ne-yapiyorum{--bg:#1b2c2e;--g:url(/img/s/g1.webp)}.nogl #projeler{--bg:#0e3b41;--g:url(/img/s/g2.webp)}.nogl #cevrimdisi-rag{--bg:#29311f;--g:url(/img/s/g3.webp)}.nogl #haber-chatbotu{--bg:#38243f;--g:url(/img/s/g4.webp)}.nogl #raman-petrol{--bg:#4a2c1c;--g:url(/img/s/g5.webp)}.nogl #depolar{--bg:#30202a;--g:url(/img/s/g6.webp)}.nogl #hakkimda{--bg:#0f2c31;--g:url(/img/s/g7.webp)}.nogl #iletisim{--bg:#d9c3b8;--g:url(/img/s/g8.webp)}.nogl #iletisim{--ink:#1f1322}
+@media(max-width:899px){.nogl main>section{background:linear-gradient(transparent 60vw,var(--bg) 190vw) 0 0/100% 217vw no-repeat,var(--g) 0 0/100% auto no-repeat var(--bg)}.nogl #giris{--g:url(/img/s/m0.webp)}.nogl #ne-yapiyorum{--g:url(/img/s/m1.webp)}.nogl #projeler{--g:url(/img/s/m2.webp)}.nogl #cevrimdisi-rag{--g:url(/img/s/m3.webp)}.nogl #haber-chatbotu{--g:url(/img/s/m4.webp)}.nogl #raman-petrol{--g:url(/img/s/m5.webp)}.nogl #depolar{--g:url(/img/s/m6.webp)}.nogl #hakkimda{--g:url(/img/s/m7.webp)}.nogl #iletisim{--g:url(/img/s/m8.webp)}}
+@supports not (height:1svh){section,.pin{height:100vh}@media(max-width:899px){section{height:auto}.pin{height:auto;min-height:100vh}}}
+@supports not (color:color-mix(in srgb,red,blue)){.panel,header{background:rgba(24,14,28,.72)}#iletisim .panel{background:rgba(255,250,246,.7)}}
 @media(max-width:899px){section{height:auto}.pin{position:relative;height:auto;min-height:100svh;will-change:auto}.say{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start;gap:8px 12px}.say h2{font-size:clamp(26px,6.7vw,40px)}#giris .pin{padding-top:calc(84px + min(39vw,330px))}}
 @media(max-width:480px){.panel,.foot.panel{padding:18px 16px;border-radius:18px}.act{min-height:44px;padding:0 18px;font-size:15.5px}}
 </style>
@@ -83,6 +86,18 @@ section{position:relative;height:100svh}
 .txt h2{font-size:clamp(34px,4.6vw,82px);line-height:1.05}
 .txt p{margin-top:clamp(14px,2.2vh,26px);max-width:36ch;font-size:clamp(17px,1.3vw,20px);line-height:1.45}
 .txt small{display:block;margin-top:12px;font-size:15px}
+.kare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:clamp(14px,2.4vh,24px)}.kare img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);transition:border-color .3s}@media(hover:hover){.kare:hover img{border-color:color-mix(in srgb,var(--ink) 60%,transparent)}}
+@media(max-width:480px){.kare{gap:6px}.kare img{aspect-ratio:3/2}.go{gap:4px 18px}}@media(min-width:900px) and (max-height:620px){.kare{display:none}}
+.tekn{list-style:none;margin:0;padding:0}.tekn li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:3px 13px}.tekn .sg{grid-row:1/3;padding-top:2px}.tekn svg{display:block;width:23px;height:23px;fill:currentColor}.tekn svg.ic{fill:none}
+.tekn h3{font-weight:560;font-size:clamp(16px,1.28vw,21px);letter-spacing:-.012em;line-height:1.3}.tekn li{text-shadow:0 0 5px var(--bg),0 0 12px var(--bg)}.tekn p{margin:0;text-wrap:pretty;max-width:none;font-size:clamp(14.5px,1.06vw,17.5px);line-height:1.42;color:color-mix(in srgb,var(--ink) 86%,var(--bg))}.tk small{font-weight:560;font-size:16px}
+#hat{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;color:var(--ink)}#hat path{fill:none;stroke:currentColor;stroke-width:1.1;opacity:.55;transition:opacity .25s,stroke-width .25s}#hat circle{fill:#ee9a6b;transition:r .25s}#hat .hv path{opacity:1;stroke-width:1.8}#hat .hv circle{r:7px}
+@media(min-width:900px){.kap{display:flex;justify-content:space-between;align-items:center;width:100%}.right .kap{flex-direction:row-reverse}.tk .txt{width:clamp(262px,28.5vw,480px);margin:0}.tk .txt h2{font-size:clamp(28px,3.05vw,62px)}.tk .panel{padding:clamp(18px,2vw,34px)}.tekn{display:grid;gap:clamp(12px,2.7vh,30px);width:clamp(236px,25.5vw,430px)}.tk .go{gap:6px 20px}
+#raman-petrol .tekn{margin-bottom:clamp(20px,11vh,120px)}
+.right .tekn li{grid-template-columns:minmax(0,1fr) 24px;text-align:right}.right .tekn .sg{grid-area:1/2/3/3}.right .tekn h3,.right .tekn p{grid-column:1}.tekn li{transition:opacity .3s}.tekn:has(.hv) li:not(.hv){opacity:.55}}
+@media(min-width:900px) and (max-height:720px){.tekn{gap:clamp(8px,1.9vh,16px)}.tk .kare{margin-top:12px}.tk .go{margin-top:14px}}
+@media(max-width:899px){#hat{display:none}.kap{position:relative;width:100%;max-width:640px;margin-inline:auto;display:flex;flex-direction:column;padding:clamp(18px,2.5vw,30px) clamp(16px,2.9vw,34px);border-radius:clamp(18px,1.9vw,28px);background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,0) 48%),color-mix(in srgb,var(--bg) var(--veil),transparent);border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 26px 64px -26px rgba(6,3,10,.46);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.tk .txt.panel{display:contents}.tekn{order:1;margin-top:20px;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent)}.tekn li{padding-block:13px;border-bottom:1px solid color-mix(in srgb,currentColor 24%,transparent)}.tekn h3{font-size:17.5px}.tekn p{font-size:16px}.kap .kare{order:2;margin-top:20px}.kap .go{order:3}}
+@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:clamp(18px,3vh,34px)}.go a{gap:8px;display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 @media(max-width:899px){.pro .pin{justify-content:flex-end;padding-top:46svh}.txt,.what .txt{width:100%;max-width:640px;margin-inline:auto}.right .txt{margin-inline:auto}}
 </style>
@@ -104,33 +119,64 @@ section{position:relative;height:100svh}
 <small class="hint"><span class="m">İncilerin üzerine gel</span><span class="t">İncilere dokun</span>, kullandığım teknolojiler ortaya çıksın.</small>
 </div></div></section>
 
-<section id="projeler" class="pro"><div class="pin"><div class="txt panel">
+<section id="projeler" class="pro tk"><div class="pin"><div class="kap"><div class="txt panel">
 <h2>Octopus English</h2>
 <p>İngilizceyi kural ezberleterek değil, konuşturup yazdırarak öğreten mobil uygulama.</p>
 <small>App Store ve Google Play'de yayında</small>
-<div class="go"><button class="act" type="button" data-open="0"><span>Nasıl yaptığımı gör</span></button><a href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
-</div></div></section>
+<a class="kare" href="/projeler/octopus-english/" tabindex="-1" aria-hidden="true"><img src="/img/t/octopus-kelime.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/octopus-kart.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/octopus-sohbet.webp" width="360" height="270" alt="" loading="lazy" decoding="async"></a>
+<div class="go"><a class="act pri" href="/projeler/octopus-english/"><span>Projeyi incele</span></a><a href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
+</div>
+<ul class="tekn">
+<li data-k="googlegemini"><span class="sg"></span><h3>Yapay zekâ öğretmeni</h3><p>Gemini, sohbet sırasında gramer hatasını düzeltip nedenini açıklıyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-microphone"/></svg></span><h3>Kelime kelime telaffuz puanı</h3><p>Okunan metin dinleniyor, yanlış söylenen kelime işaretleniyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-shield-check"/></svg></span><h3>Korumalı sunucu</h3><p>Her istek kimlik, uygulama ve kota kontrolünden geçiyor.</p></li>
+<li data-k="revenuecat"><span class="sg"></span><h3>Abonelik altyapısı</h3><p>Üç paket, RevenueCat ile iki mağazada birden yönetiliyor.</p></li>
+<li data-k="flutter"><span class="sg"></span><h3>Tek kod, iki mağaza</h3><p>iOS ve Android sürümü aynı Flutter kodundan çıkıyor.</p></li>
+</ul></div></div></section>
 
-<section id="cevrimdisi-rag" class="pro right"><div class="pin"><div class="txt panel">
+<section id="cevrimdisi-rag" class="pro right tk"><div class="pin"><div class="kap"><div class="txt panel">
 <h2>Çevrimdışı RAG Asistanı</h2>
 <p>Belgelerden soru yanıtlıyor, internete hiç çıkmıyor. Model de belgeler de cihazda kalıyor.</p>
 <small>Microsoft Türkiye stajı</small>
-<div class="go"><button class="act" type="button" data-open="1"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/foundry-local-rag" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
-</div></div></section>
+<div class="go"><a class="act pri" href="/projeler/cevrimdisi-rag-asistani/"><span>Projeyi incele</span></a><a href="/projeler/cevrimdisi-rag-asistani/#dene">Burada dene</a><a href="https://github.com/ymsalih/foundry-local-rag" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+</div>
+<ul class="tekn">
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-file-text"/></svg></span><h3>Belgeyi parçalara ayırıyor</h3><p>PDF ve Word metni, uçları birbirine binen 500 kelimelik parçalara bölünüyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-vector"/></svg></span><h3>Anlamı vektöre çeviriyor</h3><p>Qwen3 Embedding ile sayılara döküp SQLite içinde saklıyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-math-function"/></svg></span><h3>Aramayı kendim yazdım</h3><p>Kosinüs benzerliği sıfırdan kodlandı, hazır vektör veritabanı yok.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Cihazın içinde yanıtlıyor</h3><p>Phi-3.5 Mini, Foundry Local ile internetsiz çalışıyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-message-off"/></svg></span><h3>Bilmediğini söylüyor</h3><p>Cevap belgede yoksa uydurmuyor, "BİLGİ YOK" diyor.</p></li>
+</ul></div></div></section>
 
-<section id="haber-chatbotu" class="pro"><div class="pin"><div class="txt panel">
+<section id="haber-chatbotu" class="pro tk"><div class="pin"><div class="kap"><div class="txt panel">
 <h2>Mynet Haber Chatbotu</h2>
 <p>Haberleri 25 dakikada bir kendisi topluyor, soruları kaynak linkleriyle yanıtlıyor.</p>
-<small>RAG, hibrit arama, FastAPI</small>
-<div class="go"><button class="act" type="button" data-open="2"><span>Nasıl yaptığımı gör</span></button><a href="https://github.com/ymsalih/Mynet_chatbot" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
-</div></div></section>
+<small>Açık kaynak proje</small>
+<a class="kare" href="/projeler/mynet-haber-chatbotu/" tabindex="-1" aria-hidden="true"><img src="/img/t/mynet-soru.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/mynet-yanit.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/mynet-kaynak.webp" width="360" height="270" alt="" loading="lazy" decoding="async"></a>
+<div class="go"><a class="act pri" href="/projeler/mynet-haber-chatbotu/"><span>Projeyi incele</span></a><a href="https://github.com/ymsalih/Mynet_chatbot" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></div>
+</div>
+<ul class="tekn">
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg></span><h3>Kendi kendine toplanan veri</h3><p>RSS kaynakları 25 dakikada bir taranıyor, reklamlar ayıklanıyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-database"/></svg></span><h3>1024 boyutlu vektörler</h3><p>multilingual-e5-large ile çevrilip ChromaDB içinde saklanıyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span><h3>Hibrit arama</h3><p>BM25 kelimeyi, vektör anlamı yakalıyor. RRF iki listeyi birleştiriyor.</p></li>
+<li data-k="huggingface"><span class="sg"></span><h3>Yeniden sıralama</h3><p>Cross-encoder, adayları soruyla birlikte tekrar puanlıyor.</p></li>
+<li data-k="fastapi"><span class="sg"></span><h3>Kaynaklı yanıt</h3><p>FastAPI üzerinden Gemini 2.5 Flash, kaynak linkiyle cevaplıyor.</p></li>
+</ul></div></div></section>
 
-<section id="raman-petrol" class="pro right"><div class="pin"><div class="txt panel">
+<section id="raman-petrol" class="pro right tk"><div class="pin"><div class="kap"><div class="txt panel">
 <h2>Raman Petrol</h2>
 <p>Batman petrolünün kuyudan tankere yolculuğu. Kaydırdıkça ilerleyen 3D bir anlatı.</p>
 <small>AWS Student Builder Group hackathon'unda 31 ekip arasında 1.</small>
-<div class="go"><button class="act" type="button" data-open="3"><span>Nasıl yaptığımızı gör</span></button><a href="https://github.com/YerdemA/raman-petrol" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://raman-petrol.amplify.app" target="_blank" rel="noopener noreferrer">Canlı site</a></div>
-</div></div></section>
+<a class="kare" href="/projeler/raman-petrol/" tabindex="-1" aria-hidden="true"><img src="/img/t/raman-acilis.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/raman-yeralti.webp" width="360" height="270" alt="" loading="lazy" decoding="async"><img src="/img/t/raman-rafineri.webp" width="360" height="270" alt="" loading="lazy" decoding="async"></a>
+<div class="go"><a class="act pri" href="/projeler/raman-petrol/"><span>Projeyi incele</span></a><a href="https://github.com/YerdemA/raman-petrol" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://raman-petrol.amplify.app" target="_blank" rel="noopener noreferrer">Canlı site</a></div>
+</div>
+<ul class="tekn">
+<li data-k="threedotjs"><span class="sg"></span><h3>Tek kesintisiz 3D sahne</h3><p>React Three Fiber ile kuyudan tankere, hiç kesme olmadan.</p></li>
+<li data-k="gsap"><span class="sg"></span><h3>Kaydırmayla yönetilen kamera</h3><p>GSAP ve Lenis kamerayı 1.361 metre derine indiriyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-cube"/></svg></span><h3>Kodla üretilen modeller</h3><p>Pompa, rafineri ve tanker hazır model değil.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg></span><h3>Telefona ayrı rota</h3><p>Dikey ekranda kamera kendi yolunu izliyor.</p></li>
+<li><span class="sg"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg></span><h3>Cihaza göre çözünürlük</h3><p>Görünmeyen parça çizilmiyor, modeller sıkıştırılmış.</p></li>
+</ul></div></div></section>
 
 <style>
 #depolar .pin{z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
@@ -216,45 +262,6 @@ footer{font-size:15px}
 <footer>Muhammed Salih Atiç, 2026</footer>
 </div></section>
 </main>
-
-<style>
-.det{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;color:#f3e7e1;background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,color-mix(in srgb,var(--bg) 32%,transparent) 58%,transparent 88%);transition:opacity .36s cubic-bezier(.22,1,.36,1),visibility 0s .36s;padding:84px clamp(18px,3.4vw,56px) 64px}
-.det.on{visibility:visible;opacity:1;transition:opacity .36s cubic-bezier(.22,1,.36,1) .12s}
-.det .in{width:min(100%,clamp(340px,47vw,740px));background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,0) 48%),color-mix(in srgb,var(--bg) 74%,transparent);border-color:color-mix(in srgb,#f3e7e1 14%,transparent)}
-.det h2{font-size:clamp(34px,4.2vw,72px);line-height:1.06}
-.det dl{margin-top:clamp(24px,4.2vh,46px);display:grid;gap:clamp(18px,2.8vh,28px)}
-.det dt{font-weight:560;font-size:clamp(19px,1.5vw,23px);letter-spacing:-.01em}
-.det dd{margin-top:6px;max-width:58ch;color:#e6d6d0}
-.det .x{position:fixed;z-index:6;top:14px;right:clamp(18px,3.4vw,56px);--ink:#f3e7e1;--bg:#1f1322}
-.det .in>*,.det dl>div{transform:translateY(28px);opacity:0}
-.det.on .in>*,.det.on dl>div{transform:none;opacity:1;transition:transform .75s cubic-bezier(.16,1,.3,1),opacity .5s;transition-delay:calc(.18s + var(--i,0)*.06s)}
-.ln{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.det .act{--ink:#f3e7e1;--bg:#1f1322}.det .x{margin:0;background:color-mix(in srgb,#1f1322 76%,transparent);border-color:color-mix(in srgb,#f3e7e1 35%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-@media(max-width:899px){.det{padding-top:44svh;background:linear-gradient(to top,color-mix(in srgb,var(--bg) 82%,transparent) 0%,color-mix(in srgb,var(--bg) 44%,transparent) 64%,transparent 100%)}.det .in{width:100%;max-width:640px;margin-inline:auto}}
-</style>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d0"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d0">Octopus English</h2><dl>
-<div style="--i:1"><dt>Neden yaptım</dt><dd>İngilizce öğrenirken kullandığım uygulamalar fazla karışıktı ve takıldığım yerlere dokunmuyordu. İhtiyacım olan uygulamayı kendim yazdım.</dd></div>
-<div style="--i:2"><dt>Ne yapıyor</dt><dd>Eklediğin kelimenin anlamını kendisi getiriyor, tekrar ettiriyor, hikâye dinletiyor, telaffuzunu kelime kelime kontrol ediyor ve yapay zekâyla senaryolu sohbet açıyor.</dd></div>
-<div style="--i:3"><dt>Neyle kurdum</dt><dd>iOS ve Android için tek Flutter kod tabanı. Firebase, Gemini, Google Cloud TTS ve RevenueCat ile abonelik.</dd></div>
-<div style="--i:4"><dt>En zor gün</dt><dd>4 Kasım 2026'da uygulama bot saldırısına uğradı. Yapay zekâ tarafındaki korumalar dayandı, ama çeviri servisinin kotası bir günde bitti. Artık her istek sunucuda kimlik ve uygulama doğrulamasından geçiyor.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg><span>App Store</span></a><a class="act" href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d1"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d1">Çevrimdışı RAG Asistanı</h2><dl>
-<div style="--i:1"><dt>Problem</dt><dd>Kurumsal belgeler dışarı çıkamaz. Bulutta çalışan bir asistana yüklemek çoğu zaman seçenek bile değildir.</dd></div>
-<div style="--i:2"><dt>Çözüm</dt><dd>Phi-3.5 Mini ve Qwen3 Embedding modelleri Foundry Local ile bilgisayarın kendi donanımında çalışıyor. PDF, Word ve metin dosyalarını okuyor.</dd></div>
-<div style="--i:3"><dt>Kendim yazdığım kısım</dt><dd>Hazır vektör veritabanı kullanmadım. Parçaları SQLite içinde sakladım, kosinüs benzerliğini sıfırdan yazdım.</dd></div>
-<div style="--i:4"><dt>Doğruluk</dt><dd>Yalnızca belgelerdeki bilgiye dayanması, cevap belgede yoksa bunu söylemesi için yönlendiriliyor.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/foundry-local-rag" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d2"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d2">Mynet Haber Chatbotu</h2><dl>
-<div style="--i:1"><dt>Problem</dt><dd>Dil modeli bugünün haberini bilmez, bilmediğinde de uydurabilir. Cevabın gerçek metne dayanması gerekiyordu.</dd></div>
-<div style="--i:2"><dt>Veri</dt><dd>Arka planda 25 dakikada bir RSS kaynaklarını tarıyor, metni reklamlardan temizliyor, parçalayıp ChromaDB veritabanına yazıyor.</dd></div>
-<div style="--i:3"><dt>Arama</dt><dd>Anlam aramasını BM25 anahtar kelime aramasıyla birleştiriyor, sonuçları bir cross-encoder ile yeniden sıralıyor.</dd></div>
-<div style="--i:4"><dt>Neyle kurdum</dt><dd>FastAPI arka uç, Gradio arayüz, yanıt için Gemini 2.5 Flash.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/ymsalih/Mynet_chatbot" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a></div></div></div>
-<div class="det" role="dialog" aria-modal="true" aria-labelledby="d3"><button class="act x" type="button"><span>Kapat</span></button><div class="in panel"><h2 id="d3">Raman Petrol</h2><dl>
-<div style="--i:1"><dt>Dört saat, 31 ekip</dt><dd>AWS Student Builder Group'un front-end hackathon'unda petrol-design ekibi olarak geliştirdik ve birinci olduk.</dd></div>
-<div style="--i:2"><dt>Fikir</dt><dd>Batman'da petrol haber başlığı değil, gündelik hayat. Kurgusal bir petrol şirketi üzerinden o emeğin görünmeyen yolculuğunu anlattık.</dd></div>
-<div style="--i:3"><dt>Nasıl çalışıyor</dt><dd>Kaydırdıkça kamera kuyudan rezervuara, oradan rafineri ve tankere ilerliyor. Pompa, rafineri ve tanker modelleri kodla üretildi.</dd></div>
-<div style="--i:4"><dt>Neyle kurduk</dt><dd>React Three Fiber, GSAP, Lenis ve AWS Amplify.</dd></div>
-</dl><div class="ln" style="--i:5"><a class="act" href="https://github.com/YerdemA/raman-petrol" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>Kodu GitHub'da aç</span></a><a class="act" href="https://raman-petrol.amplify.app" target="_blank" rel="noopener noreferrer"><span>Canlı siteyi aç</span></a></div></div></div>
 
 <script id="vs" type="x-shader">#version 300 es
 precision highp float;precision highp int;precision highp sampler2D;
@@ -510,19 +517,7 @@ function name(){
 name();
 
 /* ---------- WebGL2 ---------- */
-const cv=$('#gl'),gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true,powerPreference:'high-performance'});
-if(!gl)root.classList.add('nogl');
-if(gl){
-const sh=(t,id)=>{const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent.trim());gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(s));return s};
-const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'#vs'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'#fs'));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
-const U=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(pr,k)});
-gl.bindVertexArray(gl.createVertexArray());gl.enable(gl.DEPTH_TEST);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);
-const tx=[P,Q].map((d,i)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);return t});
-const load=()=>[P,Q].forEach((d,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,W,R*S,0,gl.RGBA,gl.FLOAT,d)});load();
-gl.uniform1i(U.tP,0);gl.uniform1i(U.tN,1);gl.uniform1i(U.uW,W);gl.uniform1i(U.uR,R);
-
-/* ---------- mercek: inciler açılır, içinde o bölümün teknolojisi belirir ----------
-   Simgeler: Simple Icons (CC0). Logolar sahiplerinin markasıdır. */
+const cv=$('#gl');let gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true,powerPreference:'high-performance'});
 const ICON={
 python:["Python", "3776AB", "M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"],
 flutter:["Flutter", "02569B", "M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"],
@@ -553,6 +548,24 @@ revenuecat:["RevenueCat", "F2545B", "M4.3036.3999c-1.5246 0-3.2129.1508-4.303.41
 codemagic:["Codemagic", "F45E3F", "M22.833 10.117L16.937 7.24c-.07-.035-.106-.106-.142-.177l-2.912-5.896c-.498-1.03-1.776-1.457-2.807-.96a2.09 2.09 0 0 0-.959.96L7.205 7.063a.81.81 0 0 1-.142.177l-5.896 2.913c-1.03.497-1.457 1.776-.96 2.806a2.1 2.1 0 0 0 .96.96l5.896 2.876c.07.036.106.107.142.142l2.948 5.896c.497 1.03 1.776 1.457 2.806.96a2.09 2.09 0 0 0 .959-.96l2.877-5.896c.036-.07.107-.142.142-.142l5.896-2.912c1.03-.498 1.457-1.776.96-2.806-.178-.427-.533-.746-.96-.96zm-4.368.427l-2.735 2.38c-.533.497-.924 1.136-1.066 1.847l-.71 3.551c-.036.143-.178.25-.32.214-.071 0-.107-.036-.142-.107l-2.38-2.735c-.497-.533-1.137-.923-1.847-1.066l-3.552-.71c-.142-.035-.249-.178-.213-.32 0-.07.035-.106.106-.142l2.735-2.38c.533-.497.924-1.136 1.066-1.847l.71-3.551c.036-.143.178-.25.32-.214a.27.27 0 0 1 .142.071l2.38 2.735c.497.533 1.137.924 1.847 1.066l3.552.71c.142.036.249.178.213.32a.38.38 0 0 1-.106.178z"],
 gmail:["Gmail", "EA4335", "M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"],
 instagram:["Instagram", "FF0069", "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"]};
+$$('.tekn [data-k]').forEach(e=>{const k=ICON[e.dataset.k];$('.sg',e).innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${k[2]}"/></svg>`});
+let pr=null;
+const sh=(t,id)=>{const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent.trim());gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))console.warn(gl.getShaderInfoLog(s));return s};
+if(gl){pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'#vs'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'#fs'));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))gl=null}
+/* 3D açılamazsa: aynı sahnelerin hazır görselleri (img/s) */
+const plain=()=>{if(root.classList.contains('nogl'))return;root.classList.add('nogl');const Z=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8'],s=$$('main section'),go=()=>{const m=scrollY+innerHeight*.4;let i=0;s.forEach((e,j)=>{if(e.offsetTop<=m)i=j});root.style.setProperty('--bg',Z[i]);root.style.setProperty('--ink',i===8?'#1f1322':'#f3e7e1')};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()};
+cv.addEventListener('webglcontextlost',plain);
+if(!gl)plain();
+if(gl){
+gl.useProgram(pr);
+const U=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(pr,k)});
+gl.bindVertexArray(gl.createVertexArray());gl.enable(gl.DEPTH_TEST);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);
+const tx=[P,Q].map((d,i)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);return t});
+const load=()=>[P,Q].forEach((d,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,W,R*S,0,gl.RGBA,gl.FLOAT,d)});load();
+gl.uniform1i(U.tP,0);gl.uniform1i(U.tN,1);gl.uniform1i(U.uW,W);gl.uniform1i(U.uR,R);
+
+/* ---------- mercek: inciler açılır, içinde o bölümün teknolojisi belirir ----------
+   Simgeler: Simple Icons (CC0). Logolar sahiplerinin markasıdır. */
 const TECH=['python flutter react typescript nextdotjs dotnet firebase supabase googlegemini threedotjs','googlegemini flutter langchain react supabase threedotjs postgresql','flutter dart firebase googlegemini googlecloud revenuecat codemagic','python sqlite streamlit','fastapi python googlegemini langchain gradio huggingface','react threedotjs gsap tailwindcss vite','git typescript flutter react astro dotnet github','dotnet python flutter','gmail github instagram'].map(x=>x.split(' '));
 const lp=gl.createProgram();gl.attachShader(lp,sh(gl.VERTEX_SHADER,'#lv'));gl.attachShader(lp,sh(gl.FRAGMENT_SHADER,'#lf'));['aA','aB','aR'].forEach((n,i)=>gl.bindAttribLocation(lp,i,n));gl.linkProgram(lp);
 const Lu=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(lp,k)}),LM=innerWidth<900?1300:2300,mainVao=gl.getParameter(gl.VERTEX_ARRAY_BINDING),lva=gl.createVertexArray(),lbuf=gl.createBuffer(),ld=new Float32Array(LM*5);
@@ -566,7 +579,7 @@ function icon(k){if(icache[k])return icache[k];const Z=312,c=document.createElem
   let q=hexc(ICON[k][1]);const lum=.3*q[0]+.59*q[1]+.11*q[2];return icache[k]={l,sp:sp/Z*2,q,lum}}
 const hexc=h=>[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255);
 const lens={h:0,k:1,cur:null,tr:0,hold:0,n:TECH.map(()=>0),ox:0,oy:0,tap:0,block:false,R:.5};
-function pick(sec,snap){const L=TECH[sec],id=L[lens.n[sec]++%L.length],ic=icon(id);if(id===lens.cur&&L.length>1)return pick(sec,snap);
+function pick(sec,snap,only){const L=TECH[sec],id=only||L[lens.n[sec]++%L.length],ic=icon(id);if(!only&&id===lens.cur&&L.length>1)return pick(sec,snap);
   for(let i=0;i<LM;i++){const p=ic.l[i%ic.l.length],o=i*5;if(snap){ld[o]=p[0];ld[o+1]=p[1]}else{ld[o]=ld[o+2];ld[o+1]=ld[o+3]}ld[o+2]=p[0];ld[o+3]=p[1]}
   gl.bindBuffer(gl.ARRAY_BUFFER,lbuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,ld);lens.k=snap?1:0;lens.cur=id;lens.ic=ic;lens.tr=lens.hold=0;lbl.textContent=ICON[id][0]}
 /* işaretçi nesnenin üzerinde mi: noktaların küçük bir örneklemi ekrana izdüşürülür */
@@ -578,8 +591,8 @@ function over(){const v=last_;if(!v||v.k>.25&&v.k<.75)return-1;const s=v.k<.5?v.
   return-1}
 let last_=null;
 function lensStep(dt,d,now){
-  const live=(mt||now<lens.tap)&&!lens.block&&intro>=1,s=live?over():-1;
-  if(s>=0){if(lens.h<.04){pick(s,true);lens.sec=s}else{lens.tr+=Math.hypot(mx-lens.ox,my-lens.oy);lens.hold+=dt;if(lens.sec!==s||lens.k>=1&&(lens.tr>.85||lens.hold>2.4)){lens.sec=s;pick(s,false)}}}
+  const hk=hov&&hov.k&&hov.o>.5,live=(mt||now<lens.tap)&&!lens.block&&intro>=1,s=hk?hov.s:live?over():-1;
+  if(hk){if(lens.h<.04){mx=tx0;my=ty0}if(lens.h<.04||lens.cur!==hov.k){pick(s,lens.h<.04,hov.k);lens.sec=s}}else if(s>=0){if(lens.h<.04){pick(s,true);lens.sec=s}else{lens.tr+=Math.hypot(mx-lens.ox,my-lens.oy);lens.hold+=dt;if(lens.sec!==s||lens.k>=1&&(lens.tr>.85||lens.hold>2.4)){lens.sec=s;pick(s,false)}}}
   lens.ox=mx;lens.oy=my;lens.h+=((s>=0?1:0)-lens.h)*d(s>=0?7:5);if(lens.h<.002)lens.h=0;lens.k=calm?1:Math.min(1,lens.k+dt/.7);
   lens.R+=(((lens.sec===0?.5:.58)*(small?.68:1))-lens.R)*d(6)}
 function lensDraw(dk){
@@ -606,10 +619,23 @@ const wideD=[[2.35,0,1.16,-.6,.22,1.6,-1.9,.35],[2.4,.05,.96,-.5,.18,1.9,-2.15,.
 const slim=[[0,1.1,1,0,0,0,.5,.28],[0,1.02,.56,0,0,1.25,.02,.35],[0,.98,.6,-.35,.2,1.5,0,.35],[0,1.05,.44,-.4,.16,1.8,.06,.35],[0,.98,.56,-.3,.07,1.6,.05,.3],[0,.9,.55,-.42,.12,1.6,.1,.35],[.95,-.3,.95,.3,0,.7,-2.6,0],[0,-3.62,1,0,.24,0,-4,0],[0,1.25,.56,-.3,.06,1.4,.42,.28]];
 let vw,vh,asp,dpr,secs,small,room=0,aroom=-1;const foot=$('.foot');
 const size=()=>{vw=innerWidth;vh=cv.clientHeight||innerHeight;asp=vw/vh;small=vw<900;dpr=Math.min(devicePixelRatio||1,small?2:1.75);cv.width=vw*dpr;cv.height=vh*dpr;gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);bc.width=vw*k;bc.height=vh*k;b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop);const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ha=$('#hakkimda .in');aroom=small?-1:2.52*(1-2*(ha.getBoundingClientRect().bottom-ha.closest('.pin').getBoundingClientRect().top)/vh)};
-size();addEventListener('resize',size);const fro=new ResizeObserver(()=>size());fro.observe($('main'));fro.observe(foot);
+addEventListener('resize',()=>{size();measure()});const fro=new ResizeObserver(()=>{size();measure()});fro.observe($('main'));fro.observe(foot);
+/* Teknik satırları: her biri, figürün üzerindeki bir inciye ince bir çizgiyle bağlanır */
+const HF=[2,3,4,5],FW=[3.8,3.3,4.35,3.45],OX=[-.1,-.14,-.42,-.12],
+  HP=[[[.5,1.1],[.8,.15],[1.85,-.55],[1.5,-1.15],[.65,-1.35]],[[-.85,1.7],[-1.27,1],[-.28,-.14],[-1.25,-.57],[-.57,-1.55]],[[.55,1.02],[.55,.37],[.55,-.32],[1.95,-.5],[1.65,-1.05]],[[0,.85],[-.55,.5],[-1.1,-.2],[-.75,-.75],[-1.1,-1.2]]];
+const turn=(A,y,p)=>{const cy=Math.cos(y),sy=Math.sin(y),cp=Math.cos(p),sp=Math.sin(p),[a,b,c]=A,z=sy*a+cy*c;return[cy*a-sy*c,cp*b-sp*z,sp*b+cp*z]};
+let HA=null;const seek=()=>HF.map((s,q)=>HP[q].map(([x,y])=>{let m=1e9,k=0;for(let j=0;j<N;j+=3){const o=[...P.subarray((s*N+j)*4,(s*N+j)*4+3)],w=turn(o,wide[s][3],wide[s][4]),e=(w[0]-x)**2+(w[1]-y)**2-w[2]*.05;if(e<m){m=e;k=o}}return k}));
+const hat=$('#hat'),HK=$$('.tk').map((sec,q)=>{const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML='<g><path/><circle r="4"/></g>'.repeat(5);hat.append(g);return{g,sec,s:HF[q],R:sec.classList.contains('right'),li:$$('.tekn li',sec),t:0,pos:[],gap:null}});
+let hov=null;HK.forEach(H=>H.li.forEach((e,i)=>{const L=H.g.children[i];e.addEventListener('pointerenter',v=>{if(v.pointerType==='touch'||small)return;hov={H,i,s:H.s,k:e.dataset.k,o:1};e.classList.add('hv');L.classList.add('hv')});e.addEventListener('pointerleave',()=>{hov=null;e.classList.remove('hv');L.classList.remove('hv')})}));
+function measure(){if(!small)HA??=seek();HK.forEach(H=>{if(small){H.gap=null;return}const a=$('.txt',H.sec).getBoundingClientRect(),b=$('.tekn',H.sec).getBoundingClientRect(),l=H.R?b.right:a.right,r=H.R?a.left:b.left,top=H.sec.getBoundingClientRect().top;H.gap={x:(l+r)/2/vw,w:(r-l)/vw};H.pos=H.li.map(e=>{const c=e.getBoundingClientRect(),y=$('h3',e).getBoundingClientRect();return[H.R?c.right+12:c.left-12,y.top-top+Math.min(y.height,24)/2]})})}
+const spot=(H,i,v)=>{const w=turn(HA[H.s-2][i],v.y,v.p),q=8/(8-w[2]*v.T[2]);return[(w[0]*v.T[2]+v.T[0])*q,(w[1]*v.T[2]+v.T[1])*q]};
+function lines(v){const on=v.k<.5?v.i:v.j;HK.forEach(H=>{const o=small||on!==H.s?0:H.sec.firstElementChild._o??1,vis=o>.02&&H.pos.length;if(H.vis!==vis){H.vis=vis;H.g.style.display=vis?'':'none'}if(!vis)return;H.g.style.opacity=o;const dy=H.sec.offsetTop-scrollY,D=H.R?1:-1;
+  H.pos.forEach(([x,y],i)=>{const [wx,wy]=spot(H,i,v),ax=(wx*F/(8*asp)+1)/2*vw,ay=(1-wy*F/8)/2*vh,u=ease(sat(H.t*1.9-i*.18)),L=H.g.children[i],y0=y+dy,x1=x+D*Math.min(26,Math.abs(ax-x)*.3);
+    L.firstChild.setAttribute('d',`M${x.toFixed(1)} ${y0.toFixed(1)}H${x1.toFixed(1)}L${mix(x1,ax,u).toFixed(1)} ${mix(y0,ay,u).toFixed(1)}`);L.lastChild.setAttribute('cx',mix(x1,ax,u).toFixed(1));L.lastChild.setAttribute('cy',mix(y0,ay,u).toFixed(1));L.style.opacity=sat(u*4)})})}
 const place=(i,open)=>{const v=5.045*asp;if(small){const a=[...(open?[0,1.2,[.62,.42,.5,.55][i-2],wideD[i-2][3]*.7,.15,1.6,.15,.3]:slim[i])];
    if(!open&&i===0){a[2]=Math.min(v*.89/NW,.9);a[1]=1.92-NH*a[2]/2;a[6]=a[1]-NH*a[2]/2-.07}else if(i<6||i===8)a[2]*=Math.min(1.25,v/2.6);if(i===6){a[0]=v*.46;a[2]=.6}if(i===7&&v<3)a[1]=-4.5;return a}
-  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=Math.max(.65,1.92-room-.2);a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);return a};
+  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=Math.max(.65,1.92-room-.2);a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);const G=i>1&&i<6&&!open&&HK[i-2].gap;if(G){a[2]=Math.min(a[2]*1.04,G.w*v/FW[i-2]);a[0]=(G.x-.5)*v+OX[i-2]*a[2]}return a};
+size();measure();
 const where=()=>{const y=scrollY;let i=0;while(i<secs.length-2&&y>=secs[i+1])i++;return i+sat((y-secs[i])/(secs[i+1]-secs[i]))};
 
 let f=0,t=0,last=0,det=-1,od=0,intro=calm?1:0,mx=9,my=9,tx0=9,ty0=9,ms=0,mt=0,px=0,py=0,spin=0;
@@ -621,6 +647,7 @@ function frame(now){
   const dt=Math.min((now-last)/1000||0,.05);last=now;if(!calm)t+=dt;
   const d=r=>calm?1:1-Math.exp(-dt*r);
   if(jump){jump.k=Math.min(1,jump.k+dt/.75);f=jump.b;if(jump.k>=1)jump=null}else f+=(where()-f)*d(6.5);od+=((det>=0?1:0)-od)*d(5.2);if(od<.0005&&det<0)od=0;intro=Math.min(1,intro+dt/1.9);
+  HK.forEach(H=>{const o=H.sec.firstElementChild._o??0;H.t=calm&&o>.5?1:o>.55?Math.min(1,H.t+dt/1.1):o<.05?0:H.t});if(hov){if(small||(hov.H.sec.firstElementChild._o??1)<.5)hov.o=0;else if(last_){hov.o=1;[tx0,ty0]=spot(hov.H,hov.i,last_)}}
   mx+=(tx0-mx)*d(9);my+=(ty0-my)*d(9);ms+=(mt-ms)*d(5);lensStep(dt,d,now);
   draw();
 }
@@ -646,16 +673,13 @@ function draw(){
   gl.uniform2f(U.uM,mx,my);gl.uniform1f(U.uMs,calm?0:ms*(1-.6*oe));gl.uniform1f(U.uLit,Math.max(dk*.82,oe*.8));
   gl.uniform1f(U.uFl,T[6]);gl.uniform1f(U.uHole,lens.h);gl.uniform1f(U.uHR,lens.R);
   if(T[7]>.02){gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);gl.uniform1f(U.uRef,T[7]*intro);gl.drawArrays(gl.POINTS,0,N);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE)}
-  gl.uniform1f(U.uRef,0);gl.drawArrays(gl.POINTS,0,N);lensDraw(mix(dk,1,oe));
+  gl.uniform1f(U.uRef,0);gl.drawArrays(gl.POINTS,0,N);lensDraw(mix(dk,1,oe));lines(last_);
 }
 const loop=n=>{frame(n);if(!window.__still)requestAnimationFrame(loop)};requestAnimationFrame(loop);
 window.__lens=(x,y,s)=>{mx=x;my=y;lens.sec=s;lens.h=1;lens.R=(s===0?.5:.58)*(small?.68:1);pick(s,true);draw()};
-window.__shot=(sf,o,tt)=>{f=sf;t=tt??3;intro=1;det=o??-1;od=o==null?0:1;draw()};
+window.__shot=(sf,o,tt)=>{f=sf;t=tt??3;intro=1;HK.forEach(H=>H.t=1);det=o??-1;od=o==null?0:1;draw()};
 document.fonts?.load('800 100px "Mona Sans Variable"').then(()=>{name();news();load();size()}).catch(()=>{});
 
-/* ---------- proje ayrıntıları ---------- */
-let from;const D=$$('.det');
-window.__det=n=>det=n;
 }
 {/* bölüm bağlantıları: kaydırmadan, doğrudan geçiş */
 const secs=$$('main section'),go=(id,push)=>{const el=document.getElementById(id),n=secs.indexOf(el);if(n<0)return false;
@@ -664,13 +688,7 @@ const secs=$$('main section'),go=(id,push)=>{const el=document.getElementById(id
   if(push)try{history.pushState(null,'','#'+id)}catch{}return true};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;if(go(a.getAttribute('href').slice(1),true))e.preventDefault()});
 addEventListener('popstate',()=>go(location.hash.slice(1)||'giris'));}
-{const D=$$('.det');let cur=-1,from;const bg=[$('main'),$('header')];
-const open=n=>{cur=n;from=document.activeElement;D[n].scrollTop=0;D[n].classList.add('on');root.classList.add('open');document.body.style.overflow='hidden';bg.forEach(e=>e.inert=true);window.__det?.(n);setTimeout(()=>$('.x',D[n]).focus({preventScroll:true}),60);if(!gl)D[n].style.background='#0f3a40'};
-const close=()=>{if(cur<0)return;D[cur].classList.remove('on');root.classList.remove('open');document.body.style.overflow='';bg.forEach(e=>e.inert=false);window.__det?.(-1);cur=-1;from?.focus({preventScroll:true})};
-$$('[data-open]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.open)));
-D.forEach(d=>{$('.x',d).addEventListener('click',close);d.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const a=$$('button,a',d),i=a.indexOf(document.activeElement);if(e.shiftKey&&i===0){e.preventDefault();a.at(-1).focus()}else if(!e.shiftKey&&i===a.length-1){e.preventDefault();a[0].focus()}})});
-addEventListener('keydown',e=>e.key==='Escape'&&close());
-$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='salihatic@gmail.com'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
+{$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='salihatic@gmail.com'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
 }
 </script>
 </body>

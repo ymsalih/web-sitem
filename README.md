@@ -22,9 +22,16 @@ Kütüphanesiz WebGL2 ile yazılmış portfolyo. Bağımlılığı yok, `build.m
 | Dosya | İçerik |
 | --- | --- |
 | `src/index.html` | Ana sayfa |
-| `src/icerik.mjs` | Arama başlıkları, açıklamalar ve proje sayfalarının metinleri |
+| `src/icerik.mjs` | Arama başlıkları, açıklamalar ve proje sayfalarının bütün içeriği |
+| `public/img/p/` | Proje sayfalarındaki ekran görüntüleri |
+| `public/img/t/` | Ana sayfadaki küçük önizlemeler |
 | `public/` | Yazı tipleri, görseller, simge |
 | `build.mjs` | Sayfaları, site haritasını ve yapılandırılmış veriyi üretir |
+
+## Proje sayfasına görsel eklemek
+
+1. Görseli `.webp` olarak `public/img/p/` klasörüne koy.
+2. `src/icerik.mjs` içinde projenin `bloklar` listesine bir `galeri` ekle: `{ tip: 'galeri', baslik: 'Başlık', liste: [['dosya-adi', genişlik, yükseklik, 'Görselin adı', 'Bir cümlelik açıklama']] }`
 
 Bilgisayarında denemek için: `npm run preview`
 
