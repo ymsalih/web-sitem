@@ -162,3 +162,80 @@ sorted_rrf = sorted(rrf_scores.items(), key=lambda x: x[1], reverse=True)[:15]` 
     linkler: [['Canlı siteyi aç', 'https://raman-petrol.amplify.app'], ["Kodu GitHub'da aç", 'https://github.com/YerdemA/raman-petrol']], kod: 'https://github.com/YerdemA/raman-petrol', dil: 'JavaScript',
   },
 ];
+
+/* Deneyim sayfası. Ana sayfadaki kısa hali src/index.html içindeki "deneyim" bölümünde. */
+export const deneyim = {
+  zemin: '#26284a',
+  baslik: 'Deneyim: Microsoft Türkiye, TEİAŞ ve ISETIA | Salih Atiç',
+  aciklama: 'Muhammed Salih Atiç staj deneyimi: Microsoft Türkiye yapay zekâ stajı, TEİAŞ kurumsal BT stajı ve ISETIA Teknoloji ASP.NET Core stajı.',
+  giris: 'Üç farklı kurumda staj yaptım: önce bir yazılım şirketinde web geliştirme, sonra büyük bir kamu kurumunda kurumsal BT, son olarak Microsoft Türkiye programında yapay zekâ.',
+  alt: 'Deneyimi temsil eden, incilerden oluşan 3D staj kartı',
+  linkler: [["LinkedIn profilimi aç", 'https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/'], ['Bana ulaş', '/#iletisim']],
+  isler: [
+    {
+      kurum: 'Microsoft Türkiye', unvan: 'AI Software Engineering Intern', tarih: 'Ağustos – Eylül 2026', yer: 'AI Innovators Internship Program, uzaktan',
+      ozet: 'Şirket belgelerinden cevap veren ve internete hiç çıkmayan bir yapay zekâ asistanını baştan sona geliştirdim.',
+      maddeler: [
+        'Python ile belgeleri okuyan, parçalara bölen ve her parçayı vektöre çeviren bir veri hattı kurdum.',
+        'Vektörleri SQLite içinde sakladım, en ilgili metni bulan kosinüs benzerliği aramasını kendim yazdım.',
+        "Dil modellerini Microsoft Foundry Local ile bilgisayarın kendi donanımında çalıştırdım, böylece hiçbir veri cihazdan çıkmadı.",
+        'Cevapları kaynak belgeye dayandırarak modelin uydurmasını azalttım. Programı Ekim 2026 tarihli tamamlama sertifikasıyla bitirdim.',
+      ],
+      teknoloji: ['Python', 'Foundry Local', 'Phi-3.5 Mini', 'Qwen3 Embedding', 'SQLite', 'Streamlit'],
+      linkler: [['Projeyi incele', '/projeler/cevrimdisi-rag-asistani/'], ["Kodu GitHub'da aç", GH + '/foundry-local-rag']],
+    },
+    {
+      kurum: 'TEİAŞ', unvan: 'Yazılım Mühendisliği Stajyeri', tarih: 'Haziran – Temmuz 2026', yer: 'Türkiye Elektrik İletim A.Ş., Batman, ofiste',
+      ozet: 'Türkiye elektriğini taşıyan kurumda, büyük ölçekli bir BT altyapısının nasıl işlediğini içeriden gördüm.',
+      maddeler: [
+        'Kurumsal BT iş akışlarını ve yazılım geliştirme süreçlerini yerinde inceledim.',
+        'Teknik ekiplerle birlikte sistem sorunlarının giderilmesine ve proje gereksinimlerinin yazılmasına destek verdim.',
+        'Yazılım altyapısının bakım süreçlerinde görev aldım, kurum standartlarına uygun teknik raporlar hazırladım.',
+      ],
+      teknoloji: ['Kurumsal BT', 'Yazılım mimarisi', 'Gereksinim analizi', 'Teknik dokümantasyon'],
+    },
+    {
+      kurum: 'ISETIA Teknoloji', unvan: 'Yazılım Mühendisliği Stajyeri', tarih: 'Temmuz – Eylül 2025', yer: 'Ofiste',
+      ozet: 'Kullanıcı rolleri olan bir görev yönetim sistemini ASP.NET Core ile sıfırdan geliştirdim.',
+      maddeler: [
+        'ASP.NET Core ve Razor Pages ile görev, proje ve kullanıcı yönetimi ekranlarını yazdım. Yönetici ve kullanıcı rollerinin yetkilerini ayırdım.',
+        'Veritabanı işlemlerini Entity Framework Core ile yönettim, katmanlı mimari ve temiz kod prensiplerine göre çalıştım.',
+        'Git ve GitHub ile sürüm kontrolü yaptım, hata ayıklama ve kodu yeniden düzenleme süreçlerinde yer aldım.',
+      ],
+      teknoloji: ['C#', 'ASP.NET Core', 'Razor Pages', 'Entity Framework Core', 'MSSQL', 'Bootstrap'],
+      linkler: [["Kodu GitHub'da aç", GH + '/TaskTracker']],
+    },
+  ],
+};
+
+/* Hakkımda sayfası */
+export const hakkimda = {
+  zemin: '#0f2c31',
+  baslik: 'Hakkımda: Yapay Zekâ ve Yazılım Mühendisi Adayı | Muhammed Salih Atiç',
+  aciklama: 'Muhammed Salih Atiç kimdir, nasıl çalışır, neler yapabilir? Yayındaki uygulaması, yapay zekâ projeleri, eğitimi ve belgeleriyle.',
+  giris: "Fırat Üniversitesi'nde yazılım mühendisliği son sınıf öğrencisiyim. Yapay zekâyı merak ettiğim için öğreniyor, işe yaradığını görmek için ürüne dönüştürüyorum. Nasıl çalıştığımı en iyi projelerim anlatır.",
+  alt: 'İncilerle yazılmış Muhammed Salih Atiç ismi',
+  linkler: [['Projeleri incele', '/#projeler'], ['Bana ulaş', '/#iletisim']],
+  ilkeler: [
+    { baslik: 'Gerçek bir sorundan başlarım', ozet: "Octopus English'i, kendi İngilizce öğrenme sorunumu çözmek için geliştirdim.",
+      metin: "Kullandığım uygulamalar kalabalıktı ve takıldığım yerlere dokunmuyordu. Kelime havuzu, telaffuz puanı ve yapay zekâyla sohbet bu ihtiyaçtan çıktı. Uygulama bugün App Store ve Google Play'de yayında.", linkler: [['Octopus English', '/projeler/octopus-english/']] },
+    { baslik: 'Kara kutuyla yetinmem', ozet: 'Kullandığım şeyin nasıl çalıştığını bilmek isterim, gerekirse kendim yazarım.',
+      metin: 'Microsoft Türkiye stajımdaki asistanda hazır bir vektör veritabanı kullanmak yerine benzerlik aramasını kendim yazdım. Haber chatbotunda ise kelime ve anlam aramasını birleştirip sonuçları bir kez daha sıralattım.', linkler: [['Çevrimdışı RAG Asistanı', '/projeler/cevrimdisi-rag-asistani/'], ['Mynet Haber Chatbotu', '/projeler/mynet-haber-chatbotu/']] },
+    { baslik: 'Yayından sonrasını da üstlenirim', ozet: 'Uygulamam bot saldırısına uğradığında sorunu bulup kapatan da bendim.',
+      metin: "Kasım 2026'da çeviri servisinin kotası bir günde tükendi. Her isteği sunucuda doğrulayan yapıyı kurdum, kullanım sınırları ve bütçe uyarıları ekledim. Her dış servisin aynı ciddiyetle korunması gerektiğini bu olayla öğrendim.", linkler: [['Bu olayı oku', '/projeler/octopus-english/']] },
+    { baslik: 'Ekiple, baskı altında iş çıkarırım', ozet: 'Dört saatlik bir hackathonda 31 ekip arasında birinci olduk.',
+      metin: "İki kişilik ekibimizle Raman Petrol'ü geliştirdik: ziyaretçiyi petrol kuyusundan tankere götüren, kaydırdıkça ilerleyen bir 3D web sitesi. Yarışmayı AWS Student Builder Group düzenledi.", linkler: [['Raman Petrol', '/projeler/raman-petrol/']] },
+  ],
+  yetkinlik: [
+    ['Yapay zekâ', 'Belgeden cevap veren asistanlar, hibrit arama ve dil modeli entegrasyonu. Python, Gemini, Phi-3.5, LangChain, ChromaDB.'],
+    ['Mobil uygulama', 'iOS ve Android için tek kodla geliştirme, abonelik ve mağaza yayını. Flutter, Dart, Firebase, RevenueCat.'],
+    ['Web ve 3D', 'Yönetim panelleri, tanıtım siteleri ve 3D anlatımlar. Next.js, React, TypeScript, Three.js, GSAP.'],
+    ['Arka uç ve veri', 'API, yetkilendirme ve veritabanı tasarımı. FastAPI, ASP.NET Core, PostgreSQL, Supabase, SQLite.'],
+  ],
+  belgeler: [
+    ['Mayıs 2027, beklenen', 'Fırat Üniversitesi', 'Yazılım Mühendisliği, lisans'],
+    ['Aralık 2026', 'AWS Student Builder Group Başarı Sertifikası', 'Fırat Üniversitesi topluluğu'],
+    ['Ekim 2026', 'AI Innovators Internship Program', 'Tamamlama sertifikası, Microsoft Türkiye'],
+    ['Mayıs 2026', 'Büyük Dil Modelleri ve İleri NLP Uygulamaları Kariyer Atölyesi', '40 saat, BTK Akademi ve Fırat Teknokent'],
+  ],
+};

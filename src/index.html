@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Muhammed Salih Atiç</title>
-<meta name="claude:search" content="Personal portfolio site of a software engineer, in Turkish. The name is written in glossy 3D pearls that reshape as the visitor scrolls: a liquid drop, an octopus, a microchip, a newspaper feeding a chat bubble, a nodding oil pump, a branching code history, a landscape and an opening envelope. Pointing at the pearls opens a lens that shows a technology logo. States what he builds, shows projects with repositories, and ends with contact options. Also: portfolio, CV site, WebGL scroll animation.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/wdth.css">
 <style>
 /* Tek madde: ham petrol incileri. Karanlık bir stüdyo, yansıtan bir zemin; yalnızca iletişim aydınlık. */
@@ -44,10 +43,10 @@ header a{text-decoration:none;display:inline-flex;align-items:center;min-height:
 header nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,36px)}
 header .act{min-height:42px;padding:0 20px}header nav a:not(.act){background:linear-gradient(currentColor,currentColor) 0 calc(50% + 12px)/0 1px no-repeat;transition:background-size .4s cubic-bezier(.2,.8,.2,1)}
 header nav a:not(.act):hover,header nav a[aria-current]:not(.act){background-size:100% 1px}
-header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}@media(max-width:420px){header{font-size:14px}header .act{min-height:38px;padding:0 14px}}
+@media(max-width:480px){header nav{gap:13px}}@media(max-width:345px){header .md{display:none}}header .sm{display:none}@media(max-width:640px){header .lg{display:none}header .sm{display:inline}header{font-size:15px}}@media(max-width:420px){header{font-size:14px}header .act{min-height:38px;padding:0 14px}}
 </style>
-<header><a href="#giris" aria-label="Muhammed Salih Atiç, başa dön"><span class="lg">Muhammed Salih Atiç</span><span class="sm">M. Salih Atiç</span></a><nav aria-label="Bölümler"><a class="lg" href="#ne-yapiyorum">Ne yapıyorum</a><a href="#projeler">Projeler</a><a class="lg" href="#hakkimda">Hakkımda</a><a class="act" href="#iletisim"><span>İletişim</span></a></nav></header>
-<canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div><svg id="hat" aria-hidden="true"></svg>
+<header><a href="#giris" aria-label="Muhammed Salih Atiç, başa dön"><span class="lg">Muhammed Salih Atiç</span><span class="sm">M. Salih Atiç</span></a><nav aria-label="Bölümler"><a class="lg" href="#ne-yapiyorum">Ne yapıyorum</a><a href="#projeler">Projeler</a><a class="md" href="#deneyim">Deneyim</a><a class="lg" href="#hakkimda">Hakkımda</a><a class="act" href="#iletisim"><span>İletişim</span></a></nav></header>
+<canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas><div id="lb" aria-hidden="true"></div><svg id="hat" aria-hidden="true"></svg><div id="perde" aria-hidden="true"></div>
 
 <main>
 <style>
@@ -58,12 +57,13 @@ section{position:relative;height:100svh}
 .say{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
 .say h2{font-size:clamp(28px,3.1vw,54px);line-height:1.08;max-width:22ch;letter-spacing:-.032em}
 .say p{margin-top:14px;font-size:clamp(16px,1.2vw,19px);line-height:1.5;max-width:68ch}
+.say .soz{margin-top:10px;font-weight:560}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-end}
 .shop{display:flex;flex-wrap:wrap;gap:0 20px}.shop a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
 #giris .cta{max-width:440px}@media(max-width:1160px){#giris .cta{max-width:330px}}@media(max-width:899px){#giris .cta{max-width:none}}
 .nogl #gl,.nogl #bg,.nogl #hat,.nogl .hint{display:none}.nogl .pin{opacity:1!important;pointer-events:auto!important}.nogl main>section{background:var(--bg) var(--g) 50% 0/cover no-repeat;color:var(--ink)}
-.nogl #giris{--bg:#2a1628;--g:url(/img/s/g0.webp)}.nogl #ne-yapiyorum{--bg:#1b2c2e;--g:url(/img/s/g1.webp)}.nogl #projeler{--bg:#0e3b41;--g:url(/img/s/g2.webp)}.nogl #cevrimdisi-rag{--bg:#29311f;--g:url(/img/s/g3.webp)}.nogl #haber-chatbotu{--bg:#38243f;--g:url(/img/s/g4.webp)}.nogl #raman-petrol{--bg:#4a2c1c;--g:url(/img/s/g5.webp)}.nogl #depolar{--bg:#30202a;--g:url(/img/s/g6.webp)}.nogl #hakkimda{--bg:#0f2c31;--g:url(/img/s/g7.webp)}.nogl #iletisim{--bg:#d9c3b8;--g:url(/img/s/g8.webp)}.nogl #iletisim{--ink:#1f1322}
-@media(max-width:899px){.nogl main>section{background:linear-gradient(transparent 60vw,var(--bg) 190vw) 0 0/100% 217vw no-repeat,var(--g) 0 0/100% auto no-repeat var(--bg)}.nogl #giris{--g:url(/img/s/m0.webp)}.nogl #ne-yapiyorum{--g:url(/img/s/m1.webp)}.nogl #projeler{--g:url(/img/s/m2.webp)}.nogl #cevrimdisi-rag{--g:url(/img/s/m3.webp)}.nogl #haber-chatbotu{--g:url(/img/s/m4.webp)}.nogl #raman-petrol{--g:url(/img/s/m5.webp)}.nogl #depolar{--g:url(/img/s/m6.webp)}.nogl #hakkimda{--g:url(/img/s/m7.webp)}.nogl #iletisim{--g:url(/img/s/m8.webp)}}
+.nogl #giris{--bg:#2a1628;--g:url(/img/s/g0.webp)}.nogl #ne-yapiyorum{--bg:#1b2c2e;--g:url(/img/s/g1.webp)}.nogl #projeler{--bg:#0e3b41;--g:url(/img/s/g2.webp)}.nogl #cevrimdisi-rag{--bg:#29311f;--g:url(/img/s/g3.webp)}.nogl #haber-chatbotu{--bg:#38243f;--g:url(/img/s/g4.webp)}.nogl #raman-petrol{--bg:#4a2c1c;--g:url(/img/s/g5.webp)}.nogl #depolar{--bg:#30202a;--g:url(/img/s/g6.webp)}.nogl #hakkimda{--bg:#0f2c31;--g:url(/img/s/g7.webp)}.nogl #iletisim{--bg:#d9c3b8;--g:url(/img/s/g8.webp)}.nogl #deneyim{--bg:#26284a;--g:url(/img/s/g9.webp)}.nogl #iletisim{--ink:#1f1322}
+@media(max-width:899px){.nogl main>section{background:linear-gradient(transparent 60vw,var(--bg) 190vw) 0 0/100% 217vw no-repeat,var(--g) 0 0/100% auto no-repeat var(--bg)}.nogl #giris{--g:url(/img/s/m0.webp)}.nogl #ne-yapiyorum{--g:url(/img/s/m1.webp)}.nogl #projeler{--g:url(/img/s/m2.webp)}.nogl #cevrimdisi-rag{--g:url(/img/s/m3.webp)}.nogl #haber-chatbotu{--g:url(/img/s/m4.webp)}.nogl #raman-petrol{--g:url(/img/s/m5.webp)}.nogl #depolar{--g:url(/img/s/m6.webp)}.nogl #hakkimda{--g:url(/img/s/m7.webp)}.nogl #deneyim{--g:url(/img/s/m9.webp)}.nogl #iletisim{--g:url(/img/s/m8.webp)}}
 @supports not (height:1svh){section,.pin{height:100vh}@media(max-width:899px){section{height:auto}.pin{height:auto;min-height:100vh}}}
 @supports not (color:color-mix(in srgb,red,blue)){.panel,header{background:rgba(24,14,28,.72)}#iletisim .panel{background:rgba(255,250,246,.7)}}
 @media(max-width:899px){section{height:auto}.pin{position:relative;height:auto;min-height:100svh;will-change:auto}.say{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start;gap:8px 12px}.say h2{font-size:clamp(26px,6.7vw,40px)}#giris .pin{padding-top:calc(84px + min(39vw,330px))}}
@@ -71,9 +71,10 @@ section{position:relative;height:100svh}
 </style>
 <section id="giris"><div class="pin">
 <h1 class="vh">Muhammed Salih Atiç</h1>
-<div class="foot panel"><div class="say"><div><h2>Yapay zekâyı, insanların kullandığı ürünlere dönüştürüyorum</h2>
-<p>Karmaşık problemleri analitik bir yaklaşımla parçalarına ayırıp sistematik şekilde çözmeyi seven bir Yazılım Mühendisliği son sınıf öğrencisiyim. Projelerimde asenkron veri akışları, hibrit arama mimarileri ve gerçek zamanlı veri altyapıları tasarlayıp hayata geçirdim. Yapay zekâyı hem ürünlerimin içine hem de geliştirme sürecime dahil ediyorum.</p></div>
-<div class="cta"><a class="act pri" href="#projeler"><span>Projeleri incele</span></a><a class="act" href="#iletisim"><span>Bana ulaş</span></a>
+<div class="foot panel"><div class="say"><div><h2>Zor problemleri sağlam mimariyle çözüyorum</h2>
+<p>Koda başlamadan önce problemi parçalarına ayırır, mimariyi kurar, her kararın maliyetini ve riskini tartarım. Yazılım mimarisi, sistem tasarımı, güvenlik ve ölçeklenebilirlikte kendimi sürekli geliştiriyorum. Benim için iyi sistem, yük arttığında da bir parçası bozulduğunda da ayakta kalandır.</p>
+<p class="soz">Hedefim, büyük ölçekli sistemler geliştiren bir ekipte sorumluluk alan bir yazılım mühendisi olmak.</p></div>
+<div class="cta"><a class="act pri" href="#projeler"><span>Projeleri incele</span></a><a class="act" href="/hakkimda/"><span>Beni tanıyın</span></a>
 <div class="shop"><a href="https://apps.apple.com/tr/app/id6806376062" target="_blank" rel="noopener noreferrer" aria-label="App Store, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.owlish.app" target="_blank" rel="noopener noreferrer" aria-label="Google Play, Octopus English"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a></div>
 <ul class="soc"><li><a href="https://github.com/ymsalih" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li><li><a href="https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li><li><a href="https://www.instagram.com/salihatic/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg></a></li></ul></div></div>
 </div>
@@ -203,36 +204,57 @@ section{position:relative;height:100svh}
 </div></div></section>
 
 <style>
+#deneyim .pin{z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
+#deneyim .in{width:min(100%,clamp(340px,59vw,900px))}
+#deneyim h2{font-size:clamp(32px,4vw,68px)}
+#deneyim ol{list-style:none;margin:clamp(14px,2.4vh,26px) 0 0;padding:0}
+#deneyim li{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.7fr);gap:2px clamp(16px,2.2vw,36px);padding:clamp(11px,1.9vh,20px) 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent)}
+#deneyim time{font-size:15.5px;font-weight:500;line-height:1.45}#deneyim time span{display:block;font-weight:400;color:color-mix(in srgb,var(--ink) 84%,var(--bg))}
+#deneyim h3{font-stretch:112%;font-weight:560;font-size:clamp(19px,1.6vw,26px);letter-spacing:-.018em;line-height:1.2}
+#deneyim li b{display:block;margin-top:3px;font-weight:560;font-size:15.5px}#deneyim li p{margin-top:5px;max-width:56ch;font-size:clamp(15px,1.12vw,17.5px);line-height:1.45;text-wrap:pretty}
+#deneyim .act{margin-top:clamp(10px,1.8vh,20px)}
+@media(min-width:900px){#deneyim li div{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;column-gap:14px}#deneyim li p{flex-basis:100%}#deneyim li b{margin:0}}
+@media(min-width:900px) and (max-height:720px){#deneyim .panel{padding:18px 30px}#deneyim li{padding:9px 0 10px}#deneyim h2{font-size:clamp(30px,3.2vw,46px)}#deneyim ol{margin-top:10px}#deneyim .act{margin-top:6px}}
+@media(min-width:900px) and (max-width:1000px) and (max-height:680px){#deneyim li{padding:6px 0 7px}#deneyim li p{margin-top:2px;font-size:14px;line-height:1.35}}
+@media(max-width:899px){#deneyim .pin{padding-top:46svh}#deneyim .in{width:100%;max-width:640px;margin-inline:auto}#deneyim li{grid-template-columns:minmax(0,1fr);gap:7px}#deneyim time span{display:inline}#deneyim time span::before{content:", "}#deneyim li p{font-size:16.5px}}
+</style>
+<section id="deneyim"><div class="pin"><div class="in panel">
+<h2>Deneyim</h2>
+<ol>
+<li><time datetime="2026-08">Ağu – Eyl 2026<span>Uzaktan</span></time><div><h3>Microsoft Türkiye</h3><b>AI Software Engineering Intern</b><p>İnternete çıkmadan belgelerden cevap veren bir yapay zekâ asistanını baştan sona geliştirdim.</p></div></li>
+<li><time datetime="2026-06">Haz – Tem 2026<span>Batman</span></time><div><h3>TEİAŞ</h3><b>Yazılım Mühendisliği Stajyeri</b><p>Kurumsal BT süreçlerini yerinde inceledim, sistem sorunlarının giderilmesine ve teknik dokümantasyona destek verdim.</p></div></li>
+<li><time datetime="2025-07">Tem – Eyl 2025<span>Ofiste</span></time><div><h3>ISETIA Teknoloji</h3><b>Yazılım Mühendisliği Stajyeri</b><p>ASP.NET Core ve Razor Pages ile kullanıcı rolleri olan bir görev yönetim sistemi geliştirdim.</p></div></li>
+<li><time datetime="2027-05">Mayıs 2027<span>Mezuniyet</span></time><div><h3>Fırat Üniversitesi</h3><b>Yazılım Mühendisliği, son sınıf</b></div></li>
+</ol>
+<a class="act pri" href="/deneyim/"><span>Stajlarda neler yaptım</span></a>
+</div></div></section>
+
+<style>
 #hakkimda .pin{z-index:2;padding-top:clamp(80px,9.5vh,126px)}
 #hakkimda h2{font-size:clamp(30px,3.6vw,60px);line-height:1.05}
 #hakkimda .lead{margin-top:10px;max-width:68ch;font-size:clamp(16px,1.2vw,18.5px);line-height:1.45}
-#hakkimda ul,#hakkimda ol{list-style:none;margin:0;padding:0;display:grid;column-gap:clamp(20px,2.8vw,44px)}
+#hakkimda ul{list-style:none;margin:0;padding:0;display:grid;column-gap:clamp(20px,2.8vw,44px)}
 #hakkimda ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(14px,2.4vh,26px)}
 #hakkimda ul li{padding:clamp(9px,1.4vh,16px) 0 clamp(10px,1.7vh,20px);border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+#hakkimda .act{margin-top:clamp(12px,2vh,22px)}
 #hakkimda h3{font-stretch:112%;font-weight:560;font-size:clamp(17.5px,1.4vw,22px);letter-spacing:-.015em;line-height:1.25}
 #hakkimda ul p{margin-top:5px;font-size:clamp(14.5px,1.05vw,16.5px);line-height:1.42}
-#hakkimda ol{grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding-top:clamp(10px,1.5vh,16px)}
-#hakkimda ol li{font-size:14.5px;line-height:1.4}#hakkimda ol b{display:block;font-weight:560;font-size:16px}#hakkimda ol time{font-weight:500}
-@media(min-width:900px) and (max-height:760px){#hakkimda .pin{padding-top:74px}#hakkimda .panel{padding:18px 26px}#hakkimda ul{margin-top:12px}#hakkimda ul li{padding:8px 0 10px}#hakkimda ol{padding-top:10px}}
-@media(max-width:899px){#hakkimda{padding-bottom:36svh}#hakkimda .pin{padding-top:96px}#hakkimda ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#hakkimda ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+
+@media(min-width:900px) and (max-height:760px){#hakkimda .pin{padding-top:74px}#hakkimda .panel{padding:18px 26px}#hakkimda ul{margin-top:12px}#hakkimda ul li{padding:8px 0 10px}}
+@media(max-width:899px){#hakkimda{padding-bottom:36svh}#hakkimda .pin{padding-top:96px}#hakkimda ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}}
 </style>
 <section id="hakkimda"><div class="pin"><div class="in panel">
 <h2>Ekibinize ne katarım</h2>
-<p class="lead">Hızlı öğrenen, sorumluluk alan ve ekiple uyumlu çalışan biri olarak, çalıştığım kuruma ölçülebilir değer katmayı hedefliyorum.</p>
+<p class="lead">Bir mühendislik ekibinin beklediği temelleri gerçek ürünler üzerinde çalışarak geliştiriyorum.</p>
 <ul>
-<li><h3>LLM uygulaması geliştirme</h3><p>Python, Gemini, Phi-3.5 ve LangChain ile iki asistan yazdım: <a href="#cevrimdisi-rag">çevrimdışı RAG</a> ve <a href="#haber-chatbotu">haber chatbotu</a>.</p></li>
-<li><h3>RAG ve arama kalitesi</h3><p>Vektör aramasını BM25 ile birleştirip sonuçları yeniden sıraladım. Kosinüs benzerliğini hazır araç kullanmadan yazdım.</p></li>
-<li><h3>Canlıya alma</h3><p><a href="#projeler">Octopus English</a> iki mağazada yayında. Abonelik, sunucu ve güncellemeleri ben yürütüyorum.</p></li>
-<li><h3>API ve veritabanı</h3><p>FastAPI ve ASP.NET Core ile arka uç; PostgreSQL, Supabase ve SQLite ile veri katmanı kurdum.</p></li>
-<li><h3>Güvenlik ve dayanıklılık</h3><p>Bir bot saldırısının ardından her isteği sunucuda doğrulayan, kotayla sınırlayan yapıya geçtim.</p></li>
-<li><h3>Ekip çalışması</h3><p>Üç farklı kurumda staj yaptım. <a href="#raman-petrol">Raman Petrol</a> ile ekipçe 31 takım arasında birinci olduk.</p></li>
+<li><h3>Mimari düşünme</h3><p>Katmanları ve sorumlulukları baştan ayırırım. Böylece bir parça değiştiğinde ötekiler etkilenmez.</p></li>
+<li><h3>Sistem tasarımı</h3><p>Veri akışını, hata durumlarını ve sınırları kod yazmadan önce planlarım.</p></li>
+<li><h3>Güvenlik</h3><p>Kimlik doğrulama, yetki ve kullanım sınırlarını tasarımın bir parçası olarak ele alırım.</p></li>
+<li><h3>Performans ve maliyet</h3><p>Bir çözümü seçerken hızını, kaynak tüketimini ve işletme maliyetini birlikte değerlendiririm.</p></li>
+<li><h3>Kod kalitesi</h3><p>Okunabilir, sürümlenen ve belgelenen kod yazarım. Başka birinin rahatça devralabilmesine özen gösteririm.</p></li>
+<li><h3>Yapay zekâ ile mühendislik</h3><p>Yapay zekâyı geliştirme sürecimi hızlandırmak için kullanır, ürettiği her sonucu kendim doğrularım.</p></li>
 </ul>
-<ol aria-label="Stajlar ve eğitim">
-<li><time>2025</time><b>ISETIA Teknoloji</b>Yazılım stajı, ASP.NET Core</li>
-<li><time>2026</time><b>TEİAŞ</b>Staj, kurumsal BT sistemleri</li>
-<li><time>2026</time><b>Microsoft Türkiye</b>AI Innovators stajı, yerel RAG asistanı</li>
-<li><time>2027</time><b>Fırat Üniversitesi</b>Yazılım Mühendisliği, beklenen mezuniyet</li>
-</ol>
+<a class="act pri" href="/hakkimda/"><span>Beni daha yakından tanıyın</span></a>
 </div></div></section>
 
 <style>
@@ -249,6 +271,13 @@ section{position:relative;height:100svh}
 footer{font-size:15px}
 #iletisim footer{width:fit-content;max-width:100%;padding:10px 18px;border-radius:16px;background:color-mix(in srgb,var(--bg) 68%,transparent);border:1px solid color-mix(in srgb,var(--ink) 11%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 @media(max-width:899px){#iletisim .pin{padding-top:46svh}#iletisim .in,#iletisim footer{width:100%;max-width:640px;margin-inline:auto}.ch a{grid-template-columns:26px minmax(0,1fr)}.ch span{grid-column:2}}
+/* telefon: üstte sabit sahne, yazı onun altında akar */
+.sahne{--st:42svh;--ara:17svh;scroll-padding-top:calc(var(--st) + 10px)}
+#perde{display:none}.sahne #perde{display:block;position:fixed;z-index:3;top:0;left:0;right:0;height:calc(var(--st) - 24px);touch-action:pan-y}
+.sahne #gl,.sahne #bg{z-index:3;bottom:auto;height:var(--st);-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
+.sahne main>section{height:auto;padding-bottom:0!important;scroll-margin-top:calc(var(--st) - var(--ara))}.sahne main>section .pin{min-height:0;padding:calc(var(--ara) + 14px) max(22px,calc(50vw - 320px)) 0!important;display:block}.sahne #giris .pin{padding-top:calc(var(--st) + 14px)!important}.sahne #iletisim .pin{display:flex;justify-content:flex-start;padding-bottom:40px!important;min-height:calc(100svh - var(--st) + var(--ara))}
+.sahne #giris{scroll-margin-top:0}.sahne .panel,.sahne .kap,.sahne #iletisim .panel,.sahne #iletisim footer{padding:0;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;text-shadow:none}.sahne .tekn li{text-shadow:none}
+.sahne .tekn p{color:color-mix(in srgb,var(--ink) 90%,var(--bg))}
 </style>
 <section id="iletisim"><div class="pin"><div class="in panel">
 <h2>Bir fikrin ya da projen varsa konuşalım</h2>
@@ -316,6 +345,10 @@ void form(int s,out vec3 p,out vec3 n,out float z,out float tint){
   if(w>.5&&w<1.5){float an=2.45+.12*sin(t*.9);p.yz=vec2(.86,.1)+rot(p.yz-vec2(.86,.1),an);n.yz=rot(n.yz,an);}
   else if(w>1.5){p.y+=.62+.07*sin(t*.9);if(w>2.5)tint=3.;}
   p.y-=.3-.04*sin(t*.9);
+ }else if(s==9){
+  /* yaka kartı askısından hafifçe sallanır */
+  float th=.05*sin(t*.95),y0=2.35;p.xz=rot(p.xz,.16*sin(t*.55));n.xz=rot(n.xz,.16*sin(t*.55));p.xy=vec2(0.,y0)+rot(p.xy-vec2(0.,y0),th);n.xy=rot(n.xy,th);
+  tint=w>3.5?0.:w;
  }else{float q=p.x*.9+p.y*.5-t*.9;tint=.4;p.z+=.07*sin(q);p.y+=.022*sin(q);n=normalize(n+vec3(-.16*cos(q),0.,0.));}
 }
 void main(){
@@ -404,7 +437,7 @@ void main(){
 <script type="module">
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,PI=Math.PI,root=document.documentElement;
-const W=256,R=innerWidth<900?72:150,N=W*R,S=9;
+const W=256,R=innerWidth<900?72:150,N=W*R,S=10;
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const mix=(a,b,k)=>a+(b-a)*k,sat=x=>Math.min(1,Math.max(0,x)),ease=k=>k*k*(3-2*k);
 
@@ -516,6 +549,27 @@ function name(){
 }
 name();
 
+/* staj kartı: askı ipi, kart, portre, isim ve üç staj satırı */
+function badge(){
+  const W2=1.02,H2=1.36,cy=-.42,rr=.2,Z=.07,parts=[];
+  const face=(z,nz)=>[W2*H2*4*2.3,j=>{let x=(g1(j)-.5)*2*W2,y=(g2(j)-.5)*2*H2;const ex=Math.abs(x)-(W2-rr),ey=Math.abs(y)-(H2-rr);if(ex>0&&ey>0){const l=Math.hypot(ex,ey);if(l>rr){x-=Math.sign(x)*ex*(1-rr/l);y-=Math.sign(y)*ey*(1-rr/l)}}return[[x,cy+y,z],[0,0,nz],1]}];
+  parts.push(face(Z,1));const bk=face(-Z,-1);parts.push([bk[0]*.35,bk[1]]);
+  /* çerçeve */
+  const ring=[];for(let i=0;i<4;i++){const sx=[1,-1,-1,1][i],sy=[1,1,-1,-1][i];for(let k=0;k<=10;k++){const a=(i+k/10)*PI/2;ring.push([sx*(W2-rr)+Math.cos(a)*rr,cy+sy*(H2-rr)+Math.sin(a)*rr])}}ring.push(ring[0]);
+  const rl=[];let T=0;for(let i=1;i<ring.length;i++){const l=Math.hypot(ring[i][0]-ring[i-1][0],ring[i][1]-ring[i-1][1]);rl.push(l);T+=l}
+  parts.push([T*.07*7,(j,m)=>{let d=(j+.5)/m*T,i=0;while(i<rl.length-1&&d>rl[i])d-=rl[i++];const p=ring[i],q=ring[i+1],k=d/(rl[i]||1),b=j*2.399963,dx=(q[0]-p[0])/(rl[i]||1),dy=(q[1]-p[1])/(rl[i]||1),n=[dy*Math.cos(b),-dx*Math.cos(b),Math.sin(b)];return[[mix(p[0],q[0],k)+n[0]*.07,mix(p[1],q[1],k)+n[1]*.07,n[2]*.1],n,4]}]);
+  /* portre ve isim, kabartma */
+  let A,B;parts.push([3.4,(j,m)=>{A??=relief(420,360,x=>{x.beginPath();x.arc(210,112,82,0,7);x.fill();x.beginPath();x.moveTo(40,352);x.quadraticCurveTo(52,212,210,212);x.quadraticCurveTo(368,212,380,352);x.closePath();x.fill()},m,60);const e=A[j%A.length],q=.94/420;return[[(e[0]-210)*q,cy+.74-(e[1]-180)*q,Z+.02+e[2]*q*1.25],[e[3],e[4],e[5]],4,.92]}]);
+  parts.push([5.4,(j,m)=>{B??=relief(1100,420,x=>{x.textAlign='center';[['SOFTWARE',178],['INTERN',372]].forEach(([s,y])=>{try{x.letterSpacing='16px'}catch{}x.font='760 196px "Mona Sans Variable","Mona Sans",Arial,sans-serif';const k=Math.min(1,1060/x.measureText(s).width);x.save();x.translate(558,y);x.scale(k,1);x.fillText(s,0,0);x.restore()})},m,13);const e=B[j%B.length],q=1.72/1100;return[[(e[0]-550)*q,cy-.17-(e[1]-210)*q,Z+.01+e[2]*q*1.1],[e[3],e[4],e[5]],2,.62]}]);
+  /* üç staj */
+  for(let k=0;k<3;k++){const y=cy-.71-k*.21;parts.push([.34,(j,m)=>{const n=fib(j,m);return[[-.62+n[0]*.062,y+n[1]*.062,Z+.03+n[2]*.05],n,3,.85]}]);const x0=-.46,x1=[.62,.36,.5][k];parts.push([(x1-x0)*.7,(j,m)=>{const b=j*2.399963,e=(j+.5)/m;return[[mix(x0,x1,e),y+Math.sin(b)*.036,Z+.02+Math.cos(b)*.036],[0,Math.sin(b),Math.cos(b)],2,.86]}])}
+  /* toka ve ip */
+  parts.push(box(0,cy+H2+.13,0,.34,.2,.12,3),box(0,cy+H2+.3,0,.16,.2,.1,2));
+  for(const sg of[-1,1])parts.push([4.6,(j,m)=>{const u=(j+.5)/m,v=(g2(j)-.5)*.2,x=sg*(.04+.78*Math.pow(u,1.15)),y=cy+H2+.36+1.5*u,dx=sg*.9,dy=1.5,l=Math.hypot(dx,dy);return[[x+dy/l*v,y-dx/l*v,sg*.03-.1*u],[0,0,1],Math.abs(v)>.07?4:3,.95]}]);
+  fill(9,parts);
+}
+badge();
+
 /* ---------- WebGL2 ---------- */
 const cv=$('#gl');let gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true,powerPreference:'high-performance'});
 const ICON={
@@ -553,7 +607,7 @@ let pr=null;
 const sh=(t,id)=>{const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent.trim());gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))console.warn(gl.getShaderInfoLog(s));return s};
 if(gl){pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'#vs'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'#fs'));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))gl=null}
 /* 3D açılamazsa: aynı sahnelerin hazır görselleri (img/s) */
-const plain=()=>{if(root.classList.contains('nogl'))return;root.classList.add('nogl');const Z=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8'],s=$$('main section'),go=()=>{const m=scrollY+innerHeight*.4;let i=0;s.forEach((e,j)=>{if(e.offsetTop<=m)i=j});root.style.setProperty('--bg',Z[i]);root.style.setProperty('--ink',i===8?'#1f1322':'#f3e7e1')};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()};
+const plain=()=>{if(root.classList.contains('nogl'))return;root.classList.add('nogl');root.classList.remove('sahne');const Z=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#26284a','#0f2c31','#d9c3b8'],s=$$('main section'),go=()=>{const m=scrollY+innerHeight*.4;let i=0;s.forEach((e,j)=>{if(e.offsetTop<=m)i=j});root.style.setProperty('--bg',Z[i]);root.style.setProperty('--ink',i===9?'#1f1322':'#f3e7e1')};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()};
 cv.addEventListener('webglcontextlost',plain);
 if(!gl)plain();
 if(gl){
@@ -566,7 +620,7 @@ gl.uniform1i(U.tP,0);gl.uniform1i(U.tN,1);gl.uniform1i(U.uW,W);gl.uniform1i(U.uR
 
 /* ---------- mercek: inciler açılır, içinde o bölümün teknolojisi belirir ----------
    Simgeler: Simple Icons (CC0). Logolar sahiplerinin markasıdır. */
-const TECH=['python flutter react typescript nextdotjs dotnet firebase supabase googlegemini threedotjs','googlegemini flutter langchain react supabase threedotjs postgresql','flutter dart firebase googlegemini googlecloud revenuecat codemagic','python sqlite streamlit','fastapi python googlegemini langchain gradio huggingface','react threedotjs gsap tailwindcss vite','git typescript flutter react astro dotnet github','dotnet python flutter','gmail github instagram'].map(x=>x.split(' '));
+const TECH=['python flutter react typescript nextdotjs dotnet firebase supabase googlegemini threedotjs','googlegemini flutter langchain react supabase threedotjs postgresql','flutter dart firebase googlegemini googlecloud revenuecat codemagic','python sqlite streamlit','fastapi python googlegemini langchain gradio huggingface','react threedotjs gsap tailwindcss vite','git typescript flutter react astro dotnet github','dotnet python flutter','gmail github instagram','python sqlite dotnet git'].map(x=>x.split(' '));
 const lp=gl.createProgram();gl.attachShader(lp,sh(gl.VERTEX_SHADER,'#lv'));gl.attachShader(lp,sh(gl.FRAGMENT_SHADER,'#lf'));['aA','aB','aR'].forEach((n,i)=>gl.bindAttribLocation(lp,i,n));gl.linkProgram(lp);
 const Lu=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(lp,k)}),LM=innerWidth<900?1300:2300,mainVao=gl.getParameter(gl.VERTEX_ARRAY_BINDING),lva=gl.createVertexArray(),lbuf=gl.createBuffer(),ld=new Float32Array(LM*5);
 for(let i=0;i<LM;i++)ld[i*5+4]=rnd();
@@ -594,7 +648,7 @@ function lensStep(dt,d,now){
   const hk=hov&&hov.k&&hov.o>.5,live=(mt||now<lens.tap)&&!lens.block&&intro>=1,s=hk?hov.s:live?over():-1;
   if(hk){if(lens.h<.04){mx=tx0;my=ty0}if(lens.h<.04||lens.cur!==hov.k){pick(s,lens.h<.04,hov.k);lens.sec=s}}else if(s>=0){if(lens.h<.04){pick(s,true);lens.sec=s}else{lens.tr+=Math.hypot(mx-lens.ox,my-lens.oy);lens.hold+=dt;if(lens.sec!==s||lens.k>=1&&(lens.tr>.85||lens.hold>2.4)){lens.sec=s;pick(s,false)}}}
   lens.ox=mx;lens.oy=my;lens.h+=((s>=0?1:0)-lens.h)*d(s>=0?7:5);if(lens.h<.002)lens.h=0;lens.k=calm?1:Math.min(1,lens.k+dt/.7);
-  lens.R+=(((lens.sec===0?.5:.58)*(small?.68:1))-lens.R)*d(6)}
+  lens.R+=(((lens.sec===0?.5:.58)*(stage?1.35:small?.68:1))-lens.R)*d(6)}
 function lensDraw(dk){
   const o=lens.h>.02&&lens.ic;lbl.style.opacity=o?sat(lens.h*1.6-.6):0;if(!o)return;
   const y=(1-my*F/8)/2*vh,r=lens.R*F/8*vh/2,up=y+r+48>vh;lbl.style.transform=`translate(${((mx*F/(8*asp)+1)/2*vw).toFixed(1)}px,${(up?y-r-44:y+r+10).toFixed(1)}px) translateX(-50%)`;
@@ -612,13 +666,13 @@ if(b2){const mk=(t,src)=>{const s=b2.createShader(t);b2.shaderSource(s,src);b2.c
 
 /* ---------- sahne düzeni ---------- */
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),F=1/Math.tan(17.5*PI/180);
-const ground=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8'].map(hex),deep=['#0a2c31','#1d2416','#2a1930','#381f12'].map(hex),ink=[hex('#1f1322'),hex('#f3e7e1')],dark=[1,1,1,1,1,1,1,1,0];
+const ground=['#2a1628','#1b2c2e','#0e3b41','#29311f','#38243f','#4a2c1c','#30202a','#0f2c31','#d9c3b8','#26284a'].map(hex),deep=['#0a2c31','#1d2416','#2a1930','#381f12'].map(hex),ink=[hex('#1f1322'),hex('#f3e7e1')],dark=[1,1,1,1,1,1,1,1,0,1],ORD=[0,1,2,3,4,5,6,9,7,8];/* bölüm sırası -> şekil */
 /* x, y, ölçek, yön, eğim, gölge, zemin yüksekliği, yansıma */
-const wide=[[0,1,1,0,0,0,-.5,.3],[-2.1,.12,.88,0,0,1.25,-1.6,.42],[2.05,.12,.98,-.35,.2,1.5,-1.55,.42],[-2.05,.12,.78,.42,.14,1.8,-1.66,.42],[1.92,.12,.94,-.34,.07,1.7,-1.5,.42],[-1.95,-.14,.96,.42,.12,1.6,-1.62,.42],[-2.75,-.2,.68,.35,.05,.9,-2.6,0],[0,-2.72,1,0,.24,0,-3.2,0],[2.45,.05,.9,-.42,.08,1.5,-1.35,.3]];
+const wide=[[0,1,1,0,0,0,-.5,.3],[-2.1,.12,.88,0,0,1.25,-1.6,.42],[2.05,.12,.98,-.35,.2,1.5,-1.55,.42],[-2.05,.12,.78,.42,.14,1.8,-1.66,.42],[1.92,.12,.94,-.34,.07,1.7,-1.5,.42],[-1.95,-.14,.96,.42,.12,1.6,-1.62,.42],[-2.75,-.2,.68,.35,.05,.9,-2.6,0],[0,-2.72,1,0,.24,0,-3.2,0],[2.45,.05,.9,-.42,.08,1.5,-1.35,.3],[-2.95,-.2,.94,.3,.04,1.3,-2.02,.34]];
 const wideD=[[2.35,0,1.16,-.6,.22,1.6,-1.9,.35],[2.4,.05,.96,-.5,.18,1.9,-2.15,.35],[2.02,.02,.9,-.4,.08,1.6,-1.5,.35],[2.3,-.05,1.14,-.7,.12,1.7,-1.75,.35]];
-const slim=[[0,1.1,1,0,0,0,.5,.28],[0,1.02,.56,0,0,1.25,.02,.35],[0,.98,.6,-.35,.2,1.5,0,.35],[0,1.05,.44,-.4,.16,1.8,.06,.35],[0,.98,.56,-.3,.07,1.6,.05,.3],[0,.9,.55,-.42,.12,1.6,.1,.35],[.95,-.3,.95,.3,0,.7,-2.6,0],[0,-3.62,1,0,.24,0,-4,0],[0,1.25,.56,-.3,.06,1.4,.42,.28]];
-let vw,vh,asp,dpr,secs,small,room=0,aroom=-1;const foot=$('.foot');
-const size=()=>{vw=innerWidth;vh=cv.clientHeight||innerHeight;asp=vw/vh;small=vw<900;dpr=Math.min(devicePixelRatio||1,small?2:1.75);cv.width=vw*dpr;cv.height=vh*dpr;gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);bc.width=vw*k;bc.height=vh*k;b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop);const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ha=$('#hakkimda .in');aroom=small?-1:2.52*(1-2*(ha.getBoundingClientRect().bottom-ha.closest('.pin').getBoundingClientRect().top)/vh)};
+const slim=[[0,1.1,1,0,0,0,.5,.28],[0,1.02,.56,0,0,1.25,.02,.35],[0,.98,.6,-.35,.2,1.5,0,.35],[0,1.05,.44,-.4,.16,1.8,.06,.35],[0,.98,.56,-.3,.07,1.6,.05,.3],[0,.9,.55,-.42,.12,1.6,.1,.35],[.95,-.3,.95,.3,0,.7,-2.6,0],[0,-3.62,1,0,.24,0,-4,0],[0,1.25,.56,-.3,.06,1.4,.42,.28],[0,.9,.5,-.3,.04,1.4,-.1,.3]];
+let vw,vh,asp,dpr,secs,small,stage=false,shift=[],room=0,aroom=-1,EX=null;const foot=$('.foot');
+const size=()=>{vw=innerWidth;small=vw<900;stage=small&&innerHeight>520&&!window.__flat&&!root.classList.contains('nogl');root.classList.toggle('sahne',stage);vh=cv.clientHeight||innerHeight;asp=vw/vh;dpr=Math.min(devicePixelRatio||1,stage?3:small?2:1.75);const cw=Math.round(vw*dpr),ch=Math.round(vh*dpr);if(cv.width!==cw||cv.height!==ch){cv.width=cw;cv.height=ch}gl.viewport(0,0,cv.width,cv.height);if(b2){const k=Math.min(1,1100/Math.max(vw,vh))*Math.min(dpr,1.25);const bw=Math.round(vw*k),bh=Math.round(vh*k);if(bc.width!==bw||bc.height!==bh){bc.width=bw;bc.height=bh}b2.viewport(0,0,bc.width,bc.height)}secs=$$('main section').map(s=>s.offsetTop-(stage?parseFloat(getComputedStyle(s).scrollMarginTop)||0:0));const pin=foot.parentElement;room=2.52*(1-2*(small?foot.offsetTop:pin.clientHeight-parseFloat(getComputedStyle(pin).paddingBottom)-foot.offsetHeight)/vh);const ha=$('#hakkimda .in');aroom=small?-1:2.52*(1-2*(ha.getBoundingClientRect().bottom-ha.closest('.pin').getBoundingClientRect().top)/vh)};
 addEventListener('resize',()=>{size();measure()});const fro=new ResizeObserver(()=>{size();measure()});fro.observe($('main'));fro.observe(foot);
 /* Teknik satırları: her biri, figürün üzerindeki bir inciye ince bir çizgiyle bağlanır */
 const HF=[2,3,4,5],FW=[3.8,3.3,4.35,3.45],OX=[-.1,-.14,-.42,-.12],
@@ -632,11 +686,16 @@ const spot=(H,i,v)=>{const w=turn(HA[H.s-2][i],v.y,v.p),q=8/(8-w[2]*v.T[2]);retu
 function lines(v){const on=v.k<.5?v.i:v.j;HK.forEach(H=>{const o=small||on!==H.s?0:H.sec.firstElementChild._o??1,vis=o>.02&&H.pos.length;if(H.vis!==vis){H.vis=vis;H.g.style.display=vis?'':'none'}if(!vis)return;H.g.style.opacity=o;const dy=H.sec.offsetTop-scrollY,D=H.R?1:-1;
   H.pos.forEach(([x,y],i)=>{const [wx,wy]=spot(H,i,v),ax=(wx*F/(8*asp)+1)/2*vw,ay=(1-wy*F/8)/2*vh,u=ease(sat(H.t*1.9-i*.18)),L=H.g.children[i],y0=y+dy,x1=x+D*Math.min(26,Math.abs(ax-x)*.3);
     L.firstChild.setAttribute('d',`M${x.toFixed(1)} ${y0.toFixed(1)}H${x1.toFixed(1)}L${mix(x1,ax,u).toFixed(1)} ${mix(y0,ay,u).toFixed(1)}`);L.lastChild.setAttribute('cx',mix(x1,ax,u).toFixed(1));L.lastChild.setAttribute('cy',mix(y0,ay,u).toFixed(1));L.style.opacity=sat(u*4)})})}
-const place=(i,open)=>{const v=5.045*asp;if(small){const a=[...(open?[0,1.2,[.62,.42,.5,.55][i-2],wideD[i-2][3]*.7,.15,1.6,.15,.3]:slim[i])];
-   if(!open&&i===0){a[2]=Math.min(v*.89/NW,.9);a[1]=1.92-NH*a[2]/2;a[6]=a[1]-NH*a[2]/2-.07}else if(i<6||i===8)a[2]*=Math.min(1.25,v/2.6);if(i===6){a[0]=v*.46;a[2]=.6}if(i===7&&v<3)a[1]=-4.5;return a}
-  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i===8){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=Math.max(.65,1.92-room-.2);a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);const G=i>1&&i<6&&!open&&HK[i-2].gap;if(G){a[2]=Math.min(a[2]*1.04,G.w*v/FW[i-2]);a[0]=(G.x-.5)*v+OX[i-2]*a[2]}return a};
+/* sahnede her figür, başlık çubuğunun altındaki boşluğa sığacak kadar büyür */
+const extent=()=>wide.map((a,s)=>{const X=[],Y=[];for(let j=0;j<N;j+=5){const o=(s*N+j)*4;if(s===5&&P[o+1]<-1.4&&Math.abs(P[o])>1.7)continue;const w=turn([P[o],P[o+1],P[o+2]],slim[s][3],slim[s][4]);X.push(w[0]);Y.push(w[1])}X.sort((a,b)=>a-b);Y.sort((a,b)=>a-b);const q=(A,k)=>A[Math.round(k*(A.length-1))];return[q(X,.003),q(X,.997),q(Y,.003),q(Y,.997)]});
+const fit=i=>{EX??=extent();const a=[...slim[i]],v=5.045*asp,top=2.52-5.045*(72/vh),bot=-2.52+5.045*(34/vh),cy=(top+bot)/2,[x0,x1,y0,y1]=EX[i];
+  const pay=[1,.9,.92,.95,.95,.84,1,1,.66,1.12][i];if(i===7){a[0]=0;a[1]=cy-1.35;a[2]=Math.max(.8,v/7);a[6]=-4;return a}
+  a[2]=Math.min((top-bot)*.95*pay/(y1-y0),v*.9/(x1-x0),1.7);a[0]=-(x0+x1)/2*a[2];a[1]=cy-(y0+y1)/2*a[2]+[.06,0,0,0,0,-.18,0,0,-.22,.16][i];a[5]=1.5*a[2];a[6]=a[1]+y0*a[2]-.1;return a};
+const place=(i,open)=>{if(stage&&!open)return fit(i);const v=5.045*asp;if(small){const a=[...(open?[0,1.2,[.62,.42,.5,.55][i-2],wideD[i-2][3]*.7,.15,1.6,.15,.3]:slim[i])];
+   if(!open&&i===0){a[2]=Math.min(v*.89/NW,.9);a[1]=1.92-NH*a[2]/2;a[6]=a[1]-NH*a[2]/2-.07}else if(i<6||i>7)a[2]*=Math.min(1.25,v/2.6);if(i===6){a[0]=v*.46;a[2]=.6}if(i===7&&v<3)a[1]=-4.5;return a}
+  const a=[...(open?wideD[i-2]:wide[i])],q=Math.min(1.12,v/8.4);if(i&&i<7||i>7){a[0]*=q*1.02;a[2]*=Math.min(1,q)}if(i===0){const h=Math.max(.65,1.92-room-.2);a[2]=Math.min(v*.84/NW,1.06,h/NH);a[1]=1.92-Math.min(h,NH*a[2]+.3)/2;a[6]=a[1]-NH*a[2]/2-.09}if(i===7)a[1]=Math.min(a[1],aroom-1.75);const G=i>1&&i<6&&!open&&HK[i-2].gap;if(G){a[2]=Math.min(a[2]*1.04,G.w*v/FW[i-2]);a[0]=(G.x-.5)*v+OX[i-2]*a[2]}return a};
 size();measure();
-const where=()=>{const y=scrollY;let i=0;while(i<secs.length-2&&y>=secs[i+1])i++;return i+sat((y-secs[i])/(secs[i+1]-secs[i]))};
+const where=()=>{const y=scrollY;let i=0;while(i<secs.length-2&&y>=secs[i+1])i++;if(stage){const h=innerHeight,e=secs[i+1]-h*.05,b=Math.max(secs[i]+h*.02,e-h*.5);return i+sat((y-b)/(e-b))}return i+sat((y-secs[i])/(secs[i+1]-secs[i]))};
 
 let f=0,t=0,last=0,det=-1,od=0,intro=calm?1:0,mx=9,my=9,tx0=9,ty0=9,ms=0,mt=0,px=0,py=0,spin=0;
 addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;px=e.clientX/vw*2-1;py=1-e.clientY/vh*2;tx0=px*asp*8/F;ty0=py*8/F;mt=1;lens.block=!!e.target.closest?.('.panel,a,button,h2,h3,p,small,li,dl,ol');if(mx>8){mx=tx0;my=ty0}});
@@ -653,9 +712,9 @@ function frame(now){
 }
 let jump=null;
 window.__jump=b=>{const a=jump?(jump.k>.5?jump.b:jump.a):Math.round(f);f=b;lens.tap=0;jump=a===b||calm?null:{a,b,k:0}};
-let lastDet=0,nav=-1,pBg='',pIk='',pVl='';const FA=$$('main .pin');const NA=$$('header nav a'),NK=[-1,0,1,1,1,1,1,2,3];
+let lastDet=0,nav=-1,tone=-1,pBg='',pIk='',pVl='';const FA=$$('main .pin');const NA=$$('header nav a'),NK=[-1,0,1,1,1,1,1,2,3,4];
 function draw(){
-  const i=jump?jump.a:Math.min(S-2,Math.floor(f)),j2=jump?jump.b:i+1,k=jump?jump.k:sat((f-i-.03)/.94),e=ease(k),A=place(i),B=place(j2),L=A.map((v,j)=>mix(v,B[j],e));
+  const si=jump?jump.a:Math.min(S-2,Math.floor(f)),sj=jump?jump.b:si+1,i=ORD[si],j2=ORD[sj],k=jump?jump.k:sat((f-si-.03)/.94),e=ease(k),A=place(i),B=place(j2),L=A.map((v,j)=>mix(v,B[j],e));
   if(det>=0)lastDet=det;const O=place(lastDet+2,true),oe=ease(od),T=L.map((v,j)=>mix(v,O[j],oe));
   const bg=ground[i].map((v,j)=>mix(mix(v,ground[j2][j],e),deep[lastDet][j],oe)),dk=mix(dark[i],dark[j2],e),ik=ink[0].map((v,j)=>mix(v,ink[1][j],dk>.5?1:0));
   const tr=Math.sin(e*PI),css=c=>`rgb(${c.map(v=>Math.round(v*255)).join()})`,cBg=css(bg),cIk=css(ik),cVl=(64+tr*12).toFixed(1)+'%';
@@ -663,7 +722,7 @@ function draw(){
   if(cIk!==pIk){pIk=cIk;root.style.setProperty('--ink',cIk)}
   if(cVl!==pVl){pVl=cVl;root.style.setProperty('--veil',cVl);root.style.setProperty('--lveil',(72+tr*10).toFixed(1)+'%')}
   if(!small)FA.forEach((el,j)=>{const fi=j===0?1:sat((f-j+.34)/.3),fo=j===S-1?1:1-sat((f-j-.04)/.3),o=Math.min(fi,fo);if(el._o!==o){el.style.opacity=el._o=o;el.style.pointerEvents=o<.05?'none':''}});else if(FA[0]._o!=null)FA.forEach(el=>{el.style.opacity='';el.style.pointerEvents='';el._o=null});
-  const cur=NK[Math.round(f)];if(cur!==nav){nav=cur;NA.forEach((a,j)=>j===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+  const st_=Math.round(f);if(st_!==tone){tone=st_;$('meta[name=theme-color]')?.setAttribute('content',css(ground[ORD[st_]]))}const cur=NK[st_];if(cur!==nav){nav=cur;NA.forEach((a,j)=>j===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
   const sway=calm?0:Math.sin(t*.25)*.1,yb=f<.5?.45:1;
   back(bg,T,mix(dk,1,oe),mix(i,j2,e));
   gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
@@ -676,18 +735,18 @@ function draw(){
   gl.uniform1f(U.uRef,0);gl.drawArrays(gl.POINTS,0,N);lensDraw(mix(dk,1,oe));lines(last_);
 }
 const loop=n=>{frame(n);if(!window.__still)requestAnimationFrame(loop)};requestAnimationFrame(loop);
-window.__lens=(x,y,s)=>{mx=x;my=y;lens.sec=s;lens.h=1;lens.R=(s===0?.5:.58)*(small?.68:1);pick(s,true);draw()};
+window.__lens=(x,y,s)=>{mx=x;my=y;lens.sec=s;lens.h=1;lens.R=(s===0?.5:.58)*(stage?1.35:small?.68:1);pick(s,true);draw()};
 window.__shot=(sf,o,tt)=>{f=sf;t=tt??3;intro=1;HK.forEach(H=>H.t=1);det=o??-1;od=o==null?0:1;draw()};
-document.fonts?.load('800 100px "Mona Sans Variable"').then(()=>{name();news();load();size()}).catch(()=>{});
+document.fonts?.load('800 100px "Mona Sans Variable"').then(()=>{name();news();badge();EX=null;load();size()}).catch(()=>{});
 
 }
 {/* bölüm bağlantıları: kaydırmadan, doğrudan geçiş */
 const secs=$$('main section'),go=(id,push)=>{const el=document.getElementById(id),n=secs.indexOf(el);if(n<0)return false;
-  const land=()=>{scrollTo({top:el.offsetTop,behavior:'instant'});window.__jump?.(n);el.tabIndex=-1;el.focus({preventScroll:true})};
+  const land=()=>{scrollTo({top:el.offsetTop-(parseFloat(getComputedStyle(el).scrollMarginTop)||0),behavior:'instant'});window.__jump?.(n);el.tabIndex=-1;el.focus({preventScroll:true})};
   if(calm)land();else{root.classList.add('jmp');clearTimeout(go.a);clearTimeout(go.b);go.a=setTimeout(land,160);go.b=setTimeout(()=>root.classList.remove('jmp'),520)}
   if(push)try{history.pushState(null,'','#'+id)}catch{}return true};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;if(go(a.getAttribute('href').slice(1),true))e.preventDefault()});
-addEventListener('popstate',()=>go(location.hash.slice(1)||'giris'));}
+addEventListener('popstate',()=>go(location.hash.slice(1)||'giris'));if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)scrollTo({top:el.offsetTop-(parseFloat(getComputedStyle(el).scrollMarginTop)||0),behavior:'instant'})}}
 {$('#kopya').addEventListener('click',async e=>{const s=$('#kopya span');try{await navigator.clipboard.writeText('salihatic@gmail.com');s.textContent='Kopyalandı'}catch{s.textContent='salihatic@gmail.com'}setTimeout(()=>s.textContent='Adresi kopyala',2200)});
 }
 </script>

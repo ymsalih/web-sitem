@@ -22,7 +22,7 @@ Kütüphanesiz WebGL2 ile yazılmış portfolyo. Bağımlılığı yok, `build.m
 | Dosya | İçerik |
 | --- | --- |
 | `src/index.html` | Ana sayfa |
-| `src/icerik.mjs` | Arama başlıkları, açıklamalar ve proje sayfalarının bütün içeriği |
+| `src/icerik.mjs` | Arama başlıkları, açıklamalar proje sayfalarının ve deneyim sayfasının bütün içeriği |
 | `public/img/p/` | Proje sayfalarındaki ekran görüntüleri |
 | `public/img/t/` | Ana sayfadaki küçük önizlemeler |
 | `public/` | Yazı tipleri, görseller, simge |

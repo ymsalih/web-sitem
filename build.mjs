@@ -1,6 +1,6 @@
 // Siteyi dist/ klasörüne üretir. Vercel'de adres kendiliğinden bulunur; elle vermek için: SITE_URL=https://alanadin.com npm run build
 import fs from 'node:fs';
-import { kisi, projeler } from './src/icerik.mjs';
+import { kisi, projeler, deneyim, hakkimda } from './src/icerik.mjs';
 const e = process.env;
 const SITE = (e.SITE_URL || (e.VERCEL_PROJECT_PRODUCTION_URL && 'https://' + e.VERCEL_PROJECT_PRODUCTION_URL) || 'http://localhost:4173').replace(/\/$/, '');
 const onizleme = e.VERCEL_ENV === 'preview' || SITE.startsWith('http://localhost');
@@ -38,7 +38,7 @@ const kisiVeri = {
 /* ---- ana sayfa ---- */
 let s = fs.readFileSync('src/index.html', 'utf8');
 const degis = (a, b) => { const n = s.split(a).length - 1; if (n !== 1) throw Error(`Beklenen metin ${n} kez bulundu: ${a.slice(0, 60)}`); s = s.replace(a, () => b); };
-s = s.replace(/<title>.*?<\/title>\n?/, '').replace(/<meta name="claude:search"[^>]*>\n?/, '').replace(/<link rel="stylesheet" href="https:\/\/cdn\.jsdelivr[^>]*>\n?/, '');
+s = s.replace(/<title>.*?<\/title>\n?/, '').replace(/<link rel="stylesheet" href="https:\/\/cdn\.jsdelivr[^>]*>\n?/, '');
 const vp = '<meta name="viewport" content="width=device-width,initial-scale=1">';
 degis(vp, vp + '\n' +
   ust({ baslik: kisi.baslik, aciklama: kisi.aciklama, yol: '/', gorsel: '/img/og-ana.jpg', alt: `${kisi.ad}, incilerle yazılmış isim`, renk: '#2a1628', tur: 'profile' }) + '\n' +
@@ -53,7 +53,8 @@ fs.writeFileSync('dist/index.html', s);
 /* ---- proje sayfaları ---- */
 const css = `*{box-sizing:border-box;min-width:0}html{background:var(--z);scroll-behavior:smooth}body{margin:0;color:#f3e7e1;background:var(--z);font:400 18px/1.6 "Mona Sans Variable","Mona Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure,pre{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}img{display:block;max-width:100%;height:auto}
-.w{padding-inline:max(18px,3.4vw)}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:14px;font-size:16px;font-weight:500}header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}header a:hover{text-decoration:underline}header nav{display:flex;gap:26px}
+.w{padding-inline:max(18px,3.4vw)}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:14px;font-size:16px;font-weight:500}header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}header a:hover{text-decoration:underline}header nav{display:flex;gap:clamp(14px,4vw,26px)}.bel{display:grid;gap:0}.bel li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2px clamp(24px,4vw,72px);padding-block:18px;border-top:1px solid #f3e7e138}.bel time{color:#e2d2cb}.bel b{font-weight:560;font-size:clamp(18px,1.4vw,22px)}.bel span{display:block;margin-top:2px;color:#eadbd5}@media(max-width:820px){.bel li{grid-template-columns:minmax(0,1fr)}}
+.is{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:22px clamp(24px,4vw,72px);margin-top:clamp(40px,7vh,84px);padding-top:clamp(24px,4vh,44px);border-top:1px solid #f3e7e138}.is h2+p{margin-top:10px;font-weight:560;font-size:clamp(18px,1.4vw,22px)}.is .ne{margin-top:12px;color:#e2d2cb}.is .oz{font-size:clamp(20px,1.7vw,27px);line-height:1.4;text-wrap:pretty;max-width:46ch}.is .mad{margin-top:26px}.is .mad li{position:relative;padding:0 0 16px 28px;max-width:62ch}.is .mad li::before{content:"";position:absolute;left:0;top:.52em;width:11px;height:11px;border-radius:50%;background:#ee9a6b}.is .tek{margin-top:12px;font-size:17px;gap:4px 22px}.is .ln{margin-top:24px}@media(max-width:820px){.is{grid-template-columns:minmax(0,1fr)}}
 h1{font-size:clamp(40px,6vw,104px);font-stretch:125%;font-weight:560;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}h2{font-size:clamp(28px,3.1vw,54px);font-stretch:118%;font-weight:560;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}h3{font-size:clamp(19px,1.45vw,23px);font-weight:560;letter-spacing:-.01em;line-height:1.3}
 .top{padding-block:clamp(20px,5vh,64px) clamp(28px,5vh,56px)}.top.iki{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center}
 .top p{margin-top:22px;max-width:48ch;font-size:clamp(18px,1.45vw,23px);line-height:1.5}.genis .top p{max-width:62ch}.top img{width:100%;border-radius:10px}
@@ -121,7 +122,7 @@ ${bas}
 <style>:root{--z:${renk}}${css}</style>
 </head>
 <body>
-<header class="w"><a href="/">${kisi.ad}</a><nav aria-label="Site"><a href="/#projeler">Projeler</a><a href="/#hakkimda">Hakkımda</a><a href="/#iletisim">İletişim</a></nav></header>
+<header class="w"><a href="/">${kisi.ad}</a><nav aria-label="Site"><a href="/#projeler">Projeler</a><a href="/deneyim/">Deneyim</a><a href="/hakkimda/">Hakkımda</a><a href="/#iletisim">İletişim</a></nav></header>
 ${ic}
 </body>
 </html>`;
@@ -146,11 +147,44 @@ ${p.bloklar.map(b => blok[b.tip](b)).join('\n')}
 <section class="b"><h2>Kullanılan teknolojiler</h2><ul class="tek">${p.teknoloji.map(t => `<li>${kac(t)}</li>`).join('')}</ul></section>
 </article>
 ${(n => `<a class="sonraki" style="--s:${n.zemin}" href="/projeler/${n.slug}/"><span>Sıradaki proje<b>${kac(n.ad)}</b></span><img src="/img/${n.slug}.webp" width="960" height="700" alt="" loading="lazy" decoding="async"></a>`)(projeler[(projeler.indexOf(p) + 1) % projeler.length])}</main>
-<footer class="w"><p><a href="/">${kisi.ad}</a>, yapay zekâ ve yazılım mühendisi adayı.</p><ul><li><a href="/#projeler">Bütün projeler</a></li><li><a href="/#hakkimda">Hakkımda</a></li><li><a href="/#iletisim">Bana ulaş</a></li></ul></footer>`));
+<footer class="w"><p><a href="/">${kisi.ad}</a>, yapay zekâ ve yazılım mühendisi adayı.</p><ul><li><a href="/#projeler">Bütün projeler</a></li><li><a href="/hakkimda/">Hakkımda</a></li><li><a href="/#iletisim">Bana ulaş</a></li></ul></footer>`));
+}
+{
+  const yol = '/hakkimda/', url = SITE + yol, H = hakkimda, ln = l => `<a href="${l[1]}"${l[1].startsWith('/') ? '' : ' target="_blank" rel="noopener noreferrer"'}>${kac(l[0])}</a>`;
+  fs.mkdirSync('dist' + yol, { recursive: true });
+  fs.writeFileSync(`dist${yol}index.html`, sayfa(H.zemin,
+    ust({ baslik: H.baslik, aciklama: H.aciklama, yol, gorsel: '/img/og-ana.jpg', alt: `${kisi.ad}, incilerle yazılmış isim`, renk: H.zemin, tur: 'profile' }) + '\n' +
+    json({ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: kisi.ad, item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Hakkımda', item: url }] },
+      { '@type': 'AboutPage', '@id': url, url, name: H.baslik, description: H.aciklama, inLanguage: 'tr', mainEntity: { '@id': PID } }, kisiVeri] }),
+    `<main><article class="w">
+<div class="top iki"><div><h1>Hakkımda</h1><p>${kac(H.giris)}</p><div class="ln">${H.linkler.map(ln).join('')}</div></div><img src="/img/hakkimda.webp" width="960" height="700" alt="${kac(H.alt)}" fetchpriority="high"></div>
+${H.ilkeler.map(x => `<section class="is"><h2>${kac(x.baslik)}</h2><div><p class="oz">${kac(x.ozet)}</p><p class="ne">${kac(x.metin)}</p><div class="ln">${x.linkler.map(ln).join('')}</div></div></section>`).join('\n')}
+${blok.isler({ baslik: 'Neler yapabilirim', liste: H.yetkinlik })}
+<section class="b"><h2>Eğitim ve belgeler</h2><ul class="bel">${H.belgeler.map(([t, b, x]) => `<li><time>${kac(t)}</time><div><b>${kac(b)}</b><span>${kac(x)}</span></div></li>`).join('')}</ul></section>
+</article>
+<a class="sonraki" style="--s:${deneyim.zemin}" href="/deneyim/"><span>Sırada<b>Deneyim</b></span><img src="/img/deneyim.webp" width="960" height="700" alt="" loading="lazy" decoding="async"></a></main>
+<footer class="w"><p><a href="/">${kisi.ad}</a>, yapay zekâ ve yazılım mühendisi adayı.</p><ul><li><a href="/#projeler">Bütün projeler</a></li><li><a href="/deneyim/">Deneyim</a></li><li><a href="/#iletisim">Bana ulaş</a></li></ul></footer>`));
+}
+{
+  const yol = '/deneyim/', url = SITE + yol, ln = l => `<a href="${l[1]}"${l[1].startsWith('/') ? '' : ' target="_blank" rel="noopener noreferrer"'}>${kac(l[0])}</a>`;
+  fs.mkdirSync('dist' + yol, { recursive: true });
+  fs.writeFileSync(`dist${yol}index.html`, sayfa(deneyim.zemin,
+    ust({ baslik: deneyim.baslik, aciklama: deneyim.aciklama, yol, gorsel: '/img/og-ana.jpg', alt: `${kisi.ad}, incilerle yazılmış isim`, renk: deneyim.zemin, tur: 'article' }) + '\n' +
+    json({ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: kisi.ad, item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Deneyim', item: url }] },
+      { '@type': 'WebPage', '@id': url, url, name: deneyim.baslik, description: deneyim.aciklama, inLanguage: 'tr', about: { '@id': PID } },
+      { '@type': 'Person', '@id': PID, name: kisi.ad, url: SITE + '/', sameAs: kisi.hesaplar }] }),
+    `<main><article class="w">
+<div class="top iki"><div><h1>Deneyim</h1><p>${kac(deneyim.giris)}</p><div class="ln">${deneyim.linkler.map(ln).join('')}</div></div><img src="/img/deneyim.webp" width="960" height="700" alt="${kac(deneyim.alt)}" fetchpriority="high"></div>
+${deneyim.isler.map(d => `<section class="is"><div><h2>${kac(d.kurum)}</h2><p>${kac(d.unvan)}</p><p class="ne">${kac(d.tarih)}<br>${kac(d.yer)}</p></div><div><p class="oz">${kac(d.ozet)}</p><ul class="mad">${d.maddeler.map(x => `<li>${kac(x)}</li>`).join('')}</ul><ul class="tek">${d.teknoloji.map(x => `<li>${kac(x)}</li>`).join('')}</ul>${d.linkler ? `<div class="ln">${d.linkler.map(ln).join('')}</div>` : ''}</div></section>`).join('\n')}
+</article>
+<a class="sonraki" style="--s:${projeler[0].zemin}" href="/#projeler"><span>Sırada<b>Projelerim</b></span><img src="/img/${projeler[0].slug}.webp" width="960" height="700" alt="" loading="lazy" decoding="async"></a></main>
+<footer class="w"><p><a href="/">${kisi.ad}</a>, yapay zekâ ve yazılım mühendisi adayı.</p><ul><li><a href="/#projeler">Bütün projeler</a></li><li><a href="/hakkimda/">Hakkımda</a></li><li><a href="/#iletisim">Bana ulaş</a></li></ul></footer>`));
 }
 fs.writeFileSync('dist/404.html', sayfa('#2a1628', `<title>Sayfa bulunamadı | ${kisi.ad}</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml">${font}`,
   '<main class="w"><div class="top" style="min-height:60vh"><div><h1>Bu sayfa yok</h1><p>Adres değişmiş ya da yanlış yazılmış olabilir.</p><div class="ln"><a href="/">Ana sayfaya dön</a></div></div></div></main>'));
 fs.writeFileSync('dist/robots.txt', onizleme ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
-  [['/', ['og-ana.jpg']], ...projeler.map(p => [`/projeler/${p.slug}/`, [p.slug + '.webp', ...(p.kapak?.dosya ? [`p/${p.kapak.dosya}.webp`] : []), ...p.bloklar.filter(b => b.tip === 'galeri' || b.tip === 'telefonlar').flatMap(b => b.liste.map(l => `p/${l[0]}.webp`))]])].map(([y, g]) => `<url><loc>${SITE}${y}</loc><lastmod>${bugun}</lastmod>${g.map(x => `<image:image><image:loc>${SITE}/img/${x}</image:loc></image:image>`).join('')}</url>`).join('\n') + '\n</urlset>\n');
-console.log(`Tamam: ${1 + projeler.length} sayfa, adres ${SITE}${onizleme ? ' (önizleme: aramaya kapalı)' : ''}`);
+  [['/', ['og-ana.jpg']], ['/hakkimda/', ['hakkimda.webp']], ['/deneyim/', ['deneyim.webp']], ...projeler.map(p => [`/projeler/${p.slug}/`, [p.slug + '.webp', ...(p.kapak?.dosya ? [`p/${p.kapak.dosya}.webp`] : []), ...p.bloklar.filter(b => b.tip === 'galeri' || b.tip === 'telefonlar').flatMap(b => b.liste.map(l => `p/${l[0]}.webp`))]])].map(([y, g]) => `<url><loc>${SITE}${y}</loc><lastmod>${bugun}</lastmod>${g.map(x => `<image:image><image:loc>${SITE}/img/${x}</image:loc></image:image>`).join('')}</url>`).join('\n') + '\n</urlset>\n');
+console.log(`Tamam: ${3 + projeler.length} sayfa, adres ${SITE}${onizleme ? ' (önizleme: aramaya kapalı)' : ''}`);
